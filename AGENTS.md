@@ -180,7 +180,29 @@ raw frontmatter before rewriting it.
 - `SITE_KEYWORDS` carries no "<place> tour guide" phrasing — Cloud Mountain is
   not a travel agency. The "<place> guide" / "<place> local guide" forms
   describe the people who interpret the programmes and are kept.
+- The **endemic birding programme is not ready** and is published nowhere. Its
+  page stays in the repo as a draft (`isDraft: true`), it is out of the sitemap
+  and out of both AI crawl files, and the catalogue keeps a "Coming Soon -
+  Contact us for details" card pointing at `/contact-us`. The published split is
+  therefore 9 priced / 5 on request, not 9 / 6.
 
 **Still open before deploy:** the contracting agency's rate card must match the
 9 published day prices, and Cloudflare AI Search must be re-indexed after the
 deploy — it serves the old prices and the old refund wording until then.
+
+## Draft programmes
+
+`isDraft: true` in a page's frontmatter is the single switch that keeps a page
+out of the build: it is excluded from `resolveStaticPaths`, from
+`scripts/generate-sitemap.js`, and from the Cloudflare AI Search crawl. One
+flag removes a page from all three.
+
+A draft programme still needs its catalogue card. Keep it as a placeholder card
+(`subtitle: Coming Soon - Contact us for details`, `url: /contact-us`) instead
+of a price card, and list it in `PLACEHOLDER_CARDS` in
+`scripts/verify-prices.js`. `scripts/verify-prices.js` skips draft pages when
+it counts the priced / on-request split.
+
+When a programme goes live: clear `isDraft`, relink its card to the programme
+page, give it a real subtitle, remove it from `PLACEHOLDER_CARDS`, and raise
+the expected counts in `scripts/verify-prices.js`.
