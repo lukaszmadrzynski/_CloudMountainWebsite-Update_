@@ -112,9 +112,9 @@ sections:
     subtitle: 
     text: >-
       Prices for our half-day and one-day programmes are published on each
-      programme page, per person, at the group sizes shown there; the published
-      price is the price for the programme at that group size. Multi-day
-      programmes are quoted on request. A licensed travel agency contracts and
+      programme page, per person, at every group size we offer. The price
+      listed for your group size is the price you pay. Multi-day programmes
+      are quoted on request. A licensed travel agency contracts and
       invoices every booking, and its name, licence number, travel contract
       terms and travel insurance are provided to you before any payment is
       made. Programme durations and itineraries described here are indicative
