@@ -8,7 +8,7 @@ sections:
   - type: HomepageHeroSection
     media:
       url: /images/pages/home/cm-hero-optimized.webp
-      altText: Cloud Mountain - Private Ecotours in Yunnan
+      altText: Cloud Mountain - Private EcoTours in Yunnan
     badge:
       label: Cloud Mountain
       color: text-dark
@@ -16,7 +16,7 @@ sections:
       text: ''
       color: text-dark
     subtitle: >-
-      Private Ecotours<br/>in Yunnan
+      Private EcoTours<br/>in Yunnan
     text: >-
       Expert guides. Deep encounters. Lasting impact.
     actions:
@@ -481,6 +481,6 @@ seo:
   type: Seo
   socialImage: /images/shared/brand/cm-social-preview.webp
   addTitleSuffix: false
-  metaTitle: Private Ecotours in Yunnan | Cloud Mountain
+  metaTitle: Private EcoTours in Yunnan | Cloud Mountain
   metaDescription: "Small-group Yunnan ecotours: a half-day Naxi Heritage Walk from $48, one-day Hidden Jade Dragon trek from $192, eight-day Yunnan Himalaya Foothills on request."
 ---
