@@ -622,11 +622,11 @@ sections:
       - type: FeaturedItem
         title: Yunnan Endemic Birding
         tagline: Seven Days | Endemic Birding
-        subtitle: Price on request
+        subtitle: Coming Soon - Contact us for details
         text: >
           A focused birding journey through Yunnan's 3 distinct ecosystems: alpine
-          wetlands, temperate rainforests and subtropical valleys. Specialist
-          birding confirmed on request.
+          wetlands, temperate rainforests and subtropical valleys. Currently in
+          development; contact us for itinerary details and pricing.
         image:
           type: ImageBlock
           url: /images/tours/endemic-birding/card.webp
@@ -637,9 +637,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Learn More
+            label: Contact Us
             altText: ''
-            url: /yunnan-endemic-birding-ecotour
+            url: /contact-us
             showIcon: false
             icon: arrowRight
             iconPosition: right

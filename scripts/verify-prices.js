@@ -142,6 +142,18 @@ if (requestSlugs.size !== 6) {
 // ---------------------------------------------------------------------------
 // 2. Cards on the catalogue and the home page carry the same from-price
 // ---------------------------------------------------------------------------
+// Programmes that are not ready to be sold yet keep a "Coming Soon" card that
+// points at /contact-us instead of a price card. The programme page itself
+// stays in the repo while it is being written. When a programme is finished,
+// relink its card to the programme page, give it a real subtitle and drop the
+// entry here.
+const PLACEHOLDER_CARDS = {
+  'Yunnan Endemic Birding': {
+    subtitle: 'Coming Soon - Contact us for details',
+    url: '/contact-us'
+  }
+};
+
 function checkCards(file, label) {
   const attrs = loadPage(file);
   let items = [];
@@ -151,13 +163,29 @@ function checkCards(file, label) {
   }
   if (!items.length) {
     fail(`${label}: no card items found`);
-    return [];
+    return { slugs: [], placeholders: [] };
   }
   const seen = [];
+  const placeholders = [];
   for (const item of items) {
     const slug = slugOfUrl(cardUrl(item));
     const tour = slug ? tours.get(slug) : null;
     const subtitle = String(item.subtitle || '');
+    const placeholder = PLACEHOLDER_CARDS[String(item.title || '')];
+    if (placeholder) {
+      placeholders.push(item.title);
+      if (subtitle !== placeholder.subtitle) {
+        fail(
+          `${label}: placeholder card "${item.title}" says "${subtitle}", expected "${placeholder.subtitle}"`
+        );
+      }
+      if (slug !== placeholder.url) {
+        fail(
+          `${label}: placeholder card "${item.title}" points at "${slug}", expected "${placeholder.url}"`
+        );
+      }
+      continue;
+    }
     if (!tour) {
       fail(`${label}: card "${item.title}" does not resolve to a tour page`);
       continue;
@@ -176,17 +204,23 @@ function checkCards(file, label) {
       );
     }
   }
-  return seen;
+  return { slugs: seen, placeholders };
 }
 
-const catalogueSlugs = checkCards(path.join(PAGES, 'ecotours.md'), 'ecotours.md');
-const homeSlugs = checkCards(path.join(PAGES, 'index.md'), 'index.md');
+const catalogue = checkCards(path.join(PAGES, 'ecotours.md'), 'ecotours.md');
+const home = checkCards(path.join(PAGES, 'index.md'), 'index.md');
 
-if (catalogueSlugs.length !== 15) {
-  fail(`ecotours.md: expected 15 cards, found ${catalogueSlugs.length}`);
+// 14 published programme cards + 1 "Coming Soon" placeholder (the endemic
+// birding programme is still being written). When it goes live, relink its
+// card, remove it from PLACEHOLDER_CARDS and raise these two numbers.
+if (catalogue.slugs.length !== 14) {
+  fail(`ecotours.md: expected 14 programme cards, found ${catalogue.slugs.length}`);
 }
-if (homeSlugs.length !== 3) {
-  fail(`index.md: expected 3 cards, found ${homeSlugs.length}`);
+if (catalogue.placeholders.length !== 1) {
+  fail(`ecotours.md: expected 1 placeholder card, found ${catalogue.placeholders.length}`);
+}
+if (home.slugs.length !== 3) {
+  fail(`index.md: expected 3 cards, found ${home.slugs.length}`);
 }
 
 // ---------------------------------------------------------------------------
@@ -195,7 +229,7 @@ if (homeSlugs.length !== 3) {
 {
   const attrs = loadPage(path.join(PAGES, 'index.md'));
   const meta = String((attrs.seo || {}).metaDescription || '');
-  for (const slug of homeSlugs) {
+  for (const slug of home.slugs) {
     const tour = tours.get(slug);
     if (!tour || !tour.priced) continue;
     if (!meta.includes(`$${tour.from}`)) {
