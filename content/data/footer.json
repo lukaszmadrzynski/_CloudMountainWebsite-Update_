@@ -67,8 +67,53 @@
             "type": "Social"
         }
     ],
-    "legalLinks": [],
-    "copyrightText": "© Lijiang Cloud Mountain\n",
+    "legalLinks": [
+        {
+            "type": "Link",
+            "label": "Privacy Notice",
+            "altText": "Privacy Notice",
+            "url": "/privacy",
+            "showIcon": false,
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "elementId": ""
+        },
+        {
+            "type": "Link",
+            "label": "Terms of Use",
+            "altText": "Terms of Use",
+            "url": "/terms",
+            "showIcon": false,
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "elementId": ""
+        },
+        {
+            "type": "Link",
+            "label": "Imprint",
+            "altText": "Imprint",
+            "url": "/imprint",
+            "showIcon": false,
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "elementId": ""
+        },
+        {
+            "type": "Link",
+            "label": "Partner With Us",
+            "altText": "Partner With Us",
+            "url": "/partner-with-us",
+            "showIcon": false,
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "elementId": ""
+        }
+    ],
+    "copyrightText": "© 丽江云山教育咨询有限公司 / Lijiang Cloud Mountain Education Consulting Co., Ltd.\n",
     "colors": "bg-dark-fg-light",
     "type": "Footer",
     "styles": {

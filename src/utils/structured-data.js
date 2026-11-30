@@ -23,7 +23,14 @@
 // into a single <script type="application/ld+json"> tag.
 
 const SITE_NAME = 'Cloud Mountain';
-const SITE_LEGAL_NAME = 'Lijiang Cloud Mountain Education Consulting Co. Ltd.';
+// Registered legal name of the operating entity (USCC 91530702MAD534D13B).
+// "Cloud Mountain" is the brand; this is the name a compliance desk, insurer
+// or regulator will look up. The legal name must appear alongside the brand
+// everywhere, and the two must match the business licence exactly.
+const SITE_LEGAL_NAME_CN = '丽江云山教育咨询有限公司';
+const SITE_LEGAL_NAME_EN = 'Lijiang Cloud Mountain Education Consulting Co., Ltd.';
+const SITE_LEGAL_NAME = `${SITE_LEGAL_NAME_CN} (${SITE_LEGAL_NAME_EN})`;
+const SITE_USCC = '91530702MAD534D13B';
 const SITE_URL = 'https://cloudmountain.top';
 const LOGO_URL = 'https://cloudmountain.top/images/shared/brand/cm-logo-color.png';
 
@@ -83,10 +90,16 @@ function getSocialSameAs() {
 // Spelling variants: many people type "eco tours" (two words) or "eco-tours"
 // (hyphenated) instead of "ecotours" (one word). All three forms are
 // included so the schema.org keywords field covers every common spelling.
+//
+// Keyword policy: no "<place> tour guide" phrasing. Cloud Mountain designs
+// and interprets programmes — it is not a travel agency and does not sell
+// tours — so that wording names a business the site is not. The "<place>
+// guide" / "<place> local guide" / "<place> travel guide" forms describe the
+// people who interpret the programmes and are kept.
 const SITE_KEYWORDS = [
     'Yunnan ecotours', 'Yunnan eco tours', 'Yunnan eco-tours',
-    'Yunnan tours', 'Yunnan guide', 'Yunnan tour guide',
-    'Yunnan local guide', 'Lijiang tours', 'Lijiang tour guide',
+    'Yunnan tours', 'Yunnan guide',
+    'Yunnan local guide', 'Lijiang tours', 'Lijiang local guide',
     'Shangri-La tours', 'Shangri-La tour', 'Dali tours', 'Kunming tours',
     'small group tours Yunnan', 'sustainable tourism Yunnan',
     'cultural tours Yunnan', 'Yunnan cultural heritage', 'Yunnan birding',
@@ -105,8 +118,8 @@ const SITE_KEYWORDS = [
     'responsible tourism Yunnan'
 ];
 
-// Strip simple markdown wrappers from a string. Used to turn "*Price:* $1,776"
-// into "Price: $1,776" before stuffing it into schema fields.
+// Strip simple markdown wrappers from a string. Used to turn "**Price:**
+// on request" into plain text before stuffing it into schema fields.
 function stripMarkdown(s) {
     if (!s) return '';
     return String(s)
@@ -152,11 +165,11 @@ function organizationNode() {
         '@type': 'Organization',
         '@id': ORG_ID,
         name: SITE_NAME,
-        alternateName: SITE_LEGAL_NAME,
-        legalName: SITE_LEGAL_NAME,
+        alternateName: SITE_LEGAL_NAME_EN,
+        legalName: SITE_LEGAL_NAME_CN,
         url: SITE_URL,
         logo: LOGO_URL,
-        description: 'Cloud Mountain is a small, locally-run ecotour company based in Lijiang, Yunnan, China. We design and lead small-group (2-6 guests) sustainable experiences across northwest Yunnan.',
+        description: 'Cloud Mountain (丽江云山教育咨询有限公司, USCC 91530702MAD534D13B) is a content and programme-design company based in Shuhe, Lijiang, Yunnan, China. We design and deliver small-group (2-6 guests) nature and culture programmes across northwest Yunnan: itinerary design, ecology survey methodology, original photography and English-language interpretation. Cloud Mountain is not a travel agency; travel products based on our programmes are contracted and operated by a licensed Yunnan travel agency.',
         keywords: SITE_KEYWORDS.join(', '),
         foundingLocation: 'Lijiang, Yunnan, China',
         areaServed: [
@@ -228,18 +241,24 @@ function businessNode(site) {
     const reviews = site?.reviews || null;
 
     const node = {
-        '@type': ['TravelAgency', 'LocalBusiness', 'TouristInformationCenter'],
+        // Variant A: Cloud Mountain holds NO Travel Agency Business Licence, so
+        // the entity must not be typed as a TravelAgency. It is a programme
+        // design and content company (EducationalOrganization) with a visitor
+        // information function (TouristInformationCenter).
+        '@type': ['LocalBusiness', 'TouristInformationCenter', 'EducationalOrganization'],
         '@id': BUSINESS_ID,
         name: SITE_NAME,
         alternateName: SITE_LEGAL_NAME,
+        legalName: SITE_LEGAL_NAME_CN,
+        identifier: SITE_USCC,
         url: SITE_URL,
         image: LOGO_URL,
         logo: LOGO_URL,
         keywords: SITE_KEYWORDS.join(', '),
-        description: 'Sustainable small-group ecotours in Yunnan, China. Cultural, mountain, and birding experiences led by local guides.',
-        priceRange: '$$',
-        currenciesAccepted: 'USD, CNY',
-        paymentAccepted: 'Cash, Bank Transfer, Credit Card',
+        description: 'Cloud Mountain designs and delivers small-group nature and culture programmes in Lijiang, Shangri-La and Dali, Yunnan: itinerary design, ecology survey methodology, original photography and English-language interpretation. Cloud Mountain is not a travel agency and does not take payments for travel. Travel products based on our programmes are contracted and operated by a licensed Yunnan travel agency.',
+        // No priceRange, no currenciesAccepted, no paymentAccepted: this entity
+        // does not sell travel, does not quote a price and does not take money.
+        // Those fields were false statements in structured data.
         // Local SEO signal — Google Maps tie-in. Use Lijiang Old Town centroid.
         geo: {
             '@type': 'GeoCoordinates',
@@ -537,6 +556,12 @@ function tourSchema(page) {
         };
     }
     if (pricing) {
+        // Only emitted when the page carries a real, numeric price.
+        // extractPricing() reads the legacy `plans` tiers only. The published
+        // `price` field on the half-day and one-day programmes is deliberately
+        // NOT published as an `offers` / `priceSpecification` node: an Offer
+        // node on a site that cannot contract is the same legal problem as the
+        // TravelAgency typing, in a different place.
         // Build-time dynamic dates so the schema doesn't claim expired offers
         // on January 1 of the next year. Generates the current calendar year
         // for the start window and next calendar year-end for the cutoff.

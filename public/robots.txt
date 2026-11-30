@@ -8,8 +8,13 @@
 # prevent accidental future over-blocking in the Cloudflare AI Crawl Control
 # dashboard from silently re-disallowing them.
 #
-# For AI-specific discovery (Markdown for Agents, llms.txt) we also publish
-# /llms.txt and /llms-full.txt — see https://llmstxt.org for the spec.
+# For AI-specific discovery we publish /llms.txt and /llms-full.txt as
+# editorial content catalogues — see https://llmstxt.org for the spec.
+# They carry the published per-person price for the half-day and one-day
+# programmes, NO booking routes and NO sales instructions, because Cloud
+# Mountain does not sell travel. Multi-day programmes are quoted on request.
+# Travel products are contracted and operated by a licensed Yunnan travel
+# agency, which is named to the traveller before any payment is made.
 #
 # Content Signals (https://contentsignals.org/) — explicit AI usage preferences.
 # - ai-train=no: do not use our content to train AI models

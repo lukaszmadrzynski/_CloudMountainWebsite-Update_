@@ -505,29 +505,17 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $741
-        url: /book?tour=Forever+Walk+Adventure&group=2
-      - people: 3-4 People
-        price: $625
-        url: /book?tour=Forever+Walk+Adventure&group=3-4
-      - people: 5-6 People
-        price: $506
-        url: /book?tour=Forever+Walk+Adventure&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Forever+Walk+Adventure
+    subtitle: "Price on request"
     included:
-      text: English-Speaking Coordinator/Guide (Lukasz Madrzynski), Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Accommodation (2 Nights), Private Transportation, Outdoor Travel Insurance.
+      text: "**A 3-day high-altitude trek through the Yulong Snow Mountain range — Wenhai wetland, Jade Dragon alpine meadows and Runangu village.** Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
       notIncluded: Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Coordinators/Guides
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Forever+Walk+Adventure
@@ -566,8 +554,8 @@ sections:
         question: Is this suitable for beginners?
         answer: This tour requires a higher fitness level as you will walk up to 18 km per day at altitudes of 2,400-3,250m. Previous hiking experience is recommended.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 14+ days before the tour. 50% refund for 7-13 days. No refund within 7 days. Weather contingencies always have alternatives.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll take all necessary precautions and adjust the itinerary accordingly.
@@ -579,7 +567,7 @@ sections:
         answer: We provide pickup from any hotel in Lijiang Old Town area. Contact us to arrange an alternative meeting point if needed.
       - type: AccordionItem
         question: What's the accommodation like?
-        answer: You'll stay in family-run guesthouses in Wenhai and Runangu villages, experiencing authentic local hospitality. Rooms are simple but clean.
+        answer: "Accommodation is arranged by the licensed travel agency that contracts with you: family-run guesthouses in Wenhai and Runangu villages, with authentic local hospitality. Rooms are simple but clean."
       - type: AccordionItem
         question: How does this trip support local communities?
         answer: Each booking directly supports local Naxi and Yi communities through village homestays, local guides, and traditional meals. We contribute and are actively involved in local environmental protection and sustainability initiatives in the villages and nature reserves on this trail.
@@ -658,5 +646,5 @@ seo:
   type: Seo
   socialImage: /images/social/natgeo-forever-walk-ecotour.jpg
   metaTitle: NatGeo's Forever Walk Tour | Yunnan Out of Eden Walk Experience
-  metaDescription: "Relive Paul Salopek's 'Out of Eden Walk' as documented in NatGeo's 'Forever Walk: China'. Walk Jade Dragon Snow Mountain trails in Yunnan, China, with a local guide. Small-group Yunnan eco tour."
+  metaDescription: "Three-day walk on Jade Dragon Snow Mountain trails, Yunnan: Paul Salopek's Out of Eden route as filmed for NatGeo's Forever Walk: China. Quoted on request."
 ---

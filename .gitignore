@@ -16,12 +16,17 @@
 /.next/
 /_.next_old/
 /out/
+/.next.disabled.*/
 
 # TypeScript incremental build cache
 /tsconfig.tsbuildinfo
 
 # Internal agent workspace (Mavis)
 /.mavis/
+
+# One-off local probes, disabled by renaming
+/probe.js.disabled
+/validate-posts.disabled
 
 # Backup / preview / orphan images (defense in depth — already cleaned up)
 /**/_backup/

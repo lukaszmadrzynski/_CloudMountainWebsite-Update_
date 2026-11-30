@@ -27,6 +27,7 @@ import FeaturedItemsSection from './sections/FeaturedItemsSection';
 import FeaturedItemsSectionShowMore from './sections/FeaturedItemsSectionShowMore';
 import FeaturedPeopleSection from './sections/FeaturedPeopleSection';
 import FeaturedPostsSection from './sections/FeaturedPostsSection';
+import BlogFilterSection from './sections/BlogFilterSection';
 import GenericSection from './sections/GenericSection';
 import HeroSection from './sections/HeroSection';
 import HighlightsSection from './sections/HighlightsSection';
@@ -77,6 +78,7 @@ const components: Record<string, ComponentType> = {
     FeaturedItemsSectionShowMore,
     FeaturedPeopleSection,
     FeaturedPostsSection,
+    BlogFilterSection,
     GenericSection,
     HeroSection,
     HighlightsSection,

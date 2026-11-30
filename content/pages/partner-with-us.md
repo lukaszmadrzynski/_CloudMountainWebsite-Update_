@@ -244,7 +244,7 @@ sections:
         title: Trusted Reputation
         subtitle: ''
         text: >
-          12+ years of experience with 1,000+ happy travelers and verified sustainable practices. Our reputation speaks for itself.
+          Founders with 12+ years in conservation and ecotourism — 1,000+ guests hosted — and verified sustainable practices. Our reputation speaks for itself.
         image:
           type: ImageBlock
           url: /images/pages/partner-with-us/partner-reputation-icon.png
@@ -688,10 +688,9 @@ isDraft: false
 seo:
   type: Seo
   metaTitle: Partner With Cloud Mountain - Travel Agencies, Schools, Corporate
-  metaDescription: >
-    Join our network of partners and offer exclusive sustainable travel experiences
-    in Yunnan, China. For travel agencies, schools, corporate groups, and
-    sustainability consulting.
+  metaDescription: >-
+    Partner with Cloud Mountain to offer sustainable travel experiences in Yunnan: for travel
+    agencies, schools, corporate groups and sustainability consulting.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:

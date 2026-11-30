@@ -493,29 +493,17 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $458
-        url: /book?tour=Wild+Heart+of+Laojun&group=2
-      - people: 3-4 People
-        price: $385
-        url: /book?tour=Wild+Heart+of+Laojun&group=3-4
-      - people: 5-6 People
-        price: $313
-        url: /book?tour=Wild+Heart+of+Laojun&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Wild+Heart+of+Laojun
+    subtitle: "Price on request"
     included:
-      text: English-Speaking Coordinator/Guide (Lynne Lyu or Lukasz Madrzynski), Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Comfortable Accommodation in Lisu minority Guesthouse, Private Transportation, Outdoor Travel Insurance.
+      text: "**A 2-day wilderness programme through the Laojun Mountains — Laojun forest reserve, the First Bend of the Yangtze, and Naxi, Bai, Pumi and Lisu villages.** Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Coordinators/Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Wild+Heart+of+Laojun
@@ -554,8 +542,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The moderate hiking distance (8-9 km/day) is achievable for most fitness levels, and the nature and culture activities are engaging for all ages.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll adjust the itinerary to indoor nature and culture activities.
@@ -570,7 +558,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports local conservation efforts and community development. We partner with nature reserves for wildlife monitoring, employ local and Lisu guides and community hosts, contribute a portion of proceeds to the local bird watching station and are actively involved in local environmental protection and sustainability initiatives.
+        answer: "work with local and Lisu guides and community hosts"
     badge:
       label: FAQ
       color: text-primary
@@ -646,5 +634,5 @@ seo:
   type: Seo
   socialImage: /images/social/wild-heart-of-lijiang-ecotour.jpg
   metaTitle: Laojun Wild Heart Tour | Yunnan UNESCO Birding + Trekking Ecotour
-  metaDescription: Escape to Laojun Mountain, Yunnan, China. Track Biet Laughingthrush at a village birding station, hike alpine meadows, and stay overnight with a Lisu family. Small-group Yunnan eco tour.
+  metaDescription: "Two days on Laojun Mountain, Yunnan: track Biet's Laughingthrush at a village birding station, alpine meadows, a night with a Lisu family. Quoted on request."
 ---

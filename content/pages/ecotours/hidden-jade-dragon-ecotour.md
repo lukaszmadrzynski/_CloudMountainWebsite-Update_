@@ -323,29 +323,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $242
-        url: /book?tour=Hidden+Jade+Dragon+Adventure&group=2
-      - people: 3-4 People
-        price: $217
-        url: /book?tour=Hidden+Jade+Dragon+Adventure&group=3-4
-      - people: 5-6 People
-        price: $192
-        url: /book?tour=Hidden+Jade+Dragon+Adventure&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Hidden+Jade+Dragon+Adventure
+    price: "$192–$242"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $242, 3–4 people $217, 5–6 people $192. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Guide (Lynne Lyu or Lukasz Madrzynski), Two Local Conservation Guides from Naxi and Yi Villages, Home-Cooked Lunch in Yi Village, Restaurant Dinner in Baisha, Private Transportation, Traditional Hiking Snacks, Outdoor Travel Insurance.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Conservation Guides from Naxi and Yi Villages, Home-Cooked Lunch in Yi Village, Restaurant Dinner in Baisha, Private Transportation, Traditional Hiking Snacks. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Hidden+Jade+Dragon+Adventure
@@ -387,8 +377,8 @@ sections:
         question: What about altitude sickness?
         answer: We ascend gradually. Our guides monitor everyone closely. If symptoms occur, we can rest and descend if needed.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll adjust the itinerary to indoor experiences.
@@ -476,5 +466,5 @@ seo:
   type: Seo
   socialImage: /images/social/hidden-jade-dragon-ecotour.jpg
   metaTitle: Jade Dragon Hidden Trails Tour | Yunnan Ecotour in Lijiang
-  metaDescription: Discover hidden trails on our authentic Yunnan ecotour to Jade Dragon Snow Mountain Nature Reserve, near Lijiang. Hike alpine meadows, yak pastures, and old trade routes. Small-group Yunnan eco tour.
+  metaDescription: "One-day hike into Jade Dragon Snow Mountain Nature Reserve, Yunnan: alpine meadows, yak pastures and old trade paths. From $192 per person."
 ---

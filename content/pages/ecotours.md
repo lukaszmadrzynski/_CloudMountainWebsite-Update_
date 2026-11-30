@@ -54,7 +54,7 @@ sections:
     items:
       - type: FeaturedItem
         title: Naxi Heritage Walk
-        subtitle: from $48 to $68 per person
+        subtitle: from $48 per person
         text: >
           A great introduction to the Lijiang Old Town UNESCO Heritage Site —
           Museums, Parks, Palaces, Landmarks, Hidden Alleys and Local Markets.
@@ -95,7 +95,7 @@ sections:
         tagline: Half-Day | Cultural Heritage Walk
       - type: FeaturedItem
         title: Lijiang's Forgotten Forest
-        subtitle: from $46 to $66 per person
+        subtitle: from $46 per person
         text: >
           A half-day hike through a highland forest — rare orchids, peculiar
           plants, strange fungi, woodland birds, and hilltop views of
@@ -137,7 +137,7 @@ sections:
       - type: FeaturedItem
         title: Living Waters of Lashi
         tagline: Half-Day | Bird Watching
-        subtitle: from $66 to $91 per person
+        subtitle: from $66 per person
         text: >+
           Wander the Lashi Alpine Wetland — join
           a citizen-science bird survey, meet the people rescuing injured
@@ -180,7 +180,7 @@ sections:
       - type: FeaturedItem
         title: Dongba Culture Hands-On
         tagline: Half-Day | Cultural Heritage Workshop
-        subtitle: from $68 to $91 per person
+        subtitle: from $68 per person
         text: >
           Learn to write Dongba pictographs & craft Naxi paper with heritage
           practitioners. Walk Lijiang's hidden alleys. For travelers who'd
@@ -221,7 +221,7 @@ sections:
       - type: FeaturedItem
         title: E-Biking Lijiang Villages
         tagline: Half-Day | Active Village Discovery
-        subtitle: from $72 to $98 per person
+        subtitle: from $72 per person
         text: >
           Ride 10 km through real Naxi villages – vegetable gardens, fruit tree
           groves, century-old courtyards and village life. For travelers who'd
@@ -262,7 +262,7 @@ sections:
       - type: FeaturedItem
         title: Taste of Tea & Horse Road
         tagline: Half-Day | Cultural Culinary Tour
-        subtitle: from $72 to $98 per person
+        subtitle: from $72 per person
         text: >
           Roasted tea over a charcoal brazier, a story by the last caravaneer,
           and Zhongyi Bazaar stalls. For travelers who want to taste the Old
@@ -302,7 +302,7 @@ sections:
               - mr-1
       - type: FeaturedItem
         title: Hidden Jade Dragon
-        subtitle: from $192 to $242 per person
+        subtitle: from $192 per person
         text: >
           Walk pristine wetlands with a local conservationist, visit local families, share a meal
           with village chief and then trek Jade Dragon Snow Mountain
@@ -345,7 +345,7 @@ sections:
       - type: FeaturedItem
         title: Lijiang Heritage In-Depth
         tagline: One Day | Full Naxi Heritage Immersion
-        subtitle: from $128 to $186 per person
+        subtitle: from $128 per person
         text: >-
           A full day inside Lijiang's UNESCO Old Town — Museums,
           Parks, Palaces, Dongba Paper and Writing Workshops, traditional meals, and live Naxi music. For the
@@ -385,7 +385,7 @@ sections:
               - mr-1
       - type: FeaturedItem
         title: Heavenly Valley
-        subtitle: from $182 to $203 per person
+        subtitle: from $182 per person
         text: >
           One day, four ecosystems and hidden minority villages. Hike lake, wetland, grassland, and ancient forest, then end the day in a Yi village on the Tea-Horse Road. For those interested in nature, culture and sustainability.
         image:
@@ -425,7 +425,7 @@ sections:
       - type: FeaturedItem
         title: Shangri-La Monkey Trip
         tagline: Two Days | Tibetan Nature and Culture
-        subtitle: from $358 to $527 per person
+        subtitle: Price on request
         text: >
           Observe endangered Yunnan snub-nosed monkeys in their natural habitat, explore Tibetan highlands and meet friendly locals. This two-day journey weaves wildlife conservation with authentic cultural immersion.
         image:
@@ -464,7 +464,7 @@ sections:
       - type: FeaturedItem
         title: Wild Heart of Lijiang
         tagline: Two Days | Deep Into Wilderness
-        subtitle: from $313 to $458 per person
+        subtitle: Price on request
         text: >
           Dive deep into Lijiang's wild heart. Two days of spectacular landscapes, pristine ancient forests, rare wildlife, and authentic encounters with mountain Lisu etnic group await - far from the tourist crowds.
         image:
@@ -503,7 +503,7 @@ sections:
       - type: FeaturedItem
         title: NatGeo's "Forever Walk"
         tagline: Three Days | Long Hike Experience
-        subtitle: from $506 to $741 per person
+        subtitle: Price on request
         text: >
           Walk in the footsteps of National Geographic's Paul Salopek on this extraordinary three-day journey. Traverse remote villages, ancient trails, and timeless landscapes - slow travel at its most profound.
         image:
@@ -542,7 +542,7 @@ sections:
       - type: FeaturedItem
         title: Yunnan Four Kingdoms
         tagline: Seven Days | Cultural Heritage Loop
-        subtitle: from $1,378 to $1,776 per person
+        subtitle: Price on request
         text: >
           Trace Yunnan's ancient Tea Horse Road through four historical kingdoms and their distinct ethnic groups. Kunming, Dali, Lijiang, and Shangri-La, four kingdoms in seven days, a classic Yunnan experience.
         image:
@@ -581,7 +581,7 @@ sections:
       - type: FeaturedItem
         title: Yunnan Himalaya Foothills
         tagline: Eight Days | Deep North Expedition
-        subtitle: from $1,576 to $1,962 per person
+        subtitle: Price on request
         text: >
           Climb deeper into Himalayan Plateau. Follow the source waters of mighty
           Mekong and Yangtze rivers passing Naxi, Yi, Lisu ethnic villages and rare
@@ -622,11 +622,11 @@ sections:
       - type: FeaturedItem
         title: Yunnan Endemic Birding
         tagline: Seven Days | Endemic Birding
-        subtitle: Coming Soon - Contact us for details
+        subtitle: Price on request
         text: >
           A focused birding journey through Yunnan's 3 distinct ecosystems: alpine
-          wetlands, temperate rainforests and subtropical valleys. Currently in
-          development; contact us for itinerary details and pricing.
+          wetlands, temperate rainforests and subtropical valleys. Specialist
+          birding confirmed on request.
         image:
           type: ImageBlock
           url: /images/tours/endemic-birding/card.webp
@@ -637,9 +637,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Contact Us
+            label: Learn More
             altText: ''
-            url: /contact-us
+            url: /yunnan-endemic-birding-ecotour
             showIcon: false
             icon: arrowRight
             iconPosition: right
@@ -768,10 +768,8 @@ seo:
   type: Seo
   metaTitle: 'Yunnan Eco Tours: Lijiang, Shangri-La, Dali, Kunming'
   metaDescription: >-
-    Small-group Yunnan tours, ecotours and eco tours with a local guide.
-    Cultural heritage routes through Lijiang, Shangri-La, Dali and Kunming,
-    mountain adventures around Meili Snow Mountain, and endemic-birding
-    itineraries. Sustainable travel from $35 per person.
+    Small-group Yunnan tours and ecotours with a local guide: cultural heritage, Meili mountain
+    adventures and endemic birding. Half-day from $48 per person.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:

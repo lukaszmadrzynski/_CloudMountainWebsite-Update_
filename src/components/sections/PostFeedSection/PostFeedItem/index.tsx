@@ -14,6 +14,8 @@ export default function PostFeedItem(props) {
         showExcerpt,
         showDate,
         showAuthor,
+        showCategory,
+        categories,
         hasSectionTitle,
         hoverEffect = 'move-up',
         sectionColors,
@@ -21,6 +23,14 @@ export default function PostFeedItem(props) {
     } = props;
     const TitleTag = hasSectionTitle ? 'h3' : 'h2';
     const hasThumbnail = !!(showThumbnail && post.featuredImage?.url);
+    // Resolve category slug -> label for the optional badge. The post's
+    // `category` field is the slug (e.g. 'cultural-heritage'); the parent
+    // section supplies a `categories` list with matching labels.
+    const categoryLabel = React.useMemo(() => {
+        if (!post?.category || !Array.isArray(categories)) return null;
+        const match = categories.find((c) => c && c.slug === post.category);
+        return match?.label || null;
+    }, [post?.category, categories]);
 
     return (
         <Link
@@ -53,6 +63,14 @@ export default function PostFeedItem(props) {
                     </div>
                 )}
                 <div className="p-5 flex flex-col flex-grow">
+                    {showCategory && categoryLabel && (
+                        <span
+                            className="inline-flex self-start mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium uppercase tracking-wide bg-primary/10 text-primary"
+                            data-sb-field-path="category"
+                        >
+                            {categoryLabel}
+                        </span>
+                    )}
                     <TitleTag className="text-xl font-serif font-semibold text-dark">
                         <span
                             className={classNames(mapCardTitleHoverStyles(hoverEffect, post.colors))}

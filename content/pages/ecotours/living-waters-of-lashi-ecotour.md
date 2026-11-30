@@ -426,29 +426,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $91
-        url: /book?tour=Living+Waters+of+Lashi&group=2
-      - people: 3-4 People
-        price: $79
-        url: /book?tour=Living+Waters+of+Lashi&group=3-4
-      - people: 5-6 People
-        price: $66
-        url: /book?tour=Living+Waters+of+Lashi&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Living+Waters+of+Lashi
+    price: "$66–$91"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $91, 3–4 people $79, 5–6 people $66. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Coordinator/Guide (Lynne Lyu and/or Lukasz Madrzynski), Entrance Fees to Lashi Wetland Park & Bird Museum, Binoculars and Bird Field Cards, Outdoor Travel Insurance.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Entrance Fees to Lashi Wetland Park & Bird Museum, Binoculars and Bird Field Cards. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Living+Waters+of+Lashi
@@ -490,8 +480,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The 4-5 km walk is at a slow pace with frequent stops, achievable for most ages. The bird survey in particular is a hit with kids who enjoy looking for birds and using binoculars.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour runs in light rain (remember to bring umbrellas and/or raincoats). For heavy storms we'll shorten the outdoor boardwalk portions and spend more time at the bird museum and conservation bureau.
@@ -582,5 +572,5 @@ seo:
   type: Seo
   socialImage: /images/social/living-waters-of-lashi-ecotour.jpg
   metaTitle: Lashi Wetland Birding Tour | Yunnan Half-Day Ecotour from Lijiang
-  metaDescription: Half-day Lashi Wetland birding ecotour from Lijiang, Yunnan, China. Walk with local conservationists through alpine wetland, spot Black-necked Cranes (winter) and migratory shorebirds. Small-group Yunnan eco tour.
+  metaDescription: "Half-day birding at Lashi Wetland near Lijiang, Yunnan: Black-necked Cranes in winter, migratory shorebirds, local conservationists. From $66 per person."
 ---

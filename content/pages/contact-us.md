@@ -322,12 +322,10 @@ isDraft: false
 seo:
   type: Seo
   metaTitle: >-
-    Contact Us | Cloud Mountain - Yunnan Tour Guide in Lijiang & Shangri-La
+    Contact Us | Lijiang & Shangri-La
   metaDescription: >-
-    Contact Cloud Mountain to plan a Yunnan tour with a local guide. Reach
-    Lynne Lyu and Lukasz Madrzynski directly by email, phone, WhatsApp or
-    WeChat. Book sustainable Yunnan tours and ecotours in Lijiang, Shangri-La,
-    Dali and Kunming.
+    Contact Cloud Mountain about Yunnan programmes. Reach Lynne Lyu and Lukasz Madrzynski by
+    email, phone, WhatsApp or WeChat. Lijiang, Shangri-La and Dali.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags: []

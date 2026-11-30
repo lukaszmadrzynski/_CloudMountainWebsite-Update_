@@ -9,7 +9,7 @@ seo:
   socialImage: /images/social/yunnan-four-kingdoms-ecotour.jpg
   addTitleSuffix: false
   metaTitle: 7-Day Yunnan Four Kingdoms Tour | Kunming, Dali, Lijiang & Shangri-La
-  metaDescription: Trace Yunnan's ancient Tea Horse Road through four historical kingdoms - Dian of Kunming, Nanzhao of Dali, Mu of Lijiang, and Tibetan Shangri-La. Erhai lakeside, Shibaoshan's 1,000-year-old grottoes, Lijiang Old Town, Tiger Leaping Gorge, and Songzanlin prayer halls. Four kingdoms in seven days, a classic Yunnan experience.
+  metaDescription: "7-day classic Yunnan route through Dian, Nanzhao, Mu and Tibet: Erhai, Shibaoshan's grottoes, Lijiang Old Town and Tiger Leaping Gorge. Quoted on request."
 sections:
 - type: HeroSection
   media:
@@ -507,29 +507,17 @@ sections:
       - pr-4
 - type: SimplifiedPricingSection
   title:
-    text: Tour Cost
+    text: Programme and Quotation
     color: text-dark
     styles:
       self:
         textAlign: center
   badge:
-    label: Transparent Pricing
+    label: Transparent Quotation
     color: text-primary
-  plans:
-  - people: 2 Guests
-    price: $1,776
-    url: /book?tour=Yunnan+Four+Kingdoms&group=2
-  - people: 3-4 Guests
-    price: $1,587
-    url: /book?tour=Yunnan+Four+Kingdoms&group=3-4
-  - people: 5-6 Guests
-    price: $1,378
-    url: /book?tour=Yunnan+Four+Kingdoms&group=5-6
-  contactNote:
-    text: For groups of 1 person or more than 6 people
-    url: /book?tour=Yunnan+Four+Kingdoms
+  subtitle: "Price on request"
   included:
-    text: Lead Coordinator (Lynne Lyu and/or Lukasz Madrzynski), Local Guides/Instructors, All Accommodation (3-4 star hotels and guesthouses), All Meals (B/L/D), All Activity/Workshop Fees, Private Transportation + High-Speed Train Tickets, All Entrance Fees, Outdoor Travel Insurance.
+    text: "**A 7-day cultural loop through the Dian, Nanzhao, Mi and Tibetan cultures — Kunming, Dali, Lijiang and Shangri-La.** Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
     notIncluded: Flights to/from Kunming, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup at Kunming Changshui Airport, Train Station or Hotel | Return: Send-off to Kunming Airport, Train Station or any other location within Kunming.'
   bookingUrl: /book?tour=Yunnan+Four+Kingdoms
@@ -563,31 +551,34 @@ sections:
   items:
   - type: AccordionItem
     question: How is the accommodation?
-    answer: During the whole journey, we will stay in comfortable rooms with private bathrooms in 3-4 star hotels and guesthouses. Depending on the number or guests and composition of the group there are options for big bed, two beds and family rooms based on your preferences.
+    answer: "Accommodation is arranged by the licensed travel agency that contracts with you. During the journey you stay in comfortable rooms with private bathrooms in 3-4 star hotels and traditional guesthouses. Room types (one large bed, two beds or family rooms) depend on group size and composition, and are confirmed before you pay."
   - type: AccordionItem
     question: Can the trip start or end in Lijiang or Dali instead of Kunming?
     answer: Yes - the loop is flexible. We can arrange other variants. Contact us for route adjustments and quote.
   - type: AccordionItem
     question: What about altitude in Shangri-La?
-    answer: Shangri-La sits at 3,300m. The itinerary climbs gradually (Kunming 1,900m -> Dali 2,000m -> Lijiang 2,400m -> Shangri-La 3,300m), which most guests handle without issue. Lukasz and Lynne are experiences in high-altitude travel.
+    answer: "The programme is designed and delivered by Cloud Mountain's founders, who have extensive high-altitude travel experience."
   - type: AccordionItem
     question: Can dietary requirements be accommodated?
     answer: Yes - vegetarian, vegan, halal, gluten-free, and most allergies are no problem. We will make sure to confirm dietary requirements with you prior to the journey.
   - type: AccordionItem
     question: How do we travel between cities?
-    answer: High-speed trains for Kunming to Dali (2 hr) and Shangri-La to Kunming (4-5 hr). Private air-conditioned vehicle with professional driver for all road segments.
+    answer: "Travel between cities is arranged by the licensed travel agency that contracts with you: high-speed train for Kunming–Dali (2 hr) and Shangri-La–Kunming (4-5 hr), and a private air-conditioned vehicle with a professional driver for all road segments."
   - type: AccordionItem
     question: Can this trip be combined with the Yunnan Himalaya Foothills tour?
-    answer: Yes - the two itineraries connect naturally at Lijiang. A combined 12-14 day tour (Kunming to Lijiang via the Four Kingdoms, then the Himalaya Foothills) is a popular option. Please contact us for the combined trip itinerary and costs.
+    answer: "Please contact us for the combined trip itinerary; pricing for the combined route is quoted by the licensed travel agency that contracts with you."
   - type: AccordionItem
     question: Is the Songzanlin Monastery visit included?
-    answer: Yes - the Songzanlin Monastery on Day 6 morning is one of the cultural highlights of the trip. Park entry and guiding are part of the package.
+    answer: "Yes - the Songzanlin Monastery on Day 6 morning is one of the cultural highlights of the trip. Entry and guiding arrangements are confirmed separately by the licensed travel agency that contracts with you."
   - type: AccordionItem
     question: What is the best season for this tour?
     answer: Year-round. October-December is the most popular (autumn colors, blue skies, mild). March-May is also excellent (spring blossoms, fewer tourists). Summer (Jun-Aug) is greener but rainier. Winter (Jan-Feb) is cool but generally sunny.
   - type: AccordionItem
     question: How does this trip support sustainable development?
     answer: We support locally-owned hotels, restaurants and drivers wherever possible. Each booking directly supports the local culture preservation through fees and donations to heritage sites, practitioners, workshops, museums and traditional worship spots. Using fast trains for the longest distances of the journey cuts our overall carbon emissions and supports public transportation system. Throughout the journey you will hear us talk passionately about our engagement in sustainability initiatives across the region, your booking helps to fund our continued work in this field. We hope this journey will not only create unforgettable memories but also result in a deeper understanding of challenges and solutions to a more sustainable future.
+  - type: AccordionItem
+    question: "What are the booking and cancellation terms?"
+    answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
   badge:
     label: FAQ
     color: text-primary

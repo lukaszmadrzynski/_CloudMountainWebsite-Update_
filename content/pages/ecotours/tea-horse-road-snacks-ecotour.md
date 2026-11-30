@@ -426,29 +426,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $98
-        url: /book?tour=Tea+%26+Horse+Road+Snacks&group=2
-      - people: 3-4 People
-        price: $86
-        url: /book?tour=Tea+%26+Horse+Road+Snacks&group=3-4
-      - people: 5-6 People
-        price: $72
-        url: /book?tour=Tea+%26+Horse+Road+Snacks&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Tea+%26+Horse+Road+Snacks
+    price: "$72–$98"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $98, 3–4 people $86, 5–6 people $72. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Coordinator/Guide (Lynne Lyu or Lukasz Madrzynski), Local Caravaneer Guide, Entrance Fees to Tea & Horse Road Museum, Traditional Roasted Tea Ceremony, All Food Tastings, Outdoor Travel Insurance.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Caravaneer Guide, Entrance Fees to Tea & Horse Road Museum, Traditional Roasted Tea Ceremony, Food Tastings. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Tea+%26+Horse+Road+Snacks
@@ -487,8 +477,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The slow pace and 2-3 km walk are achievable for most ages. Note that some market snacks (spicy, fried) may be too strong for very young children.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour continues during light rain. For heavy storms we'll adjust to spend more time indoors (covered sections of bazaar, museum and caravaneer's courtyard house).
@@ -582,5 +572,5 @@ seo:
   type: Seo
   socialImage: /images/social/tea-horse-road-snacks-ecotour.jpg
   metaTitle: Tea & Horse Road Tour | Yunnan Culinary Walking Experience in Lijiang
-  metaDescription: Taste the ancient Tea & Horse Road on this half-day Yunnan culinary walking tour in Lijiang. Sip traditional roasted tea, try Naxi snacks, and explore cobblestone lanes with a local guide. Small-group Yunnan eco tour.---
+  metaDescription: "Half-day Tea & Horse Road culinary walk in Lijiang, Yunnan: roasted tea, Naxi snacks and cobblestone lanes with a local guide. From $72 per person."
 ---

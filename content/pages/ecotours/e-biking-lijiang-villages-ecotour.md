@@ -510,29 +510,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $98
-        url: /book?tour=E-Biking+Lijiang+Villages&group=2
-      - people: 3-4 People
-        price: $85
-        url: /book?tour=E-Biking+Lijiang+Villages&group=3-4
-      - people: 5-6 People
-        price: $72
-        url: /book?tour=E-Biking+Lijiang+Villages&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=E-Biking+Lijiang+Villages
+    price: "$72–$98"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $98, 3–4 people $85, 5–6 people $72. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Coordinator/Guide (Lukasz Madrzynski), E-Bike and Helmet, Gongfu Tea Ceremony, Green Bean Ice Creams, Outdoor Travel Insurance.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. E-Bike and Helmet, Gongfu Tea Ceremony, Green Bean Ice Creams. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=E-Biking+Lijiang+Villages
@@ -574,11 +564,11 @@ sections:
         question: Is this suitable for children?
         answer: Only 16+ year olds are legally allowed to ride E-bikes on their own in China. Please contact us if you would like your younger child to join you as your passenger.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies are treated as exceptions and are fully refunded.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
-        answer: This is a seasonal ecotour that happens during dry season with very little chances of rain. However, in case of rain we might need to cancel the tour and will fully refund your fee.
+        answer: "This is a seasonal ecotour that happens during dry season, with very little chance of rain. If weather makes the route unsafe, the contracting agency applies its published terms for rescheduling or cancellation, and those terms are set out in your travel contract."
       - type: AccordionItem
         question: Are there any skill requirements?
         answer: Basic bike-riding skill is enough. The route is mostly on flat village roads and e-bike handles the slight inclinations well.
@@ -666,5 +656,5 @@ seo:
   type: Seo
   socialImage: /images/social/e-biking-lijiang-villages-ecotour.jpg
   metaTitle: E-Biking Lijiang Villages Tour | Yunnan Half-Day Naxi Village Ride
-  metaDescription: Pedal through authentic Naxi villages on a quality e-bike from Lijiang Old Town, Yunnan, China. Visit courtyard homes, a hidden church, and farm fields with a local guide. Small-group half-day Yunnan eco tour.
+  metaDescription: "Half-day e-bike ride from Lijiang Old Town into Naxi villages, Yunnan: courtyard homes, a hidden church and farm fields. From $72 per person."
 ---

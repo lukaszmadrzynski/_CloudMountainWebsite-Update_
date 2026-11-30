@@ -9,7 +9,7 @@ seo:
   socialImage: /images/social/yunnan-endemic-birding-ecotour.jpg
   addTitleSuffix: false
   metaTitle: 7-Day Yunnan Endemic Birding — Lashi, Laojun & Baihualing
-  metaDescription: A focused small-group birding tour of northwest Yunnan. Three ecosystems, one critically-endemic bird (Biet's Laughingthrush), and the Laojun Mountain birding station. 7 days, 200-300 species target, IUCN-aligned.
+  metaDescription: "7-day small-group birding route through northwest Yunnan: three ecosystems, the Laojun Mountain birding station, 200-300 species target. Quoted on request."
 sections:
 - type: HeroSection
   media:
@@ -507,29 +507,17 @@ sections:
       - pr-4
 - type: SimplifiedPricingSection
   title:
-    text: Tour Cost
+    text: Programme and Quotation
     color: text-dark
     styles:
       self:
         textAlign: center
   badge:
-    label: Transparent Pricing
+    label: Transparent Quotation
     color: text-primary
-  plans:
-  - people: 2 Guests
-    price: $3,950
-    url: /book?tour=Yunnan+Endemic+Birding&group=2
-  - people: 3 Guests
-    price: $3,650
-    url: /book?tour=Yunnan+Endemic+Birding&group=3
-  - people: 4 Guests
-    price: $3,500
-    url: /book?tour=Yunnan+Endemic+Birding&group=4
-  contactNote:
-    text: For single-guest bookings or groups of 5+
-    url: /book?tour=Yunnan+Endemic+Birding
+  subtitle: "Price on request"
   included:
-    text: Lead Coordinator (Lukasz Madrzynski, IUCN-CEC Asia awardee), Local Birding Guides (Laojun station + Hou Tiguo at Baihualing), 1 Swarovski 8x42 binocular per guest + 1 shared spotting scope, All Accommodation (4-star equivalent or village homestay), All Meals (B/L/D), Private Transportation, All Park + Reserve Entrance Fees, Outdoor Travel Insurance.
+    text: "**A specialist birding programme across three ecosystems of north-west Yunnan — the Lashi alpine wetland, the Laojun Mountain birding station and Hou Tiguo's Baihualing ridge.** Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
     notIncluded: International Flights to/from Lijiang, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup: 10 AM at Lijiang Sanyi Airport (LJG) or your Lijiang Old Town hotel | Return: ~6 PM at Lijiang Sanyi Airport'
   bookingUrl: /book?tour=Yunnan+Endemic+Birding
@@ -575,16 +563,16 @@ sections:
     answer: Laojun Mountain station sits at 2,800m with day-walks up to 3,500m. Baihualing ranges 1,400-2,600m. The itinerary is built with gradual acclimatization (Lashi 2,440m on Day 1, then progression to higher elevations). Most guests adjust comfortably in 24-48 hours.
   - type: AccordionItem
     question: Can the trip be extended to 8 days?
-    answer: 'Yes - the 8-day version adds a second day at either Laojun or Baihualing. We recommend the extra day at Baihualing because it has 5x the species count of Laojun and weather buffer. Surcharge: ~$600/person.'
+    answer: "The 8-day variant is quoted separately by the licensed travel agency that contracts with you."
   - type: AccordionItem
-    question: What's the cancellation policy?
-    answer: Full refund if cancelled 90+ days before departure. 75% refund for 60-89 days. 50% refund for 30-59 days. No refund within 30 days. We strongly recommend travel insurance.
+    question: "What are the booking and cancellation terms?"
+    answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
   - type: AccordionItem
     question: When is the best time of year?
     answer: March-May and October-November are the two prime windows. Spring (Apr-May) is best for passerine migration and breeding plumage. Autumn (Oct-Nov) is best for raptors and winter visitors. Summer is rainy; winter is colder but still productive.
   - type: AccordionItem
     question: How does this trip support conservation?
-    answer: Cloud Mountain is an IUCN member. Trip fees include payments to the Laojun Mountain birding station and Hou Tiguo's Baihualing team. We do not take guests to commission-paying shops, and we contribute trip-list data to local conservation bureaus for monitoring purposes.
+    answer: "Payments made through the licensed travel agency that contracts with you go to the Laojun Mountain birding station and to Hou Tiguo's Baihualing team."
   badge:
     label: FAQ
     color: text-primary

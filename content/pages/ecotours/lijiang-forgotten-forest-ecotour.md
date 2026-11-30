@@ -479,29 +479,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $66
-        url: /book?tour=Lijiang+Forgotten+Forest+Adventure&group=2
-      - people: 3-4 People
-        price: $58
-        url: /book?tour=Lijiang+Forgotten+Forest+Adventure&group=3-4
-      - people: 5-6 People
-        price: $46
-        url: /book?tour=Lijiang+Forgotten+Forest+Adventure&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Lijiang+Forgotten+Forest+Adventure
+    price: "$46–$66"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $66, 3–4 people $58, 5–6 people $46. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Guides/Biodiversity Experts (Lynne and/or Lukasz), Transfer to the Park Entrance, Traditional Local Hiking Snacks, Binoculars for Birdwatching.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Transfer to the Park Entrance, Traditional Local Hiking Snacks, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide.'
       meetingPoint: 'Morning: 8:00 AM pickup | Afternoon: 2:00 PM pickup - Your Lijiang hotel or preferred location.'
     bookingUrl: /book?tour=Lijiang+Forgotten+Forest+Adventure
@@ -540,8 +530,8 @@ sections:
         question: Is this suitable for beginners?
         answer: Yes! This is a moderate-level tour suitable for most fitness levels. You'll walk 5-6 km on forest trails at altitudes of 2,400-2,700m.
       - type: AccordionItem
-        question: "What's the cancellation policy?"
-        answer: Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: This is a seasonal ecotour that happens during the rainy season. Expect sudden showers and have your raincoat/umbrella handy. Activities continue in light to moderate rain. For safety during heavy storms, we'll adjust the itinerary accordingly.
@@ -632,5 +622,5 @@ seo:
   type: Seo
   socialImage: /images/social/lijiang-forgotten-forest-ecotour.jpg
   metaTitle: Lijiang Forgotten Forest Tour | Yunnan Biodiversity Half-Day Ecotour
-  metaDescription: Discover the Forgotten Forest, a hidden biodiversity hotspot near Lijiang, Yunnan. Rare orchids, birds, and virgin broadleaf forest with a local naturalist guide. Small-group half-day Yunnan eco tour.
+  metaDescription: "Half-day walk into Lijiang's Forgotten Forest, Yunnan: rare orchids, birds and virgin broadleaf forest with a naturalist guide. From $46 per person."
 ---

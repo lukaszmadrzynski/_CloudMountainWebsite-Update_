@@ -43,7 +43,7 @@ The listing cards in `content/pages/ecotours.md` (the `EcotourFilterSection.item
 - type: FeaturedItem                  # 2 spaces
   title: <Tour Name>                   # 2 spaces (sibling of type)
   tagline: Half-Day | <...>            # 2 spaces
-  subtitle: from $X to $Y per person    # 2 spaces
+  subtitle: from $X per person             # 2 spaces
   text: >                              # 2 spaces
     <one-paragraph description>        # 4 spaces
   image:                               # 2 spaces
@@ -83,3 +83,46 @@ Every ecotour must have a `card.webp` in `/images/tours/<slug>/` (16:9, ~30-50KB
 3. `content/pages/partner/travel-agencies.md` — partner/agency page cards
 
 **Bug pattern:** Refactor scripts that update only `ecotours.md` miss the homepage + partner page references. After any card image replacement, grep for the old filename in `content/**/*.md` to verify all three locations.
+
+## Pricing split (2026-11-29): day programmes priced, multi-day on request
+
+Half-day and one-day programmes (9 of 15) publish a per-person price. Multi-day
+programmes (2+ days, 6) keep `subtitle: Price on request` and publish no price.
+
+The price lives in the `SimplifiedPricingSection` of each programme page as three
+optional fields:
+
+```yaml
+- type: SimplifiedPricingSection          # 2 spaces
+  price: "$48–$68"                       # the range, rendered as the headline
+  priceLabel: "per person"               # label under the headline
+  priceNote: "Group rates: 2 people $68, 3–4 people $58, 5–6 people $48. Solo travellers and groups of more than 6 are quoted on request."
+```
+
+**How it works:**
+- `SimplifiedPricingSection` has **no model** in `sources/local/models/`, so
+  `price` / `priceLabel` / `priceNote` pass straight through to the component.
+- The sticky booking bar derives its from-price by taking the **lowest number** in
+  `price` (`$48–$68` → "From $48 /person"). See `PageLayout`.
+- Card subtitles on `content/pages/ecotours.md` and `content/pages/index.md` carry
+  the **from-price only**: `from $48 per person`.
+- The numbers are Cloud Mountain's own pre-audit published rates (recoverable from
+  git HEAD `content/pages/ecotours/*.md`). **Before deploy, the contracting
+  agency's rate card must match them.** A published price the agency does not
+  honour is 《旅游法》 art. 35 exposure (false product information), not a copy problem.
+- The price is repeated by hand in the catalogue cards, the home cards, the home
+  meta description, the cost FAQ answer and the two AI files. **Run
+  `npm run verify:prices` before any deploy** — it fails if any copy drifts from
+  the tour page YAML, if a card does not resolve to its programme page, or if a
+  quote-on-request programme carries a price.
+- The agency attribution did not move: the `included.text` line ("Travel insurance
+  is arranged by the contracting travel agency." on day pages, the full contracting
+  sentence on multi-day pages), the cancellation FAQ answer, and `/terms/` §3.
+
+### Files:
+- `content/pages/ecotours/*.md` — the 15 programme pages (9 priced, 6 on request)
+- `scripts/verify-prices.js` — price consistency check (`npm run verify:prices`)
+- `src/components/sections/SimplifiedPricingSection/index.tsx` — renders the price block
+- `src/components/layouts/PageLayout/index.tsx` — sticky-bar from-price
+- `content/pages/terms.md` — §3 states the split
+- `public/llms.txt`, `public/llms-full.txt` — day prices, no booking links

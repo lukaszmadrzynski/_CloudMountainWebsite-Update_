@@ -83,7 +83,7 @@ sections:
       clients unforgettable, sustainable travel experiences in one of China's
       most captivating destinations.
     text: >
-      With 12+ years of experience and over 5,000 happy travelers, Cloud Mountain
+      Founded by operators with 12+ years of experience and over 5,000 guests hosted, Cloud Mountain
       is the premier choice for sustainable travel experiences in Yunnan. Our
       partnership program gives travel agencies exclusive access to:
     actions: []
@@ -292,7 +292,7 @@ sections:
       - type: FeaturedItem
         title: Naxi Heritage Walk
         tagline: Half-Day | Cultural Heritage
-        subtitle: from ¥480 per person
+        subtitle: Price on request
         text: >
           Perfect for clients with limited time. Immerse in UNESCO World
           Heritage Lijiang Old Town.
@@ -318,7 +318,7 @@ sections:
       - type: FeaturedItem
         title: Hidden Jade Dragon
         tagline: One Day | Off-the-beaten-path
-        subtitle: from ¥1,920 per person
+        subtitle: Price on request
         text: >
           Escape the crowds. Hidden temples, pristine wetlands, and village
           homestays await.
@@ -344,7 +344,7 @@ sections:
       - type: FeaturedItem
         title: Shangri-La Monkey Trip
         tagline: Two Days | Tibetan Culture
-        subtitle: from ¥3,400 per person
+        subtitle: Price on request
         text: >
           Track endangered snub-nosed monkeys, explore Tibetan highlands,
           and sleep in a 400-year-old monastery.

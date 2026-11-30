@@ -8,6 +8,7 @@
         "prebuild": "node scripts/generate-sitemap.js && node scripts/generate-image-dims.js",
         "sitemap": "node scripts/generate-sitemap.js",
         "dims": "node scripts/generate-image-dims.js",
+        "verify:prices": "node scripts/verify-prices.js",
         "start": "next start"
     },
     "dependencies": {

@@ -535,29 +535,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $186
-        url: /book?tour=Lijiang+Heritage+In-Depth&group=2
-      - people: 3-4 People
-        price: $152
-        url: /book?tour=Lijiang+Heritage+In-Depth&group=3-4
-      - people: 5-6 People
-        price: $128
-        url: /book?tour=Lijiang+Heritage+In-Depth&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Lijiang+Heritage+In-Depth
+    price: "$128–$186"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $186, 3–4 people $152, 5–6 people $128. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Coordinator/Guide (Lynne Lyu or Lukasz Madrzynski), Local Dongba Heritage Experts, All Entrance Fees (Heritage Museum, Black Dragon Pond Park, Mu Palace), Dongba Workshop Materials, Crossing-Bridge Noodles Lunch, Lijiang Specialty Dinner, Naxi Ancient Music Performance, Outdoor Travel Insurance.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Dongba Heritage Experts, Entrance Fees (Heritage Museum, Black Dragon Pond Park, Mu Palace), Dongba Workshop Materials, Crossing-Bridge Noodles Lunch, Lijiang Specialty Dinner, Naxi Ancient Music Performance. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 9:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Lijiang+Heritage+In-Depth
@@ -596,8 +586,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The 7-8 km walk is at a slow pace with frequent stops, achievable for most ages. The scavenger hunt in particular is a hit with kids.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives or rescheduling.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour runs in light rain. For heavy storms we'll shorten the outdoor activities and spend more time indoors (museums, palaces, workshops etc.).
@@ -688,5 +678,5 @@ seo:
   type: Seo
   socialImage: /images/social/lijiang-heritage-in-depth-ecotour.jpg
   metaTitle: Lijiang Heritage In-Depth Tour | Full-Day Yunnan Naxi Culture Experience
-  metaDescription: "Spend a full day inside Lijiang UNESCO Old Town in Yunnan, China: Heritage Museum, Black Dragon Pond, Dongba pictograph workshop, Mu Palace, Wenchang Palace, and Naxi Ancient Music. Small-group Yunnan cultural tour."
+  metaDescription: "Full day inside Lijiang UNESCO Old Town, Yunnan: Heritage Museum, Black Dragon Pond, Dongba pictograph workshop, Mu Palace and Naxi music. From $128 per person."
 ---

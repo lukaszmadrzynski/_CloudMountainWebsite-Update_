@@ -58,7 +58,7 @@ sections:
       - type: EcotourCard
         title: Naxi Heritage Walk
         tagline: Half-Day | Cultural Heritage Walk
-        subtitle: from $48 to $68 per person
+        subtitle: from $48 per person
         text: >-
           Wander through a UNESCO World Heritage Site where ancient Naxi culture comes alive. Discover hidden courtyards, bustling markets, and panoramic mountain views on this immersive half-day journey.
         image:
@@ -97,7 +97,7 @@ sections:
       - type: EcotourCard
         title: 'Hidden Jade Dragon'
         tagline: One Day | Off-the-beaten-path
-        subtitle: from $192 to $242 per person
+        subtitle: from $192 per person
         text: >
           Leave the tourist trails behind! Join a nature conservation patrol through sacred mountains, visit hidden villages, and share a traditional meal with local Yi minority family on this off-the-beaten-path adventure.
 
@@ -135,15 +135,15 @@ sections:
               - ml-1
               - mr-1
       - type: EcotourCard
-        title: Shangri-La Monkey Trip
-        tagline: Two Days | Tibetan Nature and Culture
-        subtitle: from $358 to $527 per person
+        title: Yunnan Himalaya Foothills
+        tagline: Eight Days | Deep North Expedition
+        subtitle: Price on request
         text: >-
-          Observe endangered Yunnan snub-nosed monkeys in their natural habitat, explore Tibetan highlands and meet friendly locals. This two-day journey weaves wildlife conservation with authentic cultural immersion.
+          Climb deeper into the Himalayan Plateau. Follow the source waters of the mighty Mekong and Yangtze rivers past Naxi, Yi and Lisu villages and rare ecosystems to the sacred Tibetan Mount Kawagebo.
         image:
           type: ImageBlock
-          url: /images/tours/shangri-la-monkey/card.webp
-          altText: Shangri-La Monkey Trip Eco Tour Yunnan - Wildlife and Natur
+          url: /images/tours/himalaya-foothills/card.webp
+          altText: Meili Snow Mountain, the snow-capped range at dawn
           elementId: ''
           styles:
             self:
@@ -152,7 +152,7 @@ sections:
           - type: Button
             label: Learn More
             altText: ''
-            url: /shangri-la-monkey-trip-ecotour
+            url: /yunnan-himalaya-foothills-ecotour
             showIcon: false
             icon: arrowRight
             iconPosition: right
@@ -281,7 +281,7 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          12+ years of experience with 1,000+ happy travelers. Professional
+          Founders with 12+ years in conservation and ecotourism — 1,000+ guests hosted. Professional
           guides and comprehensive safety standards for peace of mind.
         image:
           type: ImageBlock
@@ -339,7 +339,7 @@ sections:
           - pr-4
   - type: TripAdvisorReviews
     ratings: 5
-    reviewCount: 50
+    reviewCount: 19
   - type: DividerSection
     title: Divider
     colors: bg-neutral-fg-dark
@@ -482,5 +482,5 @@ seo:
   socialImage: /images/shared/brand/cm-social-preview.webp
   addTitleSuffix: false
   metaTitle: Yunnan Ecotours | Cloud Mountain - Sustainable Adventures in Lijiang and Shangri-La
-  metaDescription: Small-group Yunnan ecotours and eco tours with a local guide in Lijiang, Shangri-La, Dali, and Kunming. Sustainable cultural, mountain, and birding itineraries. Three flagship 7-day tours from $1,378 per person.
+  metaDescription: "Small-group Yunnan ecotours: a half-day Naxi Heritage Walk from $48, one-day Hidden Jade Dragon trek from $192, eight-day Yunnan Himalaya Foothills on request."
 ---

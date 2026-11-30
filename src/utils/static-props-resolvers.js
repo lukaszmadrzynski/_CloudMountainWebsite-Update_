@@ -103,5 +103,41 @@ const StaticPropsResolvers = {
     },
     FeaturedPeopleSection: (props, data, debugContext) => {
         return resolveReferences(props, ['people'], data.objects, debugContext);
+    },
+    BlogFilterSection: (props, data, debugContext) => {
+        // Resolve posts: the MD has posts: ['content/pages/blog/<slug>.md'] as
+        // strings; turn them into actual post objects with author + category refs
+        // resolved. Categories config is inline (slug + label) so no resolution.
+        // Note: we resolve manually because BlogFilterSection is not in the
+        // models registry, so isRefField('BlogFilterSection','posts') is false.
+        // Also: globSync returns backslashes on Windows, but MD stores paths
+        // with forward slashes — we register BOTH keys in fileToContent.
+        const postsRaw = Array.isArray(props.posts) ? props.posts : [];
+        const fileToContent = {};
+        for (const o of data.objects) {
+            const rawId = o.__metadata?.id;
+            if (!rawId) continue;
+            fileToContent[rawId] = o;
+            fileToContent[rawId.replace(/\\/g, '/')] = o;
+            if (o.__metadata?.normalizedId) fileToContent[o.__metadata.normalizedId] = o;
+        }
+        const resolvedPosts = postsRaw
+            .map((id) => {
+                if (!id) return null;
+                const obj = fileToContent[id] || fileToContent[id.replace(/\\/g, '/')];
+                if (!obj) return null;
+                // Only resolve `author` (a file-path reference). Do NOT include
+                // `category` here — `category` is a slug string ('cultural-heritage'),
+                // NOT a file path. resolveReferences treats every string it sees
+                // as an ID lookup, so passing it through would wipe category to
+                // undefined. The slug is exactly what BlogFilterSection's
+                // `post.category === cat.slug` matching needs.
+                return resolveReferences(obj, ['author'], data.objects, debugContext);
+            })
+            .filter(Boolean);
+        return {
+            ...props,
+            posts: resolvedPosts
+        };
     }
 };

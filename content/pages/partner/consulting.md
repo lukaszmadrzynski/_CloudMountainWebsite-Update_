@@ -79,7 +79,7 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      Cloud Mountain brings 12+ years of hands-on sustainable tourism
+      Cloud Mountain brings founders with 12+ years of hands-on sustainable tourism
       experience and IUCN partnership credentials to your consulting needs.
     text: >
       We help DMCs, destinations, and organizations develop and implement
@@ -261,7 +261,7 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          12+ years of boots-on-the-ground sustainable tourism
+          Founders with 12+ years of boots-on-the-ground sustainable tourism
           operations in diverse environments.
         image:
           type: ImageBlock

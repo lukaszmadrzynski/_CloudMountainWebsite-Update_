@@ -421,29 +421,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $91
-        url: /book?tour=Dongba+Culture+Hands-On&group=2
-      - people: 3-4 People
-        price: $79
-        url: /book?tour=Dongba+Culture+Hands-On&group=3-4
-      - people: 5-6 People
-        price: $68
-        url: /book?tour=Dongba+Culture+Hands-On&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Dongba+Culture+Hands-On
+    price: "$68–$91"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $91, 3–4 people $79, 5–6 people $68. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Coordinator/Guide (Lynne Lyu or Lukasz Madrzynski), Local Naxi Heritage Experts, Workshop Materials (Brush, Ink, Handmade Dongba Paper), Workshop Fees, Outdoor Travel Insurance.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Naxi Heritage Experts, Workshop Materials (Brush, Ink, Handmade Dongba Paper), Workshop Fees. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (souvenirs, etc.), Voluntary Gratuities for the Guide.'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel.'
     bookingUrl: /book?tour=Dongba+Culture+Hands-On
@@ -482,8 +472,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This tour is family-friendly. The 3 km walk is at a slow pace with frequent stops, achievable for most ages. The hands-on paper-making and pictograph writing are a hit with kids.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives or rescheduling.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour runs in light and medium rain. Have your umbrellas and/or raincoats handy. We will spend big portions of the tour in indoor workshops.
@@ -574,5 +564,5 @@ seo:
   type: Seo
   socialImage: /images/social/dongba-culture-hands-on-ecotour.jpg
   metaTitle: Dongba Culture Hands-On Tour | Yunnan Naxi Writing Workshop in Lijiang
-  metaDescription: Learn the ancient Dongba pictographs and craft traditional Naxi paper in Lijiang UNESCO Old Town, Yunnan, China. A hands-on half-day workshop led by a Naxi cultural guide. Small-group Yunnan cultural tour.
+  metaDescription: "Half-day Dongba pictograph and Naxi papermaking workshop in Lijiang Old Town, Yunnan, led by a Naxi cultural guide. From $68 per person."
 ---

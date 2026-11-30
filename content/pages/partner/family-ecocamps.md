@@ -347,7 +347,7 @@ seo:
     Looking for fun & educational family holidays in Yunnan, China? Cloud
     Mountain's Family EcoCamps offer unforgettable adventures for kids 5+.
     Explore nature, culture, and monkey conservation in Lijiang & Shangri-La.
-    Book your sustainable family trip today!
+    Plan your sustainable family trip with us.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:

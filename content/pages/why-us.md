@@ -464,7 +464,7 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          We partner with local businesses, employ local guides, and ensure that
+          We partner with local businesses, work with local guides, and ensure that
           our ecotours directly benefit the people and economies of the regions we
           visit in China.
         image:
@@ -692,7 +692,6 @@ sections:
       environment, celebrates local cultures, and creates unforgettable
       memories. Explore the wonders of Yunnan with Us!
 
-
       </div>
 
     actions:
@@ -767,12 +766,10 @@ isDraft: false
 seo:
   type: Seo
   metaTitle: >-
-    Yunnan Tour Guide & Local Guide | Cloud Mountain - Lijiang & Shangri-La
-  metaDescription: >
-    Meet your Yunnan tour guide: a Yunnan-born lead coordinator plus local guides
-    in every region (Bai in Dali, Naxi in Lijiang, Tibetan in Shangri-La). Small-
-    group sustainable Yunnan tours, ecotours, and private guide services from
-    Lijiang.
+    Yunnan Local Experts | Lijiang & Shangri-La
+  metaDescription: >-
+    Meet the people behind Cloud Mountain: a Yunnan-born coordinator and local Naxi, Bai and
+    Tibetan specialists. Small-group sustainable tours from Lijiang.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:

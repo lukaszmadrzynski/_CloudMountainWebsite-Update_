@@ -9,7 +9,7 @@ seo:
   socialImage: /images/social/lijiang-meili-deep-dive-ecotour.jpg
   addTitleSuffix: false
   metaTitle: 8-Day Yunnan Himalaya Foothills Ecotour - Deep Into Lijiang & Shangri-La
-  metaDescription: A focused 7-day Lijiang-based deep dive into the Northwest Yunnan of legends. Black Dragon Pond, Hidden Jade Dragon, Tiger Leaping Gorge, Songzanlin, the Great Bend of the Yangtze, Kawagebo sunrise, and the rare Yunnan Snub-nosed Monkey.
+  metaDescription: "8-day northwest Yunnan expedition from Lijiang: Tiger Leaping Gorge, Songzanlin, the Great Bend of the Yangtze, Kawagebo sunrise and the Snub-nosed Monkey."
 sections:
 - type: HeroSection
   media:
@@ -593,29 +593,17 @@ sections:
       - pr-4
 - type: SimplifiedPricingSection
   title:
-    text: Tour Cost
+    text: Programme and Quotation
     color: text-dark
     styles:
       self:
         textAlign: center
   badge:
-    label: Transparent Pricing
+    label: Transparent Quotation
     color: text-primary
-  plans:
-  - people: 2 Guests
-    price: $1,962
-    url: /book?tour=Yunnan+Himalaya+Foothills&group=2
-  - people: 3-4 Guests
-    price: $1,791
-    url: /book?tour=Yunnan+Himalaya+Foothills&group=3-4
-  - people: 5-6 Guests
-    price: $1,576
-    url: /book?tour=Yunnan+Himalaya+Foothills&group=5-6
-  contactNote:
-    text: For groups of 1 person or more than 6 people
-    url: /book?tour=Yunnan+Himalaya+Foothills
+  subtitle: "Price on request"
   included:
-    text: Lead Coordinator (Lynne Lyu or Lukasz Madrzynski), Local Guides, All Accommodation (3-4 star hotels and traditional guesthouses), All Meals (B/L/D), Private Transportation, All Entrance Fees, Outdoor Travel Insurance.
+    text: "**An 8-day expedition from Lijiang into the north-west Yunnan highlands — Meili Snow Mountain, Kawagebo sunrise, Tiger Leaping Gorge and the Weixi snub-nosed monkey habitat.** Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
     notIncluded: International Flights to/from Lijiang, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup:  Lijiang Sanyi Airport (LJG) ,Train Station or anywhere else in Lijiang Valley | Return: 9 PM at Lijiang Sanyi Airport'
   bookingUrl: /book?tour=Yunnan+Himalaya+Foothills
@@ -655,7 +643,7 @@ sections:
     answer: Near-100% on Day 6 morning at the Weixi-Yunnan Snub-nosed Monkey National Park with a local ranger guide. The monkeys are habituated to researchers and we observe them in the wild (not at a zoo).
   - type: AccordionItem
     question: What about altitude in Deqin and Meili?
-    answer: Deqin sits at 3,500m, the Feilai viewpoint is at 3,600m. The itinerary climbs gradually (Lijiang 2,400m -> Shangri-La 3,300m -> Deqin 3,550m) to acclimatize. Lukasz and Lynne are trained in high-altitude travel and we carry oxygen and emergency medication.
+    answer: "The programme is designed and delivered by Cloud Mountain's founders, who are trained in high-altitude travel; oxygen and emergency medication travel with the route."
   - type: AccordionItem
     question: How do we visit the Snub-nosed Monkey park?
     answer: The Weixi-Yunnan Snub-nosed Monkey National Park is a working research site. We partner with the local conservation rangers who take small groups on a controlled walk into the habitat. The monkeys are wild (not caged) but habituated to conservationists and researchers.
@@ -664,13 +652,16 @@ sections:
     answer: 2-6 guests. Smaller groups work better for this trip because some of the access points have limited capacity.
   - type: AccordionItem
     question: Can this trip be combined with the Yunnan Four Kingdoms loop?
-    answer: Yes - the two itineraries connect naturally at Lijiang. A combined 12-14 day tour (Kunming to Lijiang via the Four Kingdoms, then the Himalaya Foothills) is a popular option. Please contact us for the combined trip itinerary and costs.
+    answer: "Please contact us for the combined trip itinerary; pricing for the combined route is quoted by the licensed travel agency that contracts with you."
   - type: AccordionItem
     question: What is the best season for this tour?
     answer: October-December is prime (clear skies, autumn colors, best chance of clear Kawagebo sunrise). March-May also works (spring blossoms, more rain risk for sunrise). June-September is monsoon - lower success rate for the mountain views.
   - type: AccordionItem
     question: How does this trip support conservation and local communities?
     answer: Each booking directly supports the local culture and nature preservation through fees and donations to cultural sites, heritage practitioners, and nature reserves (eg. Yunnan Snub-nosed Monkey National Park). Our local guides are all engaged in nature conservation and this tour directly supports their efforts through guiding fees. We use locally-owned hotels, restaurants, and guesthouses that directly support sustainable development in those communities. Throughout the journey you will hear us talk passionately about our engagement in sustainability initiatives across the region, your booking helps to fund our continued work in this field. We hope this journey will not only create unforgettable memories but also result in a deeper understanding of challenges and solutions to a more sustainable future.
+  - type: AccordionItem
+    question: "What are the booking and cancellation terms?"
+    answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
   badge:
     label: FAQ
     color: text-primary

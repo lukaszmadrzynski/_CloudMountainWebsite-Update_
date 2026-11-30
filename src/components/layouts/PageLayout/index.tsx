@@ -18,20 +18,27 @@ export default function PageLayout(props) {
     const pageSlug = page.__metadata?.fields?.slug?.value || page.slug || '';
     const isEcotourTemplate = pageSlug.includes('ecotour-page-template');
     
-    // Extract price data from SimplifiedPricingSection for StickyBookingBar
+    // Extract price data from SimplifiedPricingSection for StickyBookingBar.
+    // Half-day and one-day programmes publish a per-person price range (e.g.
+    // "$48–$68") and the bar shows the from-price. Multi-day programmes
+    // publish no price, so the bar shows "Price on request". There is
+    // deliberately NO fallback price: a hard-coded default would publish a
+    // price the site does not actually quote.
     const pricingSection = sections.find(s => s.__metadata?.modelName === 'SimplifiedPricingSection');
     let stickyBookingBarData: { price?: string; bookingUrl?: string; tourTitle?: string } = {};
-    
-    if (pricingSection?.plans && pricingSection.plans.length > 0) {
-        // Find the lowest price (remove $ and parse as number)
-        const prices = pricingSection.plans.map((plan: { price: string }) => {
-            const priceNum = parseInt(plan.price.replace(/[^0-9]/g, ''), 10);
-            return priceNum;
-        }).filter((p: number) => !isNaN(p));
-        
-        const lowestPrice = prices.length > 0 ? Math.min(...prices) : 340;
+
+    if (pricingSection) {
+        const published = String(pricingSection.price ?? '');
+        const planPrices = (pricingSection.plans || [])
+            .map((plan: { price: string }) => parseInt(String(plan.price ?? '').replace(/[^0-9]/g, ''), 10))
+            .filter((p: number) => !isNaN(p));
+        const numbers = [
+            ...(published.match(/\d+/g) || []).map(Number).filter((n: number) => !isNaN(n)),
+            ...planPrices
+        ];
+
         stickyBookingBarData = {
-            price: `$${lowestPrice}`,
+            price: numbers.length > 0 ? `$${Math.min(...numbers)}` : 'Price on request',
             bookingUrl: pricingSection.bookingUrl || '/book',
             tourTitle: (page.title || '').replace(/\s*Ecotour\s*/gi, '').trim()
         };

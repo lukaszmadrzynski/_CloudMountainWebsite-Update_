@@ -1,5 +1,6 @@
 import * as React from 'react';
 import classNames from 'classnames';
+import Markdown from 'markdown-to-jsx';
 import Section from '../Section';
 import TitleBlock from '../../blocks/TitleBlock';
 import { Badge } from '../../atoms';
@@ -17,6 +18,12 @@ interface SimplifiedPricingSectionProps {
     badge?: any;
     title?: any;
     subtitle?: string;
+    /** Published per-person price, e.g. "$48–$68". Only the half-day and
+        one-day programmes carry one; multi-day programmes omit it and keep
+        the "Price on request" subtitle. */
+    price?: string;
+    priceLabel?: string;
+    priceNote?: string;
     plans?: PricingPlan[];
     contactNote?: {
         text: string;
@@ -32,7 +39,7 @@ interface SimplifiedPricingSectionProps {
 }
 
 export default function SimplifiedPricingSection(props: SimplifiedPricingSectionProps) {
-    const { elementId, colors, backgroundImage, badge, title, subtitle, plans = [], contactNote, included, bookingUrl, styles = {} } = props;
+    const { elementId, colors, backgroundImage, badge, title, subtitle, price, priceLabel, priceNote, plans = [], contactNote, included, bookingUrl, styles = {} } = props;
 
     return (
         <Section
@@ -48,8 +55,26 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                 {subtitle && (
                     <p className="text-gray-600 mt-3 text-lg">{subtitle}</p>
                 )}
-                
-                {/* Pricing Cards */}
+
+                {/* Published price — half-day and one-day programmes only.
+                    Multi-day programmes ship without a `price` and keep the
+                    "Price on request" subtitle above. */}
+                {price && (
+                    <div className="mt-6">
+                        <div className="text-5xl font-bold text-[#5ebb46]">{price}</div>
+                        {priceLabel && (
+                            <div className="text-gray-400 text-sm mt-1">{priceLabel}</div>
+                        )}
+                        {priceNote && (
+                            <p className="text-gray-500 text-sm mt-4 max-w-2xl mx-auto">{priceNote}</p>
+                        )}
+                    </div>
+                )}
+
+                {/* Pricing Cards — legacy tier layout, retained for pages that
+                    still use `plans`. The itinerary pages publish a single
+                    `price` instead, so this block stays empty. */}
+                {plans.length > 0 && (
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
                     {plans.map((plan, index) => (
                         <a
@@ -70,6 +95,7 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                         </a>
                     ))}
                 </div>
+                )}
                 
                 {/* Contact Note - Italic Style */}
                 {contactNote && (
@@ -90,7 +116,14 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                         {included.text && (
                             <div className="mt-6">
                                 <h4 className="text-lg font-semibold text-gray-800 mb-2">What's Included</h4>
-                                <p className="text-gray-600">{included.text.replace(/\*\*/g, '')}</p>
+                                <div className="text-gray-600">
+                                    <Markdown options={{
+                                        overrides: {
+                                            p: { props: { className: 'mb-3 leading-relaxed' } },
+                                            strong: { props: { className: 'font-semibold text-gray-800' } }
+                                        }
+                                    }}>{included.text}</Markdown>
+                                </div>
                             </div>
                         )}
                         {included.notIncluded && (

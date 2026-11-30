@@ -400,29 +400,19 @@ sections:
           - pr-4
   - type: SimplifiedPricingSection
     title:
-      text: EcoTour Costs
+      text: Programme and Quotation
       color: text-dark
       styles:
         self:
           textAlign: center
     badge:
-      label: Transparent Pricing
+      label: Transparent Quotation
       color: text-primary
-    plans:
-      - people: 2 People
-        price: $203
-        url: /book?tour=Lijiang+Heavenly+Valley&group=2
-      - people: 3-4 People
-        price: $196
-        url: /book?tour=Lijiang+Heavenly+Valley&group=3-4
-      - people: 5-6 People
-        price: $182
-        url: /book?tour=Lijiang+Heavenly+Valley&group=5-6
-    contactNote:
-      text: For groups of 1 person or more than 6 people
-      url: /book?tour=Lijiang+Heavenly+Valley
+    price: "$182–$203"
+    priceLabel: "per person"
+    priceNote: "Group rates: 2 people $203, 3–4 people $196, 5–6 people $182. Solo travellers and groups of more than 6 are quoted on request."
     included:
-      text: English-Speaking Guide (Lynne Lyu or Lukasz Madrzynski), Local Guide, Traditional Local Lunch and Dinner, Private Transportation, Entrance Tickets, Binoculars for Birdwatching, Outdoor Travel Insurance.
+      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Guide, Traditional Local Lunch and Dinner, Private Transportation, Entrance Tickets, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Lijiang+Heavenly+Valley
@@ -461,8 +451,8 @@ sections:
         question: Is this suitable for beginners?
         answer: Yes! This is a mild-level tour suitable for all fitness levels. You'll walk 5-6 km on gentle trails at altitudes of 2,400-3,250m.
       - type: AccordionItem
-        question: What's the cancellation policy?
-        answer: Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives.
+        question: "What are the booking and cancellation terms?"
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll adjust the itinerary to indoor cultural experiences and conservation center visits.
@@ -477,7 +467,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation?
-        answer: Each booking directly supports local conservation efforts and community development. We partner with wetland conservation bureaus, employ local Naxi and Yi guides, and contribute to local environmental protection initiatives. Your bird survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it.
+        answer: "work with local Naxi and Yi guides"
     badge:
       label: FAQ
       color: text-primary
@@ -553,5 +543,5 @@ seo:
   type: Seo
   socialImage: /images/social/lijiang-heavenly-valley-ecotour.jpg
   metaTitle: Lijiang Heavenly Valley Tour | Full-Day Yunnan Alpine Ecotour
-  metaDescription: Experience alpine wetland, grassland and forest ecosystems on this full-day Yunnan ecotour in Lijiang Heavenly Valley. Explore biodiversity with a local guide. Small-group Yunnan eco tour.
+  metaDescription: "Full-day alpine wetland and forest ecology walk in Lijiang Heavenly Valley, Yunnan, with a local guide. From $182 per person."
 ---
