@@ -126,3 +126,61 @@ optional fields:
 - `src/components/layouts/PageLayout/index.tsx` — sticky-bar from-price
 - `content/pages/terms.md` — §3 states the split
 - `public/llms.txt`, `public/llms-full.txt` — day prices, no booking links
+
+## Meta descriptions (2026-11-30): one source, two verifiers
+
+Every page's `<meta name="description">` comes from `metaDescription` inside the
+YAML `seo:` block of `content/pages/**.md`. The block sits **before**
+`sections:` on `index.md` and `yunnan-classic-grand-loop-ecotour.md`, and
+**after** it everywhere else.
+
+**The verifiers assert on the text, not on the length — read them before rewriting:**
+
+- `scripts/verify-prices.js` — the home meta must carry the from-price of every
+  priced home card (`$48`, `$192`) and must not say "Prices on request".
+- `verify_home_cards.py` — the home meta must contain "half-day", "one-day",
+  "eight-day", "Naxi Heritage Walk", "Hidden Jade Dragon",
+  "Yunnan Himalaya Foothills" and "on request"; it must **not** contain
+  "seven to eight days" or "Three flagship tours".
+- `verify_final.py` — the Himalaya Foothills meta must say **8-day** and must
+  not say 7-day; the home meta must again match "half-day / one-day / eight-day".
+
+**Length:** every built page is now 125–160 characters. Google truncates around
+160 on desktop; `audit_build.py` flags over 170 and under 70.
+
+**When rewriting, preserve each file's shape:** a `>-` / `>` block scalar stays
+a block scalar; an inline scalar stays inline and **double-quoted** (a plain
+scalar breaks on `: ` inside the text); the BOM stays (`content/pages/ecotours.md`
+and the birding page carry one); and every file keeps its own line endings —
+most are LF, but the blog posts and `partner/*.md` are CRLF.
+
+**Pricing in meta:** the 9 priced programmes carry their from-price
+("From $48 per person"). The 6 on-request programmes must carry **no** `$`
+amount — they say "Quoted on request".
+
+**Gotcha:** a frontmatter's closing `---` once got glued onto the end of a
+`metaDescription` value, so the published meta description literally ended with
+"---". If a page's description ends in odd punctuation in the build, check the
+raw frontmatter before rewriting it.
+
+## Decisions taken in the 2026-11-30 pre-publish sweep
+
+- The 4 multi-day programmes that still published a price on the **live** site
+  (Wild Heart $313, Shangri-La $358, Four Kingdoms $1,378, Himalaya Foothills
+  $1,576) now read "Price on request". The live site published a price for 13
+  of 15 programmes; the published site publishes one for 9 of 15. That removes
+  the price anchor from the two highest-value programmes — a deliberate
+  commercial choice, not an oversight.
+- The 7 blog URLs (`/blog/` plus 6 posts) are allowed to 404. No inbound links
+  exist from any public page and none from the web, so no redirect was added.
+- The reviews carousel (`PostFeedCarouselImpl.tsx`) got a keyboard-reachable
+  pause button (WCAG 2.2.2), and `activeIndex` became the single source of
+  truth for the dot highlight. It renders only on the hidden blog index, so
+  both fixes are latent until the blog is un-hidden.
+- `SITE_KEYWORDS` carries no "<place> tour guide" phrasing — Cloud Mountain is
+  not a travel agency. The "<place> guide" / "<place> local guide" forms
+  describe the people who interpret the programmes and are kept.
+
+**Still open before deploy:** the contracting agency's rate card must match the
+9 published day prices, and Cloudflare AI Search must be re-indexed after the
+deploy — it serves the old prices and the old refund wording until then.
