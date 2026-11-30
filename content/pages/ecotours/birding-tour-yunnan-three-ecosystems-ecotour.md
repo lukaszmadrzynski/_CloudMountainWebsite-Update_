@@ -2,7 +2,7 @@
 type: PageLayout
 title: Yunnan Endemic Birding — Three Ecosystems
 slug: /yunnan-endemic-birding-ecotour
-isDraft: false
+isDraft: true
 addTitleSuffix: true
 seo:
   type: Seo

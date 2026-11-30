@@ -37,7 +37,13 @@ function tourFiles() {
   return fs
     .readdirSync(TOURS)
     .filter((f) => f.endsWith('.md'))
-    .map((f) => path.join(TOURS, f));
+    .map((f) => path.join(TOURS, f))
+    .filter((file) => {
+      // A draft programme stays in the repo while it is being written, but it is
+      // not published, so it is not part of the price contract. (The endemic
+      // birding programme is the only one today.)
+      return loadPage(file).isDraft !== true;
+    });
 }
 function sectionOf(attrs, type) {
   return (attrs.sections || []).find((s) => s && s.type === type);
@@ -135,8 +141,8 @@ const requestSlugs = new Set([...tours.entries()].filter(([, t]) => !t.priced).m
 if (pricedSlugs.size !== 9) {
   fail(`expected 9 priced programmes, found ${pricedSlugs.size}`);
 }
-if (requestSlugs.size !== 6) {
-  fail(`expected 6 on-request programmes, found ${requestSlugs.size}`);
+if (requestSlugs.size !== 5) {
+  fail(`expected 5 on-request programmes, found ${requestSlugs.size}`);
 }
 
 // ---------------------------------------------------------------------------
@@ -144,9 +150,10 @@ if (requestSlugs.size !== 6) {
 // ---------------------------------------------------------------------------
 // Programmes that are not ready to be sold yet keep a "Coming Soon" card that
 // points at /contact-us instead of a price card. The programme page itself
-// stays in the repo while it is being written. When a programme is finished,
-// relink its card to the programme page, give it a real subtitle and drop the
-// entry here.
+// stays in the repo as a draft (isDraft: true) while it is being written, so
+// it is published nowhere and carries no price. When a programme is finished,
+// relink its card to the programme page, give it a real subtitle, clear
+// isDraft and drop the entry here.
 const PLACEHOLDER_CARDS = {
   'Yunnan Endemic Birding': {
     subtitle: 'Coming Soon - Contact us for details',
