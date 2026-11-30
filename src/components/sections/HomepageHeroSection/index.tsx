@@ -116,7 +116,7 @@ export default function HomepageHeroSection(props: HomepageHeroSectionProps) {
                     <div className="flex flex-wrap justify-center sm:justify-end items-center gap-6" data-sb-field-path=".actions">
                         {/* First button - green primary with darker shadow */}
                         <div style={buttonShadow}>
-                            <Action {...actions[0]} label={actions[0]?.label === 'Explore EcoTours' ? 'View Ecotours' : actions[0]?.label} />
+                            <Action {...actions[0]} label={actions[0]?.label === 'Explore EcoTours' ? 'View EcoTours' : actions[0]?.label} />
                         </div>
                         {/* Second button - transparent with white border, same size as first button */}
                         {actions[1] && (
