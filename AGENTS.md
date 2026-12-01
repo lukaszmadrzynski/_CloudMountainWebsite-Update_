@@ -254,11 +254,10 @@ No refund within 48 hours." (with or without a weather sentence), while
 hours / no refund within 24 hours". `/terms/` §3 states the rule and keeps
 the agency attribution, because the day-page FAQs no longer name the agency.
 
-**Known deviation:** the old-town cost FAQ quotes the live "$35 per person
-(group of 5-6) ... up to $55 per person for a solo traveler" next to the
-published "$48-$68" price block. `scripts/verify-prices.js` accepts it
-explicitly (`LIVE_FAQ_PRICES`). Do not "fix" it silently — it is a
-deliberate choice and it is on the open list.
+**One permitted difference from the live FAQ:** the old-town cost answer
+drops the live "$35 per person ... up to $55" figures and points at the price
+block instead, so the page cannot quote two different prices. Every other FAQ
+answer on the nine day pages is byte-identical to the live site.
 
 The verifier suites were moved to the new contract: `verify_build.py` and
 `verify_final.py` check the two FAQ contracts per page type, and no longer
