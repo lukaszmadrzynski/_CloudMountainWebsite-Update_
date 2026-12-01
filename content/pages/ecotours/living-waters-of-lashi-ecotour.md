@@ -436,7 +436,7 @@ sections:
       color: text-primary
     price: "$66–$91"
     priceLabel: "per person"
-    priceNote: "Group rates: 2 people $91, 3–4 people $79, 5–6 people $66. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Rates for your party: 2 people $91, 3–4 people $79, 5–6 people $66. Solo travellers and groups of more than 6 are quoted on request."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Entrance Fees to Lashi Wetland Park & Bird Museum, Binoculars and Bird Field Cards. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'

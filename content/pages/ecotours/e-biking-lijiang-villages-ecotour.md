@@ -520,7 +520,7 @@ sections:
       color: text-primary
     price: "$72–$98"
     priceLabel: "per person"
-    priceNote: "Group rates: 2 people $98, 3–4 people $85, 5–6 people $72. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Rates for your party: 2 people $98, 3–4 people $85, 5–6 people $72. Solo travellers and groups of more than 6 are quoted on request."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. E-Bike and Helmet, Gongfu Tea Ceremony, Green Bean Ice Creams. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'

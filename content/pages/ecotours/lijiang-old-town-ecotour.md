@@ -408,7 +408,7 @@ sections:
       color: text-primary
     price: "$48–$68"
     priceLabel: "per person"
-    priceNote: "Group rates: 2 people $68, 3–4 people $58, 5–6 people $48. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Rates for your party: 2 people $68, 3–4 people $58, 5–6 people $48. Solo travellers and groups of more than 6 are quoted on request."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Traditional Local Snacks. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide.'
@@ -468,7 +468,7 @@ sections:
         answer: Year-round, but spring (March-May) and autumn (October-November) are the most pleasant. Mornings are quieter than afternoons. Winter days are cool but sunny; summer is the rainy season and the Old Town is busiest. The half-day format works in any season.
       - type: AccordionItem
         question: How much does a Lijiang Old Town tour cost?
-        answer: "Our half-day Naxi Heritage Walking Tour is $48–$68 per person: $68 each for two travellers, $58 for three to four, $48 for five or six. Solo travellers and groups of more than six are quoted on request by the licensed travel agency that contracts with you. Private departures and full-day extensions to Black Dragon Pool or Jade Dragon Snow Mountain can be arranged through our contracting travel agency."
+        answer: "Our half-day Naxi Heritage Walking Tour is $48–$68 per person: $68 each for two travellers, $58 for three to four, $48 for five or six. Solo travellers and groups of more than six are quoted on request by the licensed travel agency that contracts with you. Departures on your own dates and full-day extensions to Black Dragon Pool or Jade Dragon Snow Mountain can be arranged through our contracting travel agency."
       - type: AccordionItem
         question: Do I need a tour guide for Lijiang Old Town, or can I explore on my own?
         answer: "You can absolutely walk the Old Town on your own - it's free and open. A local Naxi guide adds context you won't get from a map: which lanes matter, the Dongba pictographs above doorways, why this teahouse survived the 1996 earthquake, where to find the quiet courtyard. Most of our guests say the guide is the difference between a walk and a memory."

@@ -96,7 +96,7 @@ optional fields:
 - type: SimplifiedPricingSection          # 2 spaces
   price: "$48–$68"                       # the range, rendered as the headline
   priceLabel: "per person"               # label under the headline
-  priceNote: "Group rates: 2 people $68, 3–4 people $58, 5–6 people $48. Solo travellers and groups of more than 6 are quoted on request."
+  priceNote: "Rates for your party: 2 people $68, 3–4 people $58, 5–6 people $48. Solo travellers and groups of more than 6 are quoted on request."
 ```
 
 **How it works:**

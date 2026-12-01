@@ -333,7 +333,7 @@ sections:
       color: text-primary
     price: "$192–$242"
     priceLabel: "per person"
-    priceNote: "Group rates: 2 people $242, 3–4 people $217, 5–6 people $192. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Rates for your party: 2 people $242, 3–4 people $217, 5–6 people $192. Solo travellers and groups of more than 6 are quoted on request."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Conservation Guides from Naxi and Yi Villages, Home-Cooked Lunch in Yi Village, Restaurant Dinner in Baisha, Private Transportation, Traditional Hiking Snacks. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'

@@ -431,7 +431,7 @@ sections:
       color: text-primary
     price: "$68–$91"
     priceLabel: "per person"
-    priceNote: "Group rates: 2 people $91, 3–4 people $79, 5–6 people $68. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Rates for your party: 2 people $91, 3–4 people $79, 5–6 people $68. Solo travellers and groups of more than 6 are quoted on request."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Naxi Heritage Experts, Workshop Materials (Brush, Ink, Handmade Dongba Paper), Workshop Fees. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (souvenirs, etc.), Voluntary Gratuities for the Guide.'
