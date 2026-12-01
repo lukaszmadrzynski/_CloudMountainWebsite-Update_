@@ -586,8 +586,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The 7-8 km walk is at a slow pace with frequent stops, achievable for most ages. The scavenger hunt in particular is a hit with kids.
       - type: AccordionItem
-        question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        question: "What's the cancellation policy?"
+        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives or rescheduling."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour runs in light rain. For heavy storms we'll shorten the outdoor activities and spend more time indoors (museums, palaces, workshops etc.).

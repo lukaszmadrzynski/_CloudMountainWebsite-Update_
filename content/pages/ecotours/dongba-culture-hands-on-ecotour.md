@@ -472,8 +472,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This tour is family-friendly. The 3 km walk is at a slow pace with frequent stops, achievable for most ages. The hands-on paper-making and pictograph writing are a hit with kids.
       - type: AccordionItem
-        question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        question: "What's the cancellation policy?"
+        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives or rescheduling."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour runs in light and medium rain. Have your umbrellas and/or raincoats handy. We will spend big portions of the tour in indoor workshops.

@@ -451,8 +451,8 @@ sections:
         question: Is this suitable for beginners?
         answer: Yes! This is a mild-level tour suitable for all fitness levels. You'll walk 5-6 km on gentle trails at altitudes of 2,400-3,250m.
       - type: AccordionItem
-        question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        question: "What's the cancellation policy?"
+        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll adjust the itinerary to indoor cultural experiences and conservation center visits.
@@ -466,8 +466,8 @@ sections:
         question: What language do the guides speak?
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
-        question: How does this trip support conservation?
-        answer: "work with local Naxi and Yi guides"
+        question: "How does this trip support conservation?"
+        answer: "Each booking directly supports local conservation efforts and community development. We partner with wetland conservation bureaus, employ local Naxi and Yi guides, and contribute to local environmental protection initiatives. Your bird survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it."
     badge:
       label: FAQ
       color: text-primary

@@ -377,8 +377,8 @@ sections:
         question: What about altitude sickness?
         answer: We ascend gradually. Our guides monitor everyone closely. If symptoms occur, we can rest and descend if needed.
       - type: AccordionItem
-        question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        question: "What's the cancellation policy?"
+        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll adjust the itinerary to indoor experiences.

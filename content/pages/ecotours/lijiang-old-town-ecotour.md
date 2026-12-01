@@ -449,8 +449,8 @@ sections:
         question: Is this suitable for children?
         answer: Yes! This walking tour is family-friendly. The moderate walking distance (5-6 km) is achievable for most ages with plenty of rest stops.
       - type: AccordionItem
-        question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        question: "What's the cancellation policy?"
+        answer: "Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours."
       - type: AccordionItem
         question: Can I customize the tour?
         answer: Yes, we can adjust the route and timing based on your interests. Contact us to discuss customization options.
@@ -467,8 +467,8 @@ sections:
         question: When is the best time to visit Lijiang Old Town?
         answer: Year-round, but spring (March-May) and autumn (October-November) are the most pleasant. Mornings are quieter than afternoons. Winter days are cool but sunny; summer is the rainy season and the Old Town is busiest. The half-day format works in any season.
       - type: AccordionItem
-        question: How much does a Lijiang Old Town tour cost?
-        answer: "Our half-day Naxi Heritage Walking Tour is $48–$68 per person: $68 each for two travellers, $58 for three to four, $48 for five or six. Solo travellers and groups of more than six are quoted on request by the licensed travel agency that contracts with you. Departures on your own dates and full-day extensions to Black Dragon Pool or Jade Dragon Snow Mountain can be arranged through our contracting travel agency."
+        question: "How much does a Lijiang Old Town tour cost?"
+        answer: "Our half-day Naxi Heritage Walking Tour starts at $35 per person (group of 5-6) and goes up to $55 per person for a solo traveler. Private guide upgrades and full-day extensions to Black Dragon Pool or Jade Dragon Snow Mountain are available - contact us for a quote."
       - type: AccordionItem
         question: Do I need a tour guide for Lijiang Old Town, or can I explore on my own?
         answer: "You can absolutely walk the Old Town on your own - it's free and open. A local Naxi guide adds context you won't get from a map: which lanes matter, the Dongba pictographs above doorways, why this teahouse survived the 1996 earthquake, where to find the quiet courtyard. Most of our guests say the guide is the difference between a walk and a memory."

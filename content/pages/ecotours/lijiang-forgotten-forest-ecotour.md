@@ -530,8 +530,8 @@ sections:
         question: Is this suitable for beginners?
         answer: Yes! This is a moderate-level tour suitable for most fitness levels. You'll walk 5-6 km on forest trails at altitudes of 2,400-2,700m.
       - type: AccordionItem
-        question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        question: "What's the cancellation policy?"
+        answer: "Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours."
       - type: AccordionItem
         question: What happens if it rains?
         answer: This is a seasonal ecotour that happens during the rainy season. Expect sudden showers and have your raincoat/umbrella handy. Activities continue in light to moderate rain. For safety during heavy storms, we'll adjust the itinerary accordingly.

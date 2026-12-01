@@ -564,11 +564,11 @@ sections:
         question: Is this suitable for children?
         answer: Only 16+ year olds are legally allowed to ride E-bikes on their own in China. Please contact us if you would like your younger child to join you as your passenger.
       - type: AccordionItem
-        question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        question: "What's the cancellation policy?"
+        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies are treated as exceptions and are fully refunded."
       - type: AccordionItem
-        question: What happens if it rains?
-        answer: "This is a seasonal ecotour that happens during dry season, with very little chance of rain. If weather makes the route unsafe, the contracting agency applies its published terms for rescheduling or cancellation, and those terms are set out in your travel contract."
+        question: "What happens if it rains?"
+        answer: "This is a seasonal ecotour that happens during dry season with very little chances of rain. However, in case of rain we might need to cancel the tour and will fully refund your fee."
       - type: AccordionItem
         question: Are there any skill requirements?
         answer: Basic bike-riding skill is enough. The route is mostly on flat village roads and e-bike handles the slight inclinations well.
