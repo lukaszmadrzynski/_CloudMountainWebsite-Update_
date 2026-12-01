@@ -99,6 +99,11 @@ optional fields:
   priceNote: "Rates for your party: 2 people $68, 3–4 people $58, 5–6 people $48. Solo travellers and groups of more than 6 are quoted on request."
 ```
 
+**A published booking is always the traveller's own party** — it never shares with
+strangers. That is what makes "private" honest on the page: the hero may promise
+it and the price note may say "Rates for your party". Do not "fix" the hero word
+by changing it to "small-group", and do not reintroduce "Group rates:".
+
 **How it works:**
 - `SimplifiedPricingSection` has **no model** in `sources/local/models/`, so
   `price` / `priceLabel` / `priceNote` pass straight through to the component.
