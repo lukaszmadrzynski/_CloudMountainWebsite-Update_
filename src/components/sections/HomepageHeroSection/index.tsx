@@ -102,10 +102,12 @@ export default function HomepageHeroSection(props: HomepageHeroSectionProps) {
                     </h1>
                 )}
 
-                {/* The tagline is a subheading, set at body size. */}
+                {/* Subtitle. A heading, so it takes the headline typeface
+                    (Roboto Slab) - the body copy belongs in the text slot
+                    below, which stays in the body typeface. */}
                 {subtitle && (
-                    <h2 className={classNames("text-sm sm:text-base md:text-lg max-w-4xl leading-relaxed font-normal mb-3", subtitleColorClass)} style={mediumShadow} data-sb-field-path=".subtitle">
-                        <span dangerouslySetInnerHTML={{ __html: subtitle }} style={{ display: 'block' }} />
+                    <h2 className={classNames("text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-1 sm:mb-2 leading-tight", subtitleColorClass)} style={intenseShadow} data-sb-field-path=".subtitle">
+                        <span dangerouslySetInnerHTML={{ __html: subtitle }} style={{ display: 'block', lineHeight: '1.4', paddingTop: '8px' }} />
                     </h2>
                 )}
                 

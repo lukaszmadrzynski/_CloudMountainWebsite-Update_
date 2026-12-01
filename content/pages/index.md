@@ -15,7 +15,7 @@ sections:
     title:
       text: 'Private EcoTours<br/>in Yunnan'
       color: text-dark
-    subtitle: 'Expert guides. Deep encounters. Lasting impact.'
+    text: 'Expert guides. Deep encounters. Lasting impact.'
     actions:
       - type: Button
         label: Explore EcoTours
