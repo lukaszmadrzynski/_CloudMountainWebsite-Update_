@@ -211,3 +211,27 @@ it counts the priced / on-request split.
 When a programme goes live: clear `isDraft`, relink its card to the programme
 page, give it a real subtitle, remove it from `PLACEHOLDER_CARDS`, and raise
 the expected counts in `scripts/verify-prices.js`.
+
+## Typefaces: heading slots vs body slots
+
+`tailwind.config.js` sets the headline typeface on `h1,h2,h3,h4,h5,h6,blockquote`
+(Roboto Slab) and the body typeface on `body` (the sans stack), driven by
+`content/data/style.json` (`fontHeadlines: serif`, `fontBody: sans`).
+
+**The slot a copy sits in decides its typeface.** Moving a line of text
+between a heading slot and a paragraph slot changes the font it renders in,
+and nothing else about it changes.
+
+- `HomepageHeroSection` — `title.text` renders as an `<h1>`, `subtitle` as an
+  `<h2>`, `text` as a `<p>` inside a `<div>`. The hero tagline is body copy and
+  lives in `text`. When the h1 work (2026-12-01) moved it into `subtitle`, it
+  silently rendered in Roboto Slab and was reported as a wrong font type.
+- `HeroSection` (tour pages) — the title renders twice, once as an `<h1>`
+  (mobile block) and once as an `<h2>` (desktop overlay); the sr-only title in
+  `PageLayout` is the page's single h1.
+- The title slot of `HomepageHeroSection` needs `dangerouslySetInnerHTML` for a
+  `<br/>`; the text slot renders plain text only.
+
+Rule: check which element a slot renders into before moving copy between them.
+A `<p>` is body copy; a heading always takes the headline typeface. If a line
+should read as body copy, it has to land in a paragraph slot.
