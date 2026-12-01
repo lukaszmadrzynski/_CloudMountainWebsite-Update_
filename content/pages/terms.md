@@ -119,11 +119,15 @@ sections:
       terms and travel insurance are provided to you before any payment is
       made. Programme durations and itineraries described here are indicative
       and may change. No booking is confirmed until that agency has issued a
-      written travel contract and booking confirmation. Booking terms, payment
-      deadlines and cancellation conditions are set by that agency and set out
-      in your travel contract and booking confirmation, and are shown to you
-      before any payment is made. Weather-related cancellations, route changes
-      and group-size changes are handled by that agency under the same terms.
+      written travel contract and booking confirmation. Cancellation terms for
+      our half-day and one-day programmes are the terms shown on each programme
+      page, and the agency that contracts with you applies them on our behalf;
+      your booking confirmation carries that agency's name and licence number.
+      For multi-day programmes, booking terms, payment deadlines and
+      cancellation conditions are set by that agency and set out in your travel
+      contract and booking confirmation, and are shown to you before any payment
+      is made. Weather-related cancellations, route changes and group-size
+      changes are handled by that agency on the same basis.
     actions: []
     media:
       type: ImageBlock
