@@ -235,3 +235,31 @@ and nothing else about it changes.
 Rule: check which element a slot renders into before moving copy between them.
 A `<p>` is body copy; a heading always takes the headline typeface. If a line
 should read as body copy, it has to land in a paragraph slot.
+
+## Cancellation FAQ — two contracts (2026-12-01)
+
+Lukas decided that the **half-day and one-day** tour pages keep the FAQ
+content of the **live site, verbatim** — each page from its own live page.
+The five published **multi-day** pages keep the agency-terms answer. So:
+
+| Page type | Cancellation FAQ |
+|---|---|
+| 9 half-day and one-day pages | "What's the cancellation policy?" with that page's own refund ladder |
+| 5 published multi-day pages | "What are the booking and cancellation terms?" deferring to the agency |
+
+The day-page ladders are the live ones and they differ per page: most read
+"Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days.
+No refund within 48 hours." (with or without a weather sentence), while
+`lijiang-forgotten-forest` and `lijiang-old-town` use "48+ hours / 24-48
+hours / no refund within 24 hours". `/terms/` §3 states the rule and keeps
+the agency attribution, because the day-page FAQs no longer name the agency.
+
+**Known deviation:** the old-town cost FAQ quotes the live "$35 per person
+(group of 5-6) ... up to $55 per person for a solo traveler" next to the
+published "$48-$68" price block. `scripts/verify-prices.js` accepts it
+explicitly (`LIVE_FAQ_PRICES`). Do not "fix" it silently — it is a
+deliberate choice and it is on the open list.
+
+The verifier suites were moved to the new contract: `verify_build.py` and
+`verify_final.py` check the two FAQ contracts per page type, and no longer
+require one identical cancellation answer across all 14 pages.
