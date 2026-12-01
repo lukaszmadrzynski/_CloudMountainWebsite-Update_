@@ -114,12 +114,17 @@ export default function HeroSection(props: HeroSectionProps) {
                         </div>
                     )}
 
+                    {/* The page's <h1> is the sr-only title rendered by
+                        PageLayout, so the display title is a subheading here.
+                        It is rendered twice (mobile block / desktop overlay) -
+                        both must be the same tag, otherwise the page carries
+                        two <h1> elements in the DOM. */}
                     {title && (
-                        <h1 className="h1 text-neutral-900 dark:text-white mb-3 px-2 text-4xl sm:text-5xl md:text-5xl"
+                        <h2 className="h1 text-neutral-900 dark:text-white mb-3 px-2 text-4xl sm:text-5xl md:text-5xl"
                             style={{ color: '#434343' }}
                             dangerouslySetInnerHTML={{ __html: title.text }}
                             data-sb-field-path=".title.text">
-                        </h1>
+                        </h2>
                     )}
 
                     {subtitle && (

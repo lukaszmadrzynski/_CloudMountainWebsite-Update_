@@ -92,15 +92,20 @@ export default function HomepageHeroSection(props: HomepageHeroSectionProps) {
             {/* Content - positioned on right side, centered on mobile/tablet, desktop down 100px */}
             <div className="relative z-10 w-full px-4 sm:px-6 pt-32 sm:pt-56 md:pt-48 lg:pt-48 max-w-4xl mx-auto sm:mx-0 sm:mr-4 lg:mr-0 lg:pr-20 text-center sm:text-right lg:translate-y-[100px] md:-translate-y-[130px]" style={{ marginTop: 'clamp(-80px, -15vw, -150px)' }}>
                 
+                {/* The headline lives in title.text and is the page's <h1>.
+                    Its type scale is set here (not in the content file) so the
+                    hero keeps the size it had when the headline was the
+                    subtitle slot. */}
                 {title && title.text && title.text.trim() !== '' && (
-                    <h1 className={classNames("text-3xl sm:text-4xl md:text-6xl lg:text-6xl font-bold mb-3 leading-tight", textColorClass)} style={intenseShadow} data-sb-field-path=".title.text">
-                        {title.text}
+                    <h1 className={classNames("text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-1 sm:mb-2 leading-tight", textColorClass)} style={intenseShadow} data-sb-field-path=".title.text">
+                        <span dangerouslySetInnerHTML={{ __html: title.text }} style={{ display: 'block', lineHeight: '1.4', paddingTop: '8px' }} />
                     </h1>
                 )}
-                
+
+                {/* The tagline is a subheading, set at body size. */}
                 {subtitle && (
-                    <h2 className={classNames("text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-1 sm:mb-2 leading-tight", subtitleColorClass)} style={intenseShadow} data-sb-field-path=".subtitle">
-                        <span dangerouslySetInnerHTML={{ __html: subtitle }} style={{ display: 'block', lineHeight: '1.4', paddingTop: '8px' }} />
+                    <h2 className={classNames("text-sm sm:text-base md:text-lg max-w-4xl leading-relaxed font-normal mb-3", subtitleColorClass)} style={mediumShadow} data-sb-field-path=".subtitle">
+                        <span dangerouslySetInnerHTML={{ __html: subtitle }} style={{ display: 'block' }} />
                     </h2>
                 )}
                 

@@ -13,12 +13,9 @@ sections:
       label: Cloud Mountain
       color: text-dark
     title:
-      text: ''
+      text: 'Private EcoTours<br/>in Yunnan'
       color: text-dark
-    subtitle: >-
-      Private EcoTours<br/>in Yunnan
-    text: >-
-      Expert guides. Deep encounters. Lasting impact.
+    subtitle: 'Deep encounters. Lasting impact.'
     actions:
       - type: Button
         label: Explore EcoTours
