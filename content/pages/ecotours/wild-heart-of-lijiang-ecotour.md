@@ -499,7 +499,7 @@ sections:
         self:
           textAlign: center
     badge:
-      label: Transparent Quotation
+      label: Full Tour Package
       color: text-primary
     subtitle: "Price on request"
     included:
