@@ -74,7 +74,7 @@ function urlFromSlug(slug) {
 // rule at build time. The sitemap has to mirror it, otherwise it advertises
 // /spring-wildflowers-yunnan/ URLs that 404 while the real page lives at
 // /blog/spring-wildflowers-yunnan/.
-function slugForSitemap(attrs, file) {
+function slugForSitemap(attrs) {
     const slug = attrs.slug;
     if (!slug) return slug;
     if (attrs.type === 'PostLayout') {
@@ -100,7 +100,7 @@ function buildSitemap() {
 
         if (attrs.isDraft === true) continue;
 
-        const url = urlFromSlug(slugForSitemap(attrs, file));
+        const url = urlFromSlug(slugForSitemap(attrs));
         if (!url) continue;
         if (seen.has(url)) continue;
         seen.add(url);

@@ -104,10 +104,13 @@ export function PostFeedCarouselImpl(props) {
                     </button>
                     <div className="flex items-center gap-2">
                         {Array.from({ length: totalPages }).map((_, index) => (
-                            <span
+                            <button
+                                type="button"
                                 key={index}
                                 className={`w-2 h-2 rounded-full transition-all cursor-pointer ${index === activePage ? 'bg-primary w-3' : 'bg-gray-300 hover:bg-gray-400'}`}
                                 onClick={() => swiper?.slideTo(index * slidesPerView)}
+                                aria-label={`Go to slide ${index + 1} of ${totalPages}`}
+                                aria-current={index === activePage ? 'true' : undefined}
                             />
                         ))}
                     </div>

@@ -50,3 +50,20 @@ for (const file of PLATFORM_FILES) {
 if (copied === 0) {
     console.warn(`[copy-platform-files] No platform files copied. If _redirects / _headers are missing from out/, redirects and security headers will not be active on the deployed site.`);
 }
+
+// Next.js also writes its own bare default error page to out/404/index.html
+// (the generic "This page could not be found"). Nothing links to /404/ and
+// Cloudflare Pages serves out/404.html for real 404s, so that artifact is
+// never seen by a visitor - but it is still a built page, and a build audit
+// reports it as a page with no meta description. Point it at the same branded
+// page, so there is one source of truth for the 404.
+try {
+    const src = path.join(SOURCE_DIR, '404.html');
+    const dir = path.join(TARGET_DIR, '404');
+    const dst = path.join(dir, 'index.html');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.copyFileSync(src, dst);
+    console.log('[copy-platform-files] Copied 404.html -> out\\404\\index.html');
+} catch (err) {
+    console.warn(`[copy-platform-files] Could not copy 404.html to out/404/index.html: ${err.message}`);
+}

@@ -256,10 +256,13 @@ export default function BlogFilterSection(props: BlogFilterSectionProps) {
                                 </button>
                                 <div className="flex items-center gap-2">
                                     {pages.map((_, index) => (
-                                        <span
+                                        <button
+                                            type="button"
                                             key={index}
                                             className={`w-2 h-2 rounded-full transition-all cursor-pointer ${index === activeIndex ? 'bg-primary w-3' : 'bg-gray-300 hover:bg-gray-400'}`}
                                             onClick={() => swiper?.slideTo(index)}
+                                            aria-label={`Go to slide ${index + 1} of ${pages.length}`}
+                                            aria-current={index === activeIndex ? 'true' : undefined}
                                         />
                                     ))}
                                 </div>
