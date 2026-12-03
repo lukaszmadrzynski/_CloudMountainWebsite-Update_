@@ -302,3 +302,34 @@ That is why the manual `BlogFilterSection` resolver resolves `author` only.
 - `src/utils/local-content.ts` — `allReferenceFields`, `isRefField`, the two lookup maps
 - `src/utils/static-props-resolvers.js` — the manual `BlogFilterSection` resolver
 - `src/components/sections/BlogFilterSection/index.tsx` — consumes `posts` and `categories`
+
+## What's Included — two tiers (2026-12-03)
+
+The tour pages carry **two different inclusion lists**, one per programme type:
+
+| Page type | `included.text` |
+|---|---|
+| 9 half-day and one-day pages | a plain list of what the day includes: *"Programme delivered in English by our team, in cooperation with our local partners."* + the day's items, ending with **"Outdoor Insurance"** |
+| 5 published multi-day pages (2 days and more) | the full package list — coordinator and local guides, **accommodation**, **meals**, **transport**, entrance fees, insurance — followed by the contracting paragraph |
+| the draft birding page | same as the multi-day pages |
+
+The multi-day block reads: description → inclusion list → *"Cloud Mountain
+designs and delivers the programme. For the full tour package, all payments and
+contracting go through our contracting travel agency, which issues your travel
+contract, invoice and travel insurance. **Request a full quotation.**"*
+
+Two constraints the verifiers enforce on **every** tour page:
+
+- **No founder names inside the inclusions block.** `verify_build.py` and
+  `verify_final.py` both fail on `Lynne Lyu` / `Lukasz Madrzynski` there. The
+  restored lists keep the coordinator item but drop the personal parenthetical.
+- **No "Outdoor Travel Insurance."** That phrase was retired site-wide; the day
+  pages and the multi-day pages all end with **"Outdoor Insurance"**.
+
+The inclusion text is rendered as **one markdown paragraph** by
+`SimplifiedPricingSection` (markdown-to-jsx), not as bullets — so it is written
+as a comma-separated run inside one quoted YAML scalar.
+
+### Files:
+- `content/pages/ecotours/*.md` — the programme pages
+- `src/components/sections/SimplifiedPricingSection/index.tsx` — renders `included.text`
