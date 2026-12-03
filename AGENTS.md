@@ -263,6 +263,68 @@ The verifier suites were moved to the new contract: `verify_build.py` and
 `verify_final.py` check the two FAQ contracts per page type, and no longer
 require one identical cancellation answer across all 14 pages.
 
+## The FAQ source of truth (2026-12-03): Lukas's edited Word files
+
+**The day-page FAQs are no longer the live site's FAQ.** On 2026-12-03 Lukas
+edited the FAQ copy himself and handed back **14 edited `.docx` files**. Those
+files are now the source of truth for every tour page's FAQ, and the build
+deliberately differs from the live site: **13 of the 14** published programme
+pages differ from their live counterpart on purpose. Only
+`living-waters-of-lashi` is still identical.
+
+What changed: **36 answers rewritten, 6 questions removed, 2 renamed, 1 added.**
+
+- **Removed:** *"Is this suitable for children?"* (e-biking), *"Are there any
+  physical requirements?"* (heavenly valley), *"What's included in local
+  snacks?"* and *"How much does a Lijiang Old Town tour cost?"* (old town),
+  *"How do we visit the Snub-nosed Monkey park?"* and *"What is the typical
+  group size?"* (Himalaya Foothills).
+- **Renamed:** *"What about altitude in Shangri-La?"* → *"What about altitude
+  sickness?"* (Four Kingdoms) and *"What about altitude in Deqin and Meili?"* →
+  *"What about altitude sickness?"* (Himalaya Foothills). Both now carry real
+  altitude content instead of a founder credential.
+- **Added:** the conservation question on `lijiang-forgotten-forest`, which
+  Lukas's file did not carry. **That answer is drafted copy, not his** — it is
+  the one FAQ answer on the site that is not traceable to his files.
+
+Three rules follow from this, and they replace the old "match the live site"
+contract:
+
+1. **The old-town cost question is gone, not reworded.** The published price
+   lives in the price block only, so the page cannot quote two sets of
+   numbers. `verify_pricing_split.py` now asserts the question is **absent**
+   and that no old-town FAQ answer quotes a price.
+2. **The multi-day agency-terms answer is no longer one identical string.**
+   His five files phrase it four ways (*"Each agency applies…"* on NatGeo,
+   Wild Heart and Himalaya Foothills; *"Agency applies…"* on Shangri-La;
+   *"The agency applies…"* on Himalaya Foothills; and *"set by our partner
+   licensed travel agency … The agency applies…"* on Four Kingdoms). The
+   contract is now only that **every multi-day page defers to the agency and
+   promises no refund** — `verify_build.py` checks that, not string equality.
+3. **The licence-number promise lives in `/terms/`, not in the FAQ.** His
+   files drop *"your confirmation includes the contracting agency's name,
+   licence number and full terms"* from all five multi-day answers. `/terms/`
+   §3 still carries the promise, which is where it is checked.
+
+`verify_faq_verbatim.py` was rewritten to match the new contract: it compares
+each **built** page's FAQ against **his source file**, question for question
+(plus the drafted Forgotten Forest answer), and reports the live-site
+divergence as information only. Do not "restore" a day page's FAQ from the
+live site — that is no longer the source.
+
+### Files
+- `content/pages/ecotours/*.md` — the FAQ lives in `AccordionSection` →
+  `items:` → `- type: AccordionItem` → `question:` / `answer:`
+- The page files do **not** share one indentation: the day pages use
+  `- type: AccordionSection` at 2 spaces and `- type: AccordionItem` at 6, the
+  multi-day pages 1 and 2. Parse the indentation, never a fixed one.
+- `_audit/faqlib.py` — the indent-aware reader/writer, with a byte-identical
+  round-trip check (`_audit/test_faq_roundtrip.py`) over all 15 pages
+- `_audit/faqdocx.py` — reads the FAQ out of a `.docx`. **Style-tolerant on
+  purpose:** in some of his edited files the answer paragraph carries the
+  Heading 3 or Heading 2 style, so a Heading 3 that arrives while the current
+  question has no answer is that question's *answer*, not a new question.
+
 ## CMS models and reference resolution
 
 `sources/local/models/` holds the Stackbit models and
