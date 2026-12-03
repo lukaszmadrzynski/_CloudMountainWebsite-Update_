@@ -436,7 +436,7 @@ sections:
       color: text-primary
     price: "$72–$98"
     priceLabel: "per person"
-    priceNote: "Rates for your party: 2 people $98, 3–4 people $86, 5–6 people $72. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Per person: $98 for 2 people, $86 for 3–4, $72 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Caravaneer Guide, Entrance Fees to Tea & Horse Road Museum, Traditional Roasted Tea Ceremony, Food Tastings. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'

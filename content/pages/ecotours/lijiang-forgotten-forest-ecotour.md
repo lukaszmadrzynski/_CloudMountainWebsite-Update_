@@ -489,7 +489,7 @@ sections:
       color: text-primary
     price: "$46–$66"
     priceLabel: "per person"
-    priceNote: "Rates for your party: 2 people $66, 3–4 people $58, 5–6 people $46. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Per person: $66 for 2 people, $58 for 3–4, $46 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Transfer to the Park Entrance, Traditional Local Hiking Snacks, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide.'
