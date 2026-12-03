@@ -517,7 +517,7 @@ sections:
     color: text-primary
   subtitle: "Price on request"
   included:
-    text: "**A specialist birding programme across three ecosystems of north-west Yunnan — the Lashi alpine wetland, the Laojun Mountain birding station and Hou Tiguo's Baihualing ridge.** Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
+    text: "**A specialist birding programme across three ecosystems of north-west Yunnan — the Lashi alpine wetland, the Laojun Mountain birding station and Hou Tiguo's Baihualing ridge.** Lead Coordinator, Local Birding Guides (Laojun station + Hou Tiguo at Baihualing), 1 Swarovski 8x42 binocular per guest + 1 shared spotting scope, All Accommodation (4-star equivalent or village homestay), All Meals (B/L/D), Private Transportation, All Park + Reserve Entrance Fees, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
     notIncluded: International Flights to/from Lijiang, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup: 10 AM at Lijiang Sanyi Airport (LJG) or your Lijiang Old Town hotel | Return: ~6 PM at Lijiang Sanyi Airport'
   bookingUrl: /book?tour=Yunnan+Endemic+Birding
