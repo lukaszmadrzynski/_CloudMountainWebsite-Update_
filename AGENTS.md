@@ -262,3 +262,43 @@ answer on the nine day pages is byte-identical to the live site.
 The verifier suites were moved to the new contract: `verify_build.py` and
 `verify_final.py` check the two FAQ contracts per page type, and no longer
 require one identical cancellation answer across all 14 pages.
+
+## CMS models and reference resolution
+
+`sources/local/models/` holds the Stackbit models and
+`sources/local/models/index.ts` exports `allModels`. **That export is what
+decides which fields are references.** `src/utils/local-content.ts` builds its
+`allReferenceFields` map from it: a field counts as a reference when its type is
+`reference`, or a `list` whose `items.type` is `reference`. `isRefField(model,
+field)` then gates the resolution. **A component with no model therefore never
+resolves a reference field** — the file-path strings in the MD stay strings.
+
+`BlogFilterSection` is the only component in `components-registry.ts` that takes
+a reference list (`posts`) and has no model, so `props.posts` would be dropped if
+the blog were un-hidden and edited through the CMS.
+`src/utils/static-props-resolvers.js` compensates with a manual resolver.
+
+**Adding the model alone would break the blog, not fix it.** `globSync`
+(glob v10) returns **backslash** paths on Windows (`content\pages\blog\x.md`)
+while the MD stores **forward-slash** paths (`content/pages/blog/x.md`).
+`local-content.ts` looks a reference up in `fileToContent`, which is keyed by
+the raw glob path, so the lookup misses and every post becomes `undefined`.
+`normalizedToContent` is already built there, but only the header/footer helper
+uses it. Any fix has to make the reference lookup fall back to the normalised
+path, not just add a model file.
+
+**There are two different `resolveReferences` functions — do not swap them:**
+
+| Function | Behaviour on a field |
+|---|---|
+| `local-content.ts` (model-driven) | resolves only fields the model marks as references. `PostLayout` has **no** `category` field, so the category slug passes through untouched — which is what `post.category === cat.slug` needs |
+| `data-utils.js` (explicit field list) | resolves whatever field list it is handed, and treats every string as an ID lookup — so handing it `category` turns the slug into `undefined` |
+
+That is why the manual `BlogFilterSection` resolver resolves `author` only.
+
+### Files:
+- `sources/local/models/index.ts` — the `allModels` export
+- `sources/local/models/PostLayout.ts` — `author` is a reference; there is no `category` field
+- `src/utils/local-content.ts` — `allReferenceFields`, `isRefField`, the two lookup maps
+- `src/utils/static-props-resolvers.js` — the manual `BlogFilterSection` resolver
+- `src/components/sections/BlogFilterSection/index.tsx` — consumes `posts` and `categories`
