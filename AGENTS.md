@@ -330,6 +330,17 @@ The inclusion text is rendered as **one markdown paragraph** by
 `SimplifiedPricingSection` (markdown-to-jsx), not as bullets — so it is written
 as a comma-separated run inside one quoted YAML scalar.
 
+The **pricing-section badge** follows the same split. The 9 priced day pages
+keep **"Transparent Quotation"** — a price is published, so the quotation is
+transparent. The multi-day pages publish no price, so their badge reads
+**"Full Tour Package"** (Lukas's choice, 2026-12-03; the alternatives were
+"Individually Quoted" and "Quoted for Your Party"). It echoes the phrase the
+contracting paragraph on the same page already uses.
+
+The **hero badge** is a different thing — the duration chip ("Two-day EcoTour",
+"8-DAY REMOTE EXPEDITION", "Seven-day Grand Loop") — and none of this touches
+it. Its casing is currently inconsistent across the programme pages.
+
 ### Files:
 - `content/pages/ecotours/*.md` — the programme pages
 - `src/components/sections/SimplifiedPricingSection/index.tsx` — renders `included.text`
