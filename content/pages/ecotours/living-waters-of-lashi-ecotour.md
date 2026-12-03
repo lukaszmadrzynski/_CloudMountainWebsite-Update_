@@ -211,66 +211,6 @@ sections:
             justifyContent: center
             textAlign: left
       - type: FeaturedItem
-        title: Visit Wildlife Rescue Station
-        tagline: Conservation Up Close
-        subtitle: Rehab in Action
-        text: >-
-          Meet the team rehabilitating injured waterbirds and learn what it
-          takes to return a black stork or a black-necked crane back to the
-          wild.
-        image:
-          type: ImageBlock
-          url: /images/tours/living-waters-of-lashi/highlight-5.webp
-          altText: Wildlife rescue station caring for an injured waterbird
-          styles:
-            self:
-              borderRadius: full
-        colors: bg-white-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-4
-              - pb-4
-              - pl-4
-              - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
-            flexDirection: col
-            justifyContent: center
-            textAlign: left
-      - type: FeaturedItem
-        title: Meet Local Conservationists
-        tagline: Real-World Stories
-        subtitle: Reserve Staff
-        text: >-
-          Meet the reserve staff and hear their daily work: patrolling
-          wetlands, monitoring nests, and negotiating with farmers to protect
-          bird habitat.
-        image:
-          type: ImageBlock
-          url: /images/tours/living-waters-of-lashi/highlight-6.webp
-          altText: Local wetland conservationist explaining reserve work
-          styles:
-            self:
-              borderRadius: full
-        colors: bg-white-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-4
-              - pb-4
-              - pl-4
-              - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
-            flexDirection: col
-            justifyContent: center
-            textAlign: left
-      - type: FeaturedItem
         title: Learn about Conservation Efforts
         tagline: Behind the Scenes
         subtitle: Practical Challenges
@@ -312,36 +252,6 @@ sections:
           type: ImageBlock
           url: /images/tours/living-waters-of-lashi/highlight-8.webp
           altText: Wetland plants and insects along the Lashi boardwalk
-          styles:
-            self:
-              borderRadius: full
-        colors: bg-white-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-4
-              - pb-4
-              - pl-4
-              - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
-            flexDirection: col
-            justifyContent: center
-            textAlign: left
-      - type: FeaturedItem
-        title: Walk in Wetland Nature Reserve
-        tagline: Wild Finale
-        subtitle: Pristine Section
-        text: >-
-          End your tour with a quiet walk through the most pristine section of
-          the reserve, where the bird song and the wind across the water are
-          all you'll hear.
-        image:
-          type: ImageBlock
-          url: /images/tours/living-waters-of-lashi/highlight-9.webp
-          altText: Quiet walking path through the Lashi wetland nature reserve
           styles:
             self:
               borderRadius: full

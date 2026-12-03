@@ -556,16 +556,13 @@ sections:
     items:
       - type: AccordionItem
         question: What are the age requirements to ride an e-bike?
-        answer: You must be at least 16 years old to ride electric bikes in China. Younger guests can ride as a passenger or follow the group in the support vehicle — please let us know in advance so we can arrange it.
+        answer: You must be at least 16 years old to ride electric bikes in China. Younger guests can ride as a passenger — please let us know in advance so we can make arrangements.
       - type: AccordionItem
         question: What should I bring?
         answer: Comfortable closed-toe shoes, sunglasses, sunscreen, a jacket for the breeze, and your camera. Helmets are provided.
       - type: AccordionItem
-        question: Is this suitable for children?
-        answer: Only 16+ year olds are legally allowed to ride E-bikes on their own in China. Please contact us if you would like your younger child to join you as your passenger.
-      - type: AccordionItem
         question: "What's the cancellation policy?"
-        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies are treated as exceptions and are fully refunded."
+        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies are treated as exceptions and can be fully refunded."
       - type: AccordionItem
         question: "What happens if it rains?"
         answer: "This is a seasonal ecotour that happens during dry season with very little chances of rain. However, in case of rain we might need to cancel the tour and will fully refund your fee."

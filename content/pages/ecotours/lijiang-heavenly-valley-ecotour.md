@@ -449,16 +449,13 @@ sections:
         answer: We recommend comfortable hiking shoes, layers for changing temperatures, raincoat or umbrella for rainy days, sun protection, a water bottle and your camera.
       - type: AccordionItem
         question: Is this suitable for beginners?
-        answer: Yes! This is a mild-level tour suitable for all fitness levels. You'll walk 5-6 km on gentle trails at altitudes of 2,400-3,250m.
+        answer: Yes! This is a mild-level tour suitable for all fitness levels. You'll walk 5-6 km on plank walkways around the wetland and gentle forest trails at altitudes of 2,400-3,250m.
       - type: AccordionItem
         question: "What's the cancellation policy?"
         answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll adjust the itinerary to indoor cultural experiences and conservation center visits.
-      - type: AccordionItem
-        question: Are there any physical requirements?
-        answer: Basic fitness is recommended. The hiking distance is short (5-6 km) on generally gentle terrain at altitude.
       - type: AccordionItem
         question: How do I get to the meeting point?
         answer: We provide pickup from any hotel in Lijiang Old Town area. Contact us to arrange an alternative meeting point if needed.
@@ -467,7 +464,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: "How does this trip support conservation?"
-        answer: "Each booking directly supports local conservation efforts and community development. We partner with wetland conservation bureaus, employ local Naxi and Yi guides, and contribute to local environmental protection initiatives. Your bird survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it."
+        answer: "Each booking directly supports local conservation efforts and community development. We cooperate with local guides and drivers, and contribute to local environmental protection initiatives. Your bird survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it."
     badge:
       label: FAQ
       color: text-primary

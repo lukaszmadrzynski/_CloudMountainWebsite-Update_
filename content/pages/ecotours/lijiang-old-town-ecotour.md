@@ -461,17 +461,11 @@ sections:
         question: What language do the guides speak?
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
-        question: What's included in local snacks?
-        answer: Traditional Naxi snacks such as butter tea, flatbread and local pastries are provided during the tour.
-      - type: AccordionItem
         question: When is the best time to visit Lijiang Old Town?
         answer: Year-round, but spring (March-May) and autumn (October-November) are the most pleasant. Mornings are quieter than afternoons. Winter days are cool but sunny; summer is the rainy season and the Old Town is busiest. The half-day format works in any season.
       - type: AccordionItem
-        question: "How much does a Lijiang Old Town tour cost?"
-        answer: "Our half-day Naxi Heritage Walking Tour is priced per person, and the price for your group size is shown in the price block above. Private guide upgrades and full-day extensions to Black Dragon Pool or Jade Dragon Snow Mountain are available - contact us for a quote."
-      - type: AccordionItem
         question: Do I need a tour guide for Lijiang Old Town, or can I explore on my own?
-        answer: "You can absolutely walk the Old Town on your own - it's free and open. A local Naxi guide adds context you won't get from a map: which lanes matter, the Dongba pictographs above doorways, why this teahouse survived the 1996 earthquake, where to find the quiet courtyard. Most of our guests say the guide is the difference between a walk and a memory."
+        answer: "You can absolutely walk the Old Town on your own - it's free and open. A local guide adds context you won't get from a map."
     badge:
       label: FAQ
       color: text-primary

@@ -551,25 +551,25 @@ sections:
   items:
   - type: AccordionItem
     question: How is the accommodation?
-    answer: "Accommodation is arranged by the licensed travel agency that contracts with you. During the journey you stay in comfortable rooms with private bathrooms in 3-4 star hotels and traditional guesthouses. Room types (one large bed, two beds or family rooms) depend on group size and composition, and are confirmed before you pay."
+    answer: "During the journey you stay in comfortable rooms with private bathrooms in 3-4 star hotels and traditional guesthouses. Room types (one large bed, two beds or family rooms) depend on group size and composition, and are confirmed before you pay."
   - type: AccordionItem
     question: Can the trip start or end in Lijiang or Dali instead of Kunming?
     answer: Yes - the loop is flexible. We can arrange other variants. Contact us for route adjustments and quote.
   - type: AccordionItem
-    question: What about altitude in Shangri-La?
-    answer: "The programme is designed and delivered by Cloud Mountain's founders, who have extensive high-altitude travel experience."
+    question: What about altitude sickness?
+    answer: We ascend gradually. From 1900 meters in Kunming, to Dali (2000m), to Lijiang (2400m), to one night in Shangri-La at 3200 meters before descending back to Kunming. Our coordinators and guides are experienced in high-altitude travel and monitor everyone closely. If symptoms occur, we can rest and descend if needed. Oxygen bottles will be available throughout the tour and at altitudes above 3000 meters we will stay in oxygenated hotels.
   - type: AccordionItem
     question: Can dietary requirements be accommodated?
     answer: Yes - vegetarian, vegan, halal, gluten-free, and most allergies are no problem. We will make sure to confirm dietary requirements with you prior to the journey.
   - type: AccordionItem
     question: How do we travel between cities?
-    answer: "Travel between cities is arranged by the licensed travel agency that contracts with you: high-speed train for Kunming–Dali (2 hr) and Shangri-La–Kunming (4-5 hr), and a private air-conditioned vehicle with a professional driver for all road segments."
+    answer: "High-speed train for Kunming – Dali (2 hr) and Shangri-La – Kunming (4-5 hr), and a private air-conditioned vehicle with a professional driver for all road segments."
   - type: AccordionItem
     question: Can this trip be combined with the Yunnan Himalaya Foothills tour?
-    answer: "Please contact us for the combined trip itinerary; pricing for the combined route is quoted by the licensed travel agency that contracts with you."
+    answer: "Yes! Please contact us for the combined trip itinerary."
   - type: AccordionItem
     question: Is the Songzanlin Monastery visit included?
-    answer: "Yes - the Songzanlin Monastery on Day 6 morning is one of the cultural highlights of the trip. Entry and guiding arrangements are confirmed separately by the licensed travel agency that contracts with you."
+    answer: "Yes - the Songzanlin Monastery on Day 6 morning is one of the cultural highlights of the trip."
   - type: AccordionItem
     question: What is the best season for this tour?
     answer: Year-round. October-December is the most popular (autumn colors, blue skies, mild). March-May is also excellent (spring blossoms, fewer tourists). Summer (Jun-Aug) is greener but rainier. Winter (Jan-Feb) is cool but generally sunny.
@@ -578,7 +578,7 @@ sections:
     answer: We support locally-owned hotels, restaurants and drivers wherever possible. Each booking directly supports the local culture preservation through fees and donations to heritage sites, practitioners, workshops, museums and traditional worship spots. Using fast trains for the longest distances of the journey cuts our overall carbon emissions and supports public transportation system. Throughout the journey you will hear us talk passionately about our engagement in sustainability initiatives across the region, your booking helps to fund our continued work in this field. We hope this journey will not only create unforgettable memories but also result in a deeper understanding of challenges and solutions to a more sustainable future.
   - type: AccordionItem
     question: "What are the booking and cancellation terms?"
-    answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+    answer: "Booking terms, payment deadlines and cancellation conditions are set by our partner licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. The agency applies its own published terms, which are shown to you before any payment is made."
   badge:
     label: FAQ
     color: text-primary

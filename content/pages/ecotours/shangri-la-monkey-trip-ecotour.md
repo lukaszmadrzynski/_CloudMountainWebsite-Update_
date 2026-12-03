@@ -540,16 +540,16 @@ sections:
         answer: We recommend comfortable hiking shoes, layers for changing temperatures, sun protection, a water bottle, raincoat or umbrella for rainy days, and your camera.
       - type: AccordionItem
         question: Is this suitable for children?
-        answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The moderate hiking distance (8-9 km/day) is achievable for most fitness levels.
+        answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The moderate hiking distance (at most 5-6 km/day) is achievable for most fitness levels.
       - type: AccordionItem
         question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Agency applies its own published terms, which are shown to you before any payment is made."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll adjust the itinerary to indoor cultural experiences and conservation center visits.
       - type: AccordionItem
         question: Are there any physical requirements?
-        answer: Basic fitness is recommended. You'll hike up to 9 km per day on mountain trails. The terrain is generally gentle but at altitude (up to 2,800m), pace will be slower.
+        answer: Basic fitness is recommended. You'll hike up to 6 km per day on mountain trails. The terrain is generally gentle but at altitude (up to 2,800m), pace will be slower. We will adjust the distance and pace to make sure you have the most pleasant experience.
       - type: AccordionItem
         question: How do I get to the meeting point?
         answer: We provide pickup from any hotel in Lijiang Old Town area. If you're staying outside this area, please contact us to arrange an alternative meeting point.
@@ -558,7 +558,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: "work with local Naxi, Lisu, and Tibetan guides and community hosts"
+        answer: "Each booking directly supports local conservation efforts and community development. We partner with local Naxi, Lisu, and Tibetan guides, conservationists and community hosts, and are actively involved in local environmental protection and sustainable development initiatives."
     badge:
       label: FAQ
       color: text-primary

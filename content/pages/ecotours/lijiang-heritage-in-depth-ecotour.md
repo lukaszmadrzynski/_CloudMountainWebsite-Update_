@@ -593,7 +593,7 @@ sections:
         answer: The tour runs in light rain. For heavy storms we'll shorten the outdoor activities and spend more time indoors (museums, palaces, workshops etc.).
       - type: AccordionItem
         question: Are there any physical requirements?
-        answer: Basic mobility is enough. You'll walk 7-8 km on flat cobblestone streets at a slow pace, with frequent stops for storytelling, museum time, and meals. The full day is long (12 hours) so a reasonable level of stamina helps, but we will adjust the pace to your preferences.
+        answer: Basic mobility is enough. You'll walk 7-8 km on flat cobblestone streets at a slow pace, with frequent stops for storytelling, museum time, and meals. The full day is long so a reasonable level of stamina helps, but we will adjust the pace to your preferences.
       - type: AccordionItem
         question: How do I get to the meeting point?
         answer: We provide pickup from any hotel in Lijiang Old Town or the surrounding area. If you're staying outside Lijiang, please contact us to arrange an alternative meeting point.
@@ -602,7 +602,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports the Naxi heritage workshops, museums, the music ensemble, and the local food partners featured on the day. Part of your fee goes to supporting the heritage preservation practitioners of the Dongba script and paper-making traditions, and the small-group format (max 6) keeps the experience intimate and ensures your fees stay with the Old Town community.
+        answer: Each booking directly supports the Naxi heritage workshops, museums, the music ensemble, and the local food partners featured on the day. Part of your fee goes to supporting the heritage preservation practitioners of the Dongba script and paper-making traditions, and the small-group format (max 6) keeps the workshops intimate and non-disturbing to the intangible heritage practitioners.
     badge:
       label: FAQ
       color: text-primary

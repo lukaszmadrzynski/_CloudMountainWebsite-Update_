@@ -637,31 +637,25 @@ sections:
   items:
   - type: AccordionItem
     question: Is the Kawagebo sunrise guaranteed?
-    answer: Season & Weather-dependent - clear mornings are required. Best chances for the sunrise ‘Golden Mountain’ view are during dry season (november to may).
+    answer: Season & Weather-dependent - clear mornings are required. Best chances for the sunrise ‘Golden Mountain’ view are during dry season (November to May).
   - type: AccordionItem
-    question: What is the success rate for seeing Snub-nosed Monkeys?
-    answer: Near-100% on Day 6 morning at the Weixi-Yunnan Snub-nosed Monkey National Park with a local ranger guide. The monkeys are habituated to researchers and we observe them in the wild (not at a zoo).
+    question: What is the success rate for seeing the Snub-nosed Monkeys?
+    answer: Near-100% on Day 6 morning at the Yunnan Snub-nosed Monkey National Park. The monkeys are habituated to local conservationists and researchers and we observe them in the wild (not at a zoo).
   - type: AccordionItem
-    question: What about altitude in Deqin and Meili?
-    answer: "The programme is designed and delivered by Cloud Mountain's founders, who are trained in high-altitude travel; oxygen and emergency medication travel with the route."
-  - type: AccordionItem
-    question: How do we visit the Snub-nosed Monkey park?
-    answer: The Weixi-Yunnan Snub-nosed Monkey National Park is a working research site. We partner with the local conservation rangers who take small groups on a controlled walk into the habitat. The monkeys are wild (not caged) but habituated to conservationists and researchers.
-  - type: AccordionItem
-    question: What is the typical group size?
-    answer: 2-6 guests. Smaller groups work better for this trip because some of the access points have limited capacity.
+    question: What about altitude sickness?
+    answer: We ascend gradually. Our coordinators and guides are experienced in high-altitude travel and monitor everyone closely. If symptoms occur, we can rest and descend if needed. Oxygen bottles will be available throughout the tour and at altitudes above 3000 meters we will stay in oxygenated hotels.
   - type: AccordionItem
     question: Can this trip be combined with the Yunnan Four Kingdoms loop?
-    answer: "Please contact us for the combined trip itinerary; pricing for the combined route is quoted by the licensed travel agency that contracts with you."
+    answer: "Yes! Please contact us for the combined trip itinerary."
   - type: AccordionItem
     question: What is the best season for this tour?
-    answer: October-December is prime (clear skies, autumn colors, best chance of clear Kawagebo sunrise). March-May also works (spring blossoms, more rain risk for sunrise). June-September is monsoon - lower success rate for the mountain views.
+    answer: October-March is prime (clear skies, autumn colors, best chance of clear Kawagebo sunrise). April-May also works (spring blossoms, more rain risk for sunrise). June-September is monsoon - lower success rate for the mountain views.
   - type: AccordionItem
     question: How does this trip support conservation and local communities?
-    answer: Each booking directly supports the local culture and nature preservation through fees and donations to cultural sites, heritage practitioners, and nature reserves (eg. Yunnan Snub-nosed Monkey National Park). Our local guides are all engaged in nature conservation and this tour directly supports their efforts through guiding fees. We use locally-owned hotels, restaurants, and guesthouses that directly support sustainable development in those communities. Throughout the journey you will hear us talk passionately about our engagement in sustainability initiatives across the region, your booking helps to fund our continued work in this field. We hope this journey will not only create unforgettable memories but also result in a deeper understanding of challenges and solutions to a more sustainable future.
+    answer: Each booking directly supports the local culture and nature preservation through fees and donations to cultural sites, heritage practitioners, and nature reserves (eg. Yunnan Snub-nosed Monkey National Park). Our coordinators and guides are engaged in nature conservation and this tour directly supports their efforts through guiding fees. We prioritize locally-owned hotels, restaurants, and guesthouses that contribute to sustainable development in their communities. Throughout the journey you will hear us talk passionately about our engagement in sustainability initiatives across the region, your booking helps to fund our continued work in this field. We hope this journey will not only create unforgettable memories but also result in a deeper understanding of challenges and solutions to a more sustainable future.
   - type: AccordionItem
     question: "What are the booking and cancellation terms?"
-    answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+    answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. The agency applies its own published terms, which are shown to you before any payment is made."
   badge:
     label: FAQ
     color: text-primary

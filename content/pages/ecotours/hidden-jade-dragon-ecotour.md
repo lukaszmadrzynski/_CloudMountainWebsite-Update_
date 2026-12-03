@@ -372,7 +372,7 @@ sections:
         answer: We recommend comfortable hiking shoes, layers for changing temperatures, raincoat or umbrella for cloudy days, sun protection, a water bottle, and your camera.
       - type: AccordionItem
         question: Is this suitable for beginners?
-        answer: Yes. This is a moderate-level tour suitable for most fitness levels. You'll walk 8-9 km on mountain trails at altitudes of 3,100-3,300m.
+        answer: Yes. This is a moderate-level tour suitable for most fitness levels. You'll walk 5-6 km on mountain trails at altitudes of 3,100-3,300m.
       - type: AccordionItem
         question: What about altitude sickness?
         answer: We ascend gradually. Our guides monitor everyone closely. If symptoms occur, we can rest and descend if needed.
@@ -390,7 +390,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports local Naxi and Yi communities through local meals and drivers. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it. Additionally, you are directly supporting financially two local conservationists that serve as our guides and contribute to their biodiversity monitoring and nature protection work by joining the patrol activities.
+        answer: Each booking supports local Naxi and Yi communities inhabiting buffer zones of Jade Dragon Snow Mountain and Wenhai Wetlands Nature Reserves. Additionally, you are directly supporting two local conservationists that serve as our guides and contribute to their biodiversity monitoring and nature protection work by joining the patrol activities. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it.
     badge:
       label: FAQ
       color: text-primary

@@ -476,10 +476,10 @@ sections:
         answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives or rescheduling."
       - type: AccordionItem
         question: What happens if it rains?
-        answer: The tour runs in light and medium rain. Have your umbrellas and/or raincoats handy. We will spend big portions of the tour in indoor workshops.
+        answer: The tour runs in light and medium rain. Have your umbrellas and/or raincoats handy. We will spend bigger portions of the tour in indoor workshops.
       - type: AccordionItem
         question: Are there any physical requirements?
-        answer: Basic mobility is enough. You'll walk 3 km on flat cobblestone streets (elevation gain no more than 50m) at a slow pace, with frequent stops for storytelling and workshop time. Suitable for most fitness levels.
+        answer: Basic mobility is enough. You'll walk 3 km on flat cobblestone streets at a slow pace, with frequent stops for storytelling and workshop time. Suitable for most fitness levels.
       - type: AccordionItem
         question: How do I get to the meeting point?
         answer: We provide pickup from any hotel in Lijiang Old Town or the surrounding area. If you're staying outside Lijiang, please contact us to discuss options.
@@ -488,7 +488,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports the Naxi heritage workshops and the local culture keepers who run them. Our small-group format (max 6) keeps the workshops intimate non-disturbing to the intangible heritage practitioners.
+        answer: Each booking directly supports the Naxi heritage workshops and the local culture keepers who run them. Our small-group format (max 6) keeps the workshops intimate and non-disturbing to the intangible heritage practitioners.
     badge:
       label: FAQ
       color: text-primary

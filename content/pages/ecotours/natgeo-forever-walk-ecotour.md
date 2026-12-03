@@ -555,13 +555,13 @@ sections:
         answer: This tour requires a higher fitness level as you will walk up to 18 km per day at altitudes of 2,400-3,250m. Previous hiking experience is recommended.
       - type: AccordionItem
         question: "What are the booking and cancellation terms?"
-        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made. If you have a booking with us, your confirmation includes the contracting agency's name, licence number and full terms."
+        answer: "Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. Each agency applies its own published terms, which are shown to you before any payment is made."
       - type: AccordionItem
         question: What happens if it rains?
         answer: Most activities continue in light rain. For safety during heavy storms, we'll take all necessary precautions and adjust the itinerary accordingly.
       - type: AccordionItem
         question: What about altitude sickness?
-        answer: We ascend gradually to allow acclimatization. Our guides monitor everyone closely. If symptoms occur, we can descend and rest.
+        answer: Our guides monitor everyone closely. If symptoms occur, we can descend and rest.
       - type: AccordionItem
         question: How do I get to the meeting point?
         answer: We provide pickup from any hotel in Lijiang Old Town area. Contact us to arrange an alternative meeting point if needed.

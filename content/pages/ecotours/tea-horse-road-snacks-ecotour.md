@@ -472,10 +472,10 @@ sections:
     items:
       - type: AccordionItem
         question: What should I bring?
-        answer: Comfortable walking shoes, layers for changing temperatures, sun protection, umbrella and/or raincoat, a water bottle, and your camera. Detailed packing list provided upon booking.
+        answer: Comfortable walking shoes, layers for changing temperatures, sun protection, umbrella and/or raincoat, a water bottle, and your camera.
       - type: AccordionItem
         question: Is this suitable for children?
-        answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The slow pace and 2-3 km walk are achievable for most ages. Note that some market snacks (spicy, fried) may be too strong for very young children.
+        answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The slow pace and 2-3 km walk are achievable for most ages. Note that some local snacks (spicy, fried) may be too strong for very young children.
       - type: AccordionItem
         question: "What's the cancellation policy?"
         answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives."
