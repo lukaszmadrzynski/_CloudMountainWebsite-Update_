@@ -543,7 +543,7 @@ sections:
     badge:
       label: Transparent Quotation
       color: text-primary
-    price: "$128–$186"
+    price: "$128 to $186"
     priceLabel: "per person"
     priceNote: "Per person: $186 for 2 people, $152 for 3–4, $128 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
     included:

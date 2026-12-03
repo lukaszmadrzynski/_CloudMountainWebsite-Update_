@@ -18,7 +18,7 @@ interface SimplifiedPricingSectionProps {
     badge?: any;
     title?: any;
     subtitle?: string;
-    /** Published per-person price, e.g. "$48–$68". Only the half-day and
+    /** Published per-person price, e.g. "$48 to $68". Only the half-day and
         one-day programmes carry one; multi-day programmes omit it and keep
         the "Price on request" subtitle. */
     price?: string;

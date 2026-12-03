@@ -94,7 +94,7 @@ optional fields:
 
 ```yaml
 - type: SimplifiedPricingSection          # 2 spaces
-  price: "$48–$68"                       # the range, rendered as the headline
+  price: "$48 to $68"                    # the range, rendered as the headline
   priceLabel: "per person"               # label under the headline
   priceNote: "Per person: $68 for 2 people, $58 for 3–4, $48 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
 ```
@@ -114,11 +114,17 @@ $58 for 3–4, $48 for 5–6**. The three figures and the on-request clause are
 unchanged. Do not put the party size before the price again, and do not add
 "USD" — the `$` sign is the currency signal on this site.
 
+**The published range is spelled "$X to $Y" (2026-12-03).** The headline price
+rendered with an en dash (`$66–$91`) read as a minus sign — as if the first figure
+were being subtracted. It is now written out: **`$66 to $91`**. This applies to the
+`price` field only. The party-size ranges inside the note ("3–4", "5–6") are
+counts, not prices, and keep their en dashes.
+
 **How it works:**
 - `SimplifiedPricingSection` has **no model** in `sources/local/models/`, so
   `price` / `priceLabel` / `priceNote` pass straight through to the component.
 - The sticky booking bar derives its from-price by taking the **lowest number** in
-  `price` (`$48–$68` → "From $48 /person"). See `PageLayout`.
+  `price` (`$48 to $68` → "From $48 /person"). See `PageLayout`.
 - Card subtitles on `content/pages/ecotours.md` and `content/pages/index.md` carry
   the **from-price only**: `from $48 per person`.
 - The numbers are Cloud Mountain's own pre-audit published rates (recoverable from

@@ -20,7 +20,7 @@ export default function PageLayout(props) {
     
     // Extract price data from SimplifiedPricingSection for StickyBookingBar.
     // Half-day and one-day programmes publish a per-person price range (e.g.
-    // "$48–$68") and the bar shows the from-price. Multi-day programmes
+    // "$48 to $68") and the bar shows the from-price. Multi-day programmes
     // publish no price, so the bar shows "Price on request". There is
     // deliberately NO fallback price: a hard-coded default would publish a
     // price the site does not actually quote.
