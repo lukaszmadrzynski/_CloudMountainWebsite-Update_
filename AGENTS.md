@@ -96,13 +96,23 @@ optional fields:
 - type: SimplifiedPricingSection          # 2 spaces
   price: "$48–$68"                       # the range, rendered as the headline
   priceLabel: "per person"               # label under the headline
-  priceNote: "Rates for your party: 2 people $68, 3–4 people $58, 5–6 people $48. Solo travellers and groups of more than 6 are quoted on request."
+  priceNote: "Per person: $68 for 2 people, $58 for 3–4, $48 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
 ```
 
 **A published booking is always the traveller's own party** — it never shares with
 strangers. That is what makes "private" honest on the page: the hero may promise
-it and the price note may say "Rates for your party". Do not "fix" the hero word
-by changing it to "small-group", and do not reintroduce "Group rates:".
+it and the price note may say "Per person: $68 for 2 people". Do not "fix" the hero
+word by changing it to "small-group", and do not reintroduce "Group rates:".
+
+**The note must open with "Per person:" (2026-12-03).** It used to open with
+"Rates for your party:" and list the tiers as *"2 people $68, 3–4 people $58,
+5–6 people $48"* — which reads as a **total** for the party, not a rate per
+person. The `priceLabel` "per person" sits one line above the note, in small grey
+type, so it did not carry the scope far enough. The per-person scope now attaches
+to the figures themselves, and the tiers read as conditions: **$68 for 2 people,
+$58 for 3–4, $48 for 5–6**. The three figures and the on-request clause are
+unchanged. Do not put the party size before the price again, and do not add
+"USD" — the `$` sign is the currency signal on this site.
 
 **How it works:**
 - `SimplifiedPricingSection` has **no model** in `sources/local/models/`, so
