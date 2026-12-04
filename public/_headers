@@ -15,6 +15,11 @@
   Referrer-Policy: strict-origin-when-cross-origin
   # Disable powerful browser features by default
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=(), interest-cohort=()
+  # HTML: revalidate in the browser, but let the Cloudflare edge hold it for
+  # 10 minutes and serve a stale copy while it revalidates in the background.
+  # Without this the HTML is never cached at the edge (cf-cache-status:
+  # DYNAMIC) and every single visit is a full origin request.
+  Cache-Control: public, max-age=0, s-maxage=600, stale-while-revalidate=86400
   # Link relations (RFC 8288) - advertise AI-discoverable resources to agents.
   # Same on every page so an agent hitting any URL can find the AI surface area.
   # IANA-registered relation types included for the broadest parser coverage:
@@ -44,3 +49,12 @@
 # Block search engine indexing of metadata files (not blocking access - just noindex)
 /.well-known/*
   X-Robots-Tag: noindex
+
+# Static assets: photos, fonts and hashed JS/CSS never change, so cache them
+# for a year. The default was max-age=14400 (4 hours), which re-downloaded
+# 400 KB hero images on every visit.
+images/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
