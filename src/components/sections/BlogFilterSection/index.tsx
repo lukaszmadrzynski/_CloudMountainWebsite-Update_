@@ -183,8 +183,8 @@ export default function BlogFilterSection(props: BlogFilterSectionProps) {
                                         className={classNames(
                                             'inline-flex items-center gap-2 px-4 py-2 rounded-full border text-sm transition-colors flex-shrink-0',
                                             isActive
-                                                ? 'bg-primaryText text-white border-primaryText'
-                                                : 'bg-white text-gray-700 border-gray-200 hover:border-primary hover:text-primaryText'
+                                                ? 'bg-primary text-white border-primary'
+                                                : 'bg-white text-gray-700 border-gray-200 hover:border-primary hover:text-primary'
                                         )}
                                     >
                                         <span>{cat.label}</span>
@@ -286,7 +286,7 @@ export default function BlogFilterSection(props: BlogFilterSectionProps) {
                             <button
                                 type="button"
                                 onClick={() => setActiveCategory('all')}
-                                className="text-primaryText underline"
+                                className="text-primary underline"
                             >
                                 browse all stories
                             </button>

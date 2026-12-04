@@ -37,7 +37,7 @@ export default function SelectFormControl(props) {
                     {...(fieldPath && { 'data-sb-field-path': '.label .name#@for' })}
                 >
                     {label}
-                    {isRequired && <span className="text-primaryText ml-1">*</span>}
+                    {isRequired && <span className="text-primary ml-1">*</span>}
                 </label>
             )}
             <div className="relative">

@@ -345,7 +345,7 @@ export default function TripAdvisorReviews({ reviewCount = 11, badge }) {
             {/* Badge */}
             {badge?.label && (
                 <div className="text-center mb-4">
-                    <span className="inline-block uppercase tracking-wider font-bold text-primaryText text-xs md:text-sm px-3 py-1">
+                    <span className="inline-block uppercase tracking-wider font-bold text-primary text-xs md:text-sm px-3 py-1">
                         {badge.label}
                     </span>
                 </div>

@@ -6,7 +6,7 @@ import { getComponent } from '../../components-registry';
 import Section from '../Section';
 import Badge from '../../atoms/Badge';
 import TitleBlock from '../../blocks/TitleBlock';
-import { PRIMARY, PRIMARY_TEXT } from '../../../utils/theme';
+import { PRIMARY } from '../../../utils/theme';
 
 const INITIAL_SHOW_COUNT = 3;
 
@@ -44,7 +44,7 @@ export default function CarouselSection(props) {
         padding: '8px 24px',
         fontSize: '16px',
         fontWeight: '500',
-        color: PRIMARY_TEXT,
+        color: PRIMARY,
         backgroundColor: 'transparent',
         border: `2px solid ${PRIMARY}`,
         borderRadius: '9999px', // rounded-full

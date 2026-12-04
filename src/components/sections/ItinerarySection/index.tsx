@@ -3,7 +3,7 @@ import classNames from 'classnames';
 import Section from '../Section';
 import TitleBlock from '../../blocks/TitleBlock';
 import { Badge } from '../../atoms';
-import { PRIMARY, PRIMARY_TEXT } from '../../../utils/theme';
+import { PRIMARY } from '../../../utils/theme';
 
 interface ScheduleItem {
     period: string;
@@ -129,7 +129,7 @@ export default function ItinerarySection(props: ItinerarySectionProps) {
             return {
                 bg: periodColors.primary + '20',
                 border: periodColors.primary,
-                textColor: PRIMARY_TEXT,
+                textColor: PRIMARY,
                 iconPath: TimeIconPaths.morning,
                 label: 'Morning',
                 caption: 'Morning Activities'
@@ -156,7 +156,7 @@ export default function ItinerarySection(props: ItinerarySectionProps) {
             return {
                 bg: primaryColor + '20',
                 border: primaryColor,
-                textColor: PRIMARY_TEXT,
+                textColor: PRIMARY,
                 iconPath: null,
                 label: period,
                 caption: period + ' Activities'
@@ -256,7 +256,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
         if (lowerPeriod.includes('morning') && lowerPeriod.includes('afternoon')) {
             return {
                 border: primaryColor,
-                textColor: PRIMARY_TEXT,
+                textColor: PRIMARY,
                 iconPath: 'both', // Special marker for both icons
                 label: 'Morning or Afternoon'
             };
@@ -286,7 +286,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
         } else {
             return {
                 border: primaryColor,
-                textColor: PRIMARY_TEXT,
+                textColor: PRIMARY,
                 iconPath: null,
                 label: period
             };
@@ -323,7 +323,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
                     period: 'Rest',
                     config: {
                         border: secondaryColor,
-                        textColor: PRIMARY_TEXT,
+                        textColor: PRIMARY,
                         iconPath: TimeIconPaths.evening,
                         label: 'Rest'
                     },
@@ -351,7 +351,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
             // For half-day, show both morning and afternoon icons
             return {
                 border: primaryColor,
-                textColor: PRIMARY_TEXT,
+                textColor: PRIMARY,
                 iconPath: null, // Will show both icons below
                 label: period
             };
@@ -520,8 +520,8 @@ function DayAccordion({ day, defaultOpen = false, combinedSchedule = false }: { 
                     combinedSchedule && "border-2"
                 )}
                     style={combinedSchedule
-                        ? { backgroundColor: 'white', color: PRIMARY_TEXT, borderColor: PRIMARY }
-                        : { backgroundColor: PRIMARY_TEXT, color: 'white' }
+                        ? { backgroundColor: 'white', color: PRIMARY, borderColor: PRIMARY }
+                        : { backgroundColor: PRIMARY, color: 'white' }
                     }
                 >
                     Day {day.day}

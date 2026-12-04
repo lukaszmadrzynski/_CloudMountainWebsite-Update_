@@ -65,7 +65,7 @@ export default function PostFeedItem(props) {
                 <div className="p-5 flex flex-col flex-grow">
                     {showCategory && categoryLabel && (
                         <span
-                            className="inline-flex self-start mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium uppercase tracking-wide bg-primary/10 text-primaryText"
+                            className="inline-flex self-start mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium uppercase tracking-wide bg-primary/10 text-primary"
                             data-sb-field-path="category"
                         >
                             {categoryLabel}
