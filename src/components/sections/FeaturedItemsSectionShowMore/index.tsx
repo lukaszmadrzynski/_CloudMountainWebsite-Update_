@@ -113,11 +113,11 @@ export default function FeaturedItemsSectionShowMore(props) {
                         <button
                             onClick={handleToggle}
                             className={classNames(
-                                'flex items-center px-6 py-2 rounded-full border-2 border-[#5ebb46]',
+                                'flex items-center px-6 py-2 rounded-full border-2 border-primary',
                                 'transition-all duration-300 font-medium',
                                 showAll 
-                                    ? 'text-[#5ebb46] hover:bg-[#5ebb46]/10' 
-                                    : 'bg-[#5ebb46] text-white hover:bg-[#5ebb46]/90'
+                                    ? 'text-primary hover:bg-primary/10' 
+                                    : 'bg-primary text-white hover:bg-primary/90'
                             )}
                         >
                             <span>{showAll ? (showLessLabel || 'Show Less Highlights') : (showMoreLabel || 'Show All Highlights')}</span>

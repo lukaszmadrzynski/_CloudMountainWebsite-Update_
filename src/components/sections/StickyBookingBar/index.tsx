@@ -121,8 +121,8 @@ export default function StickyBookingBar({
                         href={bookingUrl}
                         className={classNames(
                             'px-6 py-2.5 rounded-lg font-semibold',
-                            'border-2 border-[#5ebb46] text-[#5ebb46]',
-                            'hover:bg-[#5ebb46]/10',
+                            'border-2 border-primary text-primary',
+                            'hover:bg-primary/10',
                             'transition-all duration-200',
                             'flex items-center gap-2',
                             'whitespace-nowrap',
@@ -172,8 +172,8 @@ export default function StickyBookingBar({
                         href={bookingUrl}
                         className={classNames(
                             'px-4 py-2 rounded-lg font-semibold text-white',
-                            'bg-[#5ebb46]',
-                            'hover:bg-[#47773d]',
+                            'bg-primary',
+                            'hover:bg-primaryHoverDeep',
                             'shadow-md hover:shadow-lg',
                             'transition-all duration-200',
                             'flex items-center gap-2',
@@ -229,8 +229,8 @@ export default function StickyBookingBar({
                             href={bookingUrl}
                             className={classNames(
                                 'px-4 py-2 rounded-lg font-semibold text-white',
-                                'bg-[#5ebb46]',
-                                'hover:bg-[#47773d]',
+                                'bg-primary',
+                                'hover:bg-primaryHoverDeep',
                                 'shadow-md hover:shadow-lg',
                                 'transition-all duration-200',
                                 'flex items-center gap-2',

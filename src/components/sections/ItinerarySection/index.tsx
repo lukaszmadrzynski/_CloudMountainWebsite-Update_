@@ -3,6 +3,7 @@ import classNames from 'classnames';
 import Section from '../Section';
 import TitleBlock from '../../blocks/TitleBlock';
 import { Badge } from '../../atoms';
+import { PRIMARY } from '../../../utils/theme';
 
 interface ScheduleItem {
     period: string;
@@ -110,7 +111,7 @@ export default function ItinerarySection(props: ItinerarySectionProps) {
     }, [elementId]);
 
     // Default colors - use user-specified accent colors
-    const primaryColor = accentColors.primary || '#5ebb46';
+    const primaryColor = accentColors.primary || PRIMARY;
     const secondaryColor = accentColors.secondary || '#007dbd';
     const accentColor = accentColors.accent || '#02558b';
     
@@ -128,7 +129,7 @@ export default function ItinerarySection(props: ItinerarySectionProps) {
             return {
                 bg: periodColors.primary + '20',
                 border: periodColors.primary,
-                textColor: '#5ebb46',
+                textColor: PRIMARY,
                 iconPath: TimeIconPaths.morning,
                 label: 'Morning',
                 caption: 'Morning Activities'
@@ -155,7 +156,7 @@ export default function ItinerarySection(props: ItinerarySectionProps) {
             return {
                 bg: primaryColor + '20',
                 border: primaryColor,
-                textColor: '#5ebb46',
+                textColor: PRIMARY,
                 iconPath: null,
                 label: period,
                 caption: period + ' Activities'
@@ -255,7 +256,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
         if (lowerPeriod.includes('morning') && lowerPeriod.includes('afternoon')) {
             return {
                 border: primaryColor,
-                textColor: '#5ebb46',
+                textColor: PRIMARY,
                 iconPath: 'both', // Special marker for both icons
                 label: 'Morning or Afternoon'
             };
@@ -285,7 +286,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
         } else {
             return {
                 border: primaryColor,
-                textColor: '#5ebb46',
+                textColor: PRIMARY,
                 iconPath: null,
                 label: period
             };
@@ -322,7 +323,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
                     period: 'Rest',
                     config: {
                         border: secondaryColor,
-                        textColor: '#5ebb46',
+                        textColor: PRIMARY,
                         iconPath: TimeIconPaths.evening,
                         label: 'Rest'
                     },
@@ -350,7 +351,7 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
             // For half-day, show both morning and afternoon icons
             return {
                 border: primaryColor,
-                textColor: '#5ebb46',
+                textColor: PRIMARY,
                 iconPath: null, // Will show both icons below
                 label: period
             };
@@ -519,8 +520,8 @@ function DayAccordion({ day, defaultOpen = false, combinedSchedule = false }: { 
                     combinedSchedule && "border-2"
                 )}
                     style={combinedSchedule
-                        ? { backgroundColor: 'white', color: '#5ebb46', borderColor: '#5ebb46' }
-                        : { backgroundColor: '#5ebb46', color: 'white' }
+                        ? { backgroundColor: 'white', color: PRIMARY, borderColor: PRIMARY }
+                        : { backgroundColor: PRIMARY, color: 'white' }
                     }
                 >
                     Day {day.day}
@@ -532,7 +533,7 @@ function DayAccordion({ day, defaultOpen = false, combinedSchedule = false }: { 
                     'text-2xl font-light transition-transform duration-200',
                     isOpen && 'rotate-45'
                 )}
-                    style={{ color: '#5ebb46' }}
+                    style={{ color: PRIMARY }}
                 >
                     +
                 </span>
@@ -548,7 +549,7 @@ function DayAccordion({ day, defaultOpen = false, combinedSchedule = false }: { 
                             <ul className="space-y-2">
                                 {combinedActivities.map((activity, actIdx) => (
                                     <li key={actIdx} className="text-gray-700 flex items-start gap-2">
-                                        <span className="mt-1.5" style={{ color: '#5ebb46' }}>
+                                        <span className="mt-1.5" style={{ color: PRIMARY }}>
                                             <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
                                                 <circle cx="10" cy="10" r="4"/>
                                             </svg>
@@ -585,7 +586,7 @@ function DayAccordion({ day, defaultOpen = false, combinedSchedule = false }: { 
                                             <ul className="space-y-1">
                                                 {period.activities.map((activity, actIdx) => (
                                                     <li key={actIdx} className="text-gray-700 flex items-start gap-2">
-                                                        <span className="mt-1.5" style={{ color: '#5ebb46' }}>
+                                                        <span className="mt-1.5" style={{ color: PRIMARY }}>
                                                             <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
                                                                 <circle cx="10" cy="10" r="4"/>
                                                             </svg>

@@ -61,7 +61,7 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                     "Price on request" subtitle above. */}
                 {price && (
                     <div className="mt-6">
-                        <div className="text-5xl font-bold text-[#5ebb46]">{price}</div>
+                        <div className="text-5xl font-bold text-primary">{price}</div>
                         {priceLabel && (
                             <div className="text-gray-400 text-sm mt-1">{priceLabel}</div>
                         )}
@@ -83,14 +83,14 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                             className={classNames(
                                 'group',
                                 'bg-white rounded-2xl p-8',
-                                'border-2 border-[#5ebb46]',
+                                'border-2 border-primary',
                                 'transition-all duration-300',
                                 'cursor-pointer',
                                 'block'
                             )}
                         >
                             <div className="text-gray-500 font-medium mb-2">{plan.people}</div>
-                            <div className="text-5xl font-bold text-[#5ebb46] mb-2">{plan.price}</div>
+                            <div className="text-5xl font-bold text-primary mb-2">{plan.price}</div>
                             <div className="text-gray-400 text-sm">per person</div>
                         </a>
                     ))}
@@ -103,7 +103,7 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                         {contactNote.text}{' '}
                         <a 
                             href={contactNote.url} 
-                            className="text-[#5ebb46] hover:text-[#4aa638] underline transition-colors not-italic font-medium"
+                            className="text-primary hover:text-primaryHover underline transition-colors not-italic font-medium"
                         >
                             Contact us
                         </a>
@@ -144,7 +144,7 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                             <div className="mt-6 flex justify-center">
                                 <a
                                     href={bookingUrl}
-                                    className="inline-flex items-center gap-2 px-8 py-4 bg-[#5ebb46] hover:bg-[#4aa638] text-white font-semibold rounded-xl transition-colors duration-300 shadow-lg hover:shadow-xl"
+                                    className="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-primaryHover text-white font-semibold rounded-xl transition-colors duration-300 shadow-lg hover:shadow-xl"
                                 >
                                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />

@@ -22,7 +22,13 @@ module.exports = {
                 dark: themeStyle.dark,
                 neutral: themeStyle.neutral,
                 neutralAlt: themeStyle.neutralAlt,
-                primary: themeStyle.primary
+                primary: themeStyle.primary,
+                // Hover shades for the primary green: the same hue, darkened.
+                // They live here rather than in style.json because they are
+                // Tailwind-only states, and style.json belongs to the CMS
+                // (which rewrites it). Both clear 4.5:1 on white.
+                primaryHover: '#2f7a26',
+                primaryHoverDeep: '#2a6d22'
             },
             fontFamily: { // <<<< MODIFIED SECTION STARTS HERE
                 serif: ['var(--font-roboto-slab)', ...defaultTheme.fontFamily.serif]

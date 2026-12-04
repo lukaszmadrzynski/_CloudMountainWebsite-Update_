@@ -80,7 +80,7 @@ export default function KeyDetailsSection(props: KeyDetailsSectionProps) {
                                     <IconDisplay iconValue={item.icon} className="w-10 h-10" />
                                 </div>
                                 <h3 className="font-bold text-lg text-gray-900 mb-1 text-center">{item.title}</h3>
-                                <p className="text-[#5ebb46] font-semibold text-sm text-center">{item.subtitle}</p>
+                                <p className="text-primary font-semibold text-sm text-center">{item.subtitle}</p>
                             </div>
                             {/* Body text centered */}
                             {item.highlight && (

@@ -150,7 +150,7 @@ className={classNames(
                                                 const isBold = cleanLine.match(/^\*\*(.+?)\*\*/);
                                                 return (
                                                     <div key={index} className="flex items-start text-left">
-                                                        <span className="inline-block w-2 h-2 rounded-full bg-[#5ebb46] mt-2 mr-3 flex-shrink-0"></span>
+                                                        <span className="inline-block w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
                                                         <span className="text-gray-700 text-base leading-relaxed">
                                                             {isBold ? (
                                                                 <>
@@ -219,11 +219,11 @@ className={classNames(
                                 <button
                                     onClick={handleToggle}
                                     className={classNames(
-                                        'flex items-center gap-2 px-6 py-2 rounded-full border-2 border-[#5ebb46]',
+                                        'flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary',
                                         'transition-all duration-300 font-medium',
                                         isExpanded 
-                                            ? 'text-[#5ebb46] hover:bg-[#5ebb46]/10' 
-                                            : 'bg-white text-[#5ebb46] hover:bg-[#5ebb46]/10'
+                                            ? 'text-primary hover:bg-primary/10' 
+                                            : 'bg-white text-primary hover:bg-primary/10'
                                     )}
                                     aria-expanded={isExpanded}
                                 >
