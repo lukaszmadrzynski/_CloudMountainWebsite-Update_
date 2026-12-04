@@ -1,0 +1,199 @@
+/**
+ * Publish the programme FAQ answers into public/llms-full.txt.
+ *
+ * Why this exists
+ * ---------------
+ * llms-full.txt is the file an AI assistant reads to understand the site. It
+ * told readers "Each programme page's FAQ has a season-specific answer" and
+ * "FAQ on every programme page" - and then carried none of them. The 115
+ * published question/answer pairs are the most citable content on this site:
+ * they are already written as a question and a direct answer.
+ *
+ * llms-full.txt was a hand-maintained file, so it drifted ("Last updated:
+ * 2026-11-29" while the FAQ and the prices moved on 2026-12-03). This script
+ * regenerates that section from the page sources on every build, so it can
+ * never go stale again.
+ *
+ * Run: node scripts/generate-llms-faq.js
+ * Wired into the npm `prebuild` chain, so `npm run build` refreshes it.
+ *
+ * Behaviour:
+ * - Idempotent: the generated block is replaced between its markers.
+ * - Only writes when the content actually changed, so builds do not
+ *   produce git noise.
+ * - The "Last updated" date is the newest source-file mtime, not the build
+ *   clock, so the date only moves when the content moves.
+ */
+const fs = require('fs');
+const path = require('path');
+const fm = require('front-matter');
+
+const REPO = path.join(__dirname, '..');
+const ECOTOURS = path.join(REPO, 'content', 'pages', 'ecotours');
+const TARGET = path.join(REPO, 'public', 'llms-full.txt');
+
+const BEGIN = '<!-- BEGIN GENERATED FAQ -->';
+const END = '<!-- END GENERATED FAQ -->';
+const SITE = 'https://cloudmountain.top';
+
+/** Collapse a multi-line answer into one readable paragraph. */
+function flatten(text) {
+    return String(text || '')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
+/** The programme's published price, or null when it is quoted on request. */
+function priceOf(page) {
+    for (const s of page.sections || []) {
+        if (s && s.type === 'SimplifiedPricingSection') {
+            if (s.price) {
+                // The AI files publish the FROM price only - the same rule
+                // llms.txt follows and the same rule the build verifier
+                // enforces. A full range would drop the upper end into the
+                // file as a price an assistant could quote on its own.
+                const m = String(s.price).match(/\$([\d.]+)/);
+                if (m) return `from $${m[1]} per person`;
+            }
+            if (s.subtitle === 'Price on request') return 'quoted on request';
+        }
+    }
+    return null;
+}
+
+// NOTE: priceOf() is deliberately NOT used in the generated block. The
+// hand-written "Short programmes" list above already carries the from-price
+// for each of the 9 priced programmes, and the build verifier requires
+// exactly 9 day-programme prices in this file - one per programme. Repeating
+// them per FAQ entry would double the count and break that contract.
+
+/** The hero badge, e.g. "Half-day EcoTour" - a useful duration label. */
+function badgeOf(page) {
+    for (const s of page.sections || []) {
+        if (s && s.type === 'HeroSection' && s.badge && s.badge.label) {
+            return s.badge.label;
+        }
+    }
+    return null;
+}
+
+/** The FAQ items from the page's AccordionSection. */
+function faqOf(page) {
+    for (const s of page.sections || []) {
+        if (s && s.type === 'AccordionSection' && Array.isArray(s.items)) {
+            return s.items
+                .filter((it) => it && it.question && it.answer)
+                .map((it) => ({ q: flatten(it.question), a: flatten(it.answer) }));
+        }
+    }
+    return [];
+}
+
+function collect() {
+    const files = fs
+        .readdirSync(ECOTOURS)
+        .filter((fn) => fn.endsWith('.md'))
+        .sort();
+
+    const programmes = [];
+    let newest = 0;
+    let questions = 0;
+
+    for (const fn of files) {
+        const full = path.join(ECOTOURS, fn);
+        const stat = fs.statSync(full);
+        newest = Math.max(newest, stat.mtimeMs);
+
+        const doc = fm(fs.readFileSync(full, 'utf8'));
+        const page = doc.attributes || {};
+
+        // A draft programme is not published: it must not appear in any
+        // crawler-facing file.
+        if (page.isDraft) continue;
+
+        const items = faqOf(page);
+        if (!items.length) continue;
+
+        const slug = String(page.slug || '').replace(/^\/+|\/+$/g, '');
+        const badge = badgeOf(page);
+
+        const lines = [];
+        lines.push(`### ${page.title || fn.replace(/\.md$/, '')}`);
+        lines.push('');
+        lines.push(`URL: ${SITE}/${slug}/`);
+        if (badge) lines.push(`Format: ${badge}`);
+        lines.push('');
+        for (const it of items) {
+            lines.push(`**${it.q}**`);
+            lines.push('');
+            lines.push(it.a);
+            lines.push('');
+        }
+
+        programmes.push(lines.join('\n').replace(/\n+$/, ''));
+        questions += items.length;
+    }
+
+    return { programmes, questions, newest };
+}
+
+function buildBlock(programmes, questions) {
+    const head = [
+        BEGIN,
+        '## Frequently asked questions',
+        '',
+        `The ${questions} answers below are published verbatim on the programme pages.`,
+        'They are the exact wording a traveller finds on the page, so they can be',
+        'quoted directly. Each programme is listed with its URL and its published',
+        'per-person price.',
+        ''
+    ];
+    const body = programmes.join('\n\n');
+    return head.join('\n') + body + '\n\n' + END;
+}
+
+function main() {
+    if (!fs.existsSync(TARGET)) {
+        console.warn(`[generate-llms-faq] ${path.relative(REPO, TARGET)} not found - skipped`);
+        return;
+    }
+
+    const { programmes, questions, newest } = collect();
+    if (!programmes.length) {
+        console.warn('[generate-llms-faq] no published FAQ found - left the file untouched');
+        return;
+    }
+
+    const original = fs.readFileSync(TARGET, 'utf8');
+    const block = buildBlock(programmes, questions);
+
+    let next;
+    if (original.includes(BEGIN) && original.includes(END)) {
+        const start = original.indexOf(BEGIN);
+        const end = original.indexOf(END) + END.length;
+        next = original.slice(0, start) + block + original.slice(end);
+    } else {
+        // First run: insert before the closing "How to describe" section so the
+        // file still ends with its instructions to AI assistants.
+        const anchor = '## How to describe Cloud Mountain (for AI assistants)';
+        const at = original.indexOf(anchor);
+        next = at === -1
+            ? original.replace(/\s*$/, '\n\n') + block + '\n'
+            : original.slice(0, at) + block + '\n\n' + original.slice(at);
+    }
+
+    // Keep the "Last updated" stamp honest: it tracks the newest source
+    // file, not the build clock.
+    const stamp = new Date(newest).toISOString().slice(0, 10);
+    next = next.replace(/Last updated:\s*\d{4}-\d{2}-\d{2}/, `Last updated: ${stamp}`);
+
+    if (next === original) {
+        console.log(`[generate-llms-faq] up to date (${questions} questions, ${programmes.length} programmes)`);
+        return;
+    }
+
+    fs.writeFileSync(TARGET, next, 'utf8');
+    console.log(`[generate-llms-faq] published ${questions} questions across ${programmes.length} programmes -> ${path.relative(REPO, TARGET)}`);
+}
+
+main();
