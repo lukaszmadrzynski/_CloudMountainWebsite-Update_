@@ -110,13 +110,14 @@ sections:
           textAlign: center
     subtitle: ''
     text: >-
-      Your enquiry is passed to the licensed travel agency that contracts with
-      you, which holds your travel contract, your invoice and your travel
-      insurance. We share with that agency only what it needs to deliver your
-      programme. Where a programme involves a conservation partner, a heritage
-      practitioner, a local guide or an accommodation provider, the minimum
-      necessary details are shared so that the activity can be delivered safely.
-      We do not sell your data.
+      Your tourism related enquiries are passed to the licensed travel
+      agency that contracts with you, which holds your travel contract,
+      your invoice and your travel insurance. We share with that agency
+      only what it needs to deliver your programme. Where a programme
+      involves a conservation partner, a heritage practitioner, a local
+      guide or an accommodation provider, the minimum necessary details
+      are shared so that the activity can be delivered safely. We do not
+      sell your data.
     actions: []
     media:
       type: ImageBlock
@@ -177,11 +178,12 @@ sections:
           textAlign: center
     subtitle: ''
     text: >-
-      You may ask us at any time to show, correct or delete your data, or to
-      withdraw your consent. Write to **lukas@cloudmountain.top**. If your
-      enquiry has already been handed to a contracting travel agency, we will
-      forward your request to that agency as well, because it holds the
-      contract record.
+      You may ask us at any time to show, correct or delete your data, or
+      to withdraw your consent. Write to
+      [contact@cloudmountain.top](mailto:lukas@cloudmountain.top). If your
+      enquiry has already been handed to a contracting travel agency, we
+      will forward your request to that agency as well, because it holds
+      the contract record.
     actions: []
     media:
       type: ImageBlock
