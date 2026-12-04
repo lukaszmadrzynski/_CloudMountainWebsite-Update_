@@ -40,7 +40,7 @@ export function imageDims(url: string | undefined | null): { width: number; heig
 }
 
 /**
- * Build a srcset string from an image URL by inserting -sm/-md size
+ * Build a srcset string from an image URL by inserting -sm/-md/-lg/-xl size
  * suffixes before the .webp extension. Only emits a variant if that
  * file actually exists in the build-time manifest — otherwise the
  * browser would request a 404 URL, which can either fail silently
@@ -52,8 +52,11 @@ export function imageDims(url: string | undefined | null): { width: number; heig
  * - the main image itself isn't in the manifest (we have no way to
  *   verify it exists, so don't emit a srcset that might fail)
  *
- * Always emits the main image (e.g. "...hero.webp 1920w") as the
- * last entry, so the browser can always fall back to it.
+ * Always emits the main image as the last entry, so the browser can
+ * always fall back to it. Its width descriptor comes from the manifest,
+ * NOT a hardcoded number: several tour banners are 2400px wide, and
+ * labelling those "1920w" made the browser pick a file larger than the
+ * viewport needed.
  */
 export function srcSetFor(url: string | undefined | null): string | undefined {
     if (!url) return undefined;
@@ -68,12 +71,24 @@ export function srcSetFor(url: string | undefined | null): string | undefined {
     const candidates: Array<{ url: string; width: number }> = [];
     // Helper: look up an alternate URL form in the manifest.
     const has = (u: string) => !!dims[u] || !!(u.startsWith('/images/') && !!dims[u.slice('/images'.length)]);
-    const smUrl = url.replace(/\.webp$/, '-sm.webp');
-    const mdUrl = url.replace(/\.webp$/, '-md.webp');
-    if (has(smUrl)) candidates.push({ url: smUrl, width: 640 });
-    if (has(mdUrl)) candidates.push({ url: mdUrl, width: 1024 });
-    // The main image is always included as the last / largest entry.
-    candidates.push({ url, width: 1920 });
+
+    // The ladder. 640 / 1024 / 1280 / 1600. A 1440px-wide viewport now has
+    // a step to land on instead of jumping straight to the full file.
+    const ladder: Array<[string, number]> = [
+        ['-sm', 640],
+        ['-md', 1024],
+        ['-lg', 1280],
+        ['-xl', 1600]
+    ];
+    for (const [suffix, width] of ladder) {
+        const variantUrl = url.replace(/\.webp$/, `${suffix}.webp`);
+        if (has(variantUrl)) candidates.push({ url: variantUrl, width });
+    }
+
+    // The main image is always included as the last / largest entry, with
+    // its real width from the manifest.
+    const main = imageDims(url);
+    candidates.push({ url, width: main.found ? main.width : 1920 });
 
     return candidates.map((c) => `${c.url} ${c.width}w`).join(', ');
 }

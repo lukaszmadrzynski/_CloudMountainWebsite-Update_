@@ -3,6 +3,10 @@
     "w": 500,
     "h": 300
   },
+  "/pages/contact-us/Contact-Us-Hero-lg.webp": {
+    "w": 1280,
+    "h": 398
+  },
   "/pages/contact-us/Contact-Us-Hero-md.webp": {
     "w": 1024,
     "h": 318
@@ -11,9 +15,17 @@
     "w": 640,
     "h": 199
   },
+  "/pages/contact-us/Contact-Us-Hero-xl.webp": {
+    "w": 1600,
+    "h": 497
+  },
   "/pages/contact-us/Contact-Us-Hero.webp": {
     "w": 1980,
     "h": 615
+  },
+  "/pages/ecotours-listing/HERO-Ecotours-lg.webp": {
+    "w": 1280,
+    "h": 481
   },
   "/pages/ecotours-listing/HERO-Ecotours-md.jpg": {
     "w": 1024,
@@ -31,6 +43,10 @@
     "w": 640,
     "h": 240
   },
+  "/pages/ecotours-listing/HERO-Ecotours-xl.webp": {
+    "w": 1600,
+    "h": 601
+  },
   "/pages/ecotours-listing/HERO-Ecotours.jpg": {
     "w": 1980,
     "h": 744
@@ -47,6 +63,10 @@
     "w": 1080,
     "h": 680
   },
+  "/pages/home/cm-hero-optimized-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/pages/home/cm-hero-optimized-md.webp": {
     "w": 1024,
     "h": 576
@@ -54,6 +74,10 @@
   "/pages/home/cm-hero-optimized-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/pages/home/cm-hero-optimized-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/pages/home/cm-hero-optimized.webp": {
     "w": 1920,
@@ -67,6 +91,10 @@
     "w": 500,
     "h": 300
   },
+  "/pages/partner-with-us/Partner-With-Us-Hero-lg.webp": {
+    "w": 1280,
+    "h": 361
+  },
   "/pages/partner-with-us/Partner-With-Us-Hero-md.webp": {
     "w": 1024,
     "h": 289
@@ -74,6 +102,10 @@
   "/pages/partner-with-us/Partner-With-Us-Hero-sm.webp": {
     "w": 640,
     "h": 180
+  },
+  "/pages/partner-with-us/Partner-With-Us-Hero-xl.webp": {
+    "w": 1600,
+    "h": 451
   },
   "/pages/partner-with-us/Partner-With-Us-Hero.webp": {
     "w": 1980,
@@ -167,6 +199,10 @@
     "w": 500,
     "h": 300
   },
+  "/pages/why-us/Why-Us-Hero-lg.webp": {
+    "w": 1280,
+    "h": 368
+  },
   "/pages/why-us/Why-Us-Hero-md.webp": {
     "w": 1024,
     "h": 294
@@ -174,6 +210,10 @@
   "/pages/why-us/Why-Us-Hero-sm.webp": {
     "w": 640,
     "h": 184
+  },
+  "/pages/why-us/Why-Us-Hero-xl.webp": {
+    "w": 1600,
+    "h": 460
   },
   "/pages/why-us/Why-Us-Hero.webp": {
     "w": 1980,
@@ -459,6 +499,10 @@
     "w": 1200,
     "h": 630
   },
+  "/tours/dongba-culture-hands-on/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/dongba-culture-hands-on/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -466,6 +510,10 @@
   "/tours/dongba-culture-hands-on/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/dongba-culture-hands-on/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/dongba-culture-hands-on/banner.webp": {
     "w": 2400,
@@ -511,6 +559,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/e-biking-lijiang-villages/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/e-biking-lijiang-villages/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -518,6 +570,10 @@
   "/tours/e-biking-lijiang-villages/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/e-biking-lijiang-villages/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/e-biking-lijiang-villages/banner.webp": {
     "w": 1920,
@@ -575,6 +631,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/endemic-birding/banner-lg.webp": {
+    "w": 1280,
+    "h": 676
+  },
   "/tours/endemic-birding/banner-md.jpg": {
     "w": 1024,
     "h": 540
@@ -590,6 +650,10 @@
   "/tours/endemic-birding/banner-sm.webp": {
     "w": 640,
     "h": 338
+  },
+  "/tours/endemic-birding/banner-xl.webp": {
+    "w": 1600,
+    "h": 845
   },
   "/tours/endemic-birding/banner.jpg": {
     "w": 1920,
@@ -607,6 +671,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/four-kingdoms/banner-lg.webp": {
+    "w": 1280,
+    "h": 676
+  },
   "/tours/four-kingdoms/banner-md.jpg": {
     "w": 1024,
     "h": 540
@@ -622,6 +690,10 @@
   "/tours/four-kingdoms/banner-sm.webp": {
     "w": 640,
     "h": 338
+  },
+  "/tours/four-kingdoms/banner-xl.webp": {
+    "w": 1600,
+    "h": 845
   },
   "/tours/four-kingdoms/banner.webp": {
     "w": 1920,
@@ -683,6 +755,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/hidden-jade-dragon/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/hidden-jade-dragon/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -690,6 +766,10 @@
   "/tours/hidden-jade-dragon/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/hidden-jade-dragon/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/hidden-jade-dragon/banner.webp": {
     "w": 1920,
@@ -723,6 +803,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/himalaya-foothills/banner-lg.webp": {
+    "w": 1280,
+    "h": 676
+  },
   "/tours/himalaya-foothills/banner-md.jpg": {
     "w": 1024,
     "h": 540
@@ -738,6 +822,10 @@
   "/tours/himalaya-foothills/banner-sm.webp": {
     "w": 640,
     "h": 338
+  },
+  "/tours/himalaya-foothills/banner-xl.webp": {
+    "w": 1600,
+    "h": 845
   },
   "/tours/himalaya-foothills/banner.jpg": {
     "w": 1920,
@@ -823,6 +911,10 @@
     "w": 1600,
     "h": 1201
   },
+  "/tours/lijiang-forgotten-forest/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/lijiang-forgotten-forest/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -830,6 +922,10 @@
   "/tours/lijiang-forgotten-forest/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/lijiang-forgotten-forest/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/lijiang-forgotten-forest/banner.webp": {
     "w": 1920,
@@ -887,6 +983,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/lijiang-heavenly-valley/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/lijiang-heavenly-valley/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -894,6 +994,10 @@
   "/tours/lijiang-heavenly-valley/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/lijiang-heavenly-valley/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/lijiang-heavenly-valley/banner.webp": {
     "w": 2400,
@@ -939,6 +1043,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/lijiang-heritage-in-depth/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/lijiang-heritage-in-depth/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -946,6 +1054,10 @@
   "/tours/lijiang-heritage-in-depth/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/lijiang-heritage-in-depth/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/lijiang-heritage-in-depth/banner.webp": {
     "w": 1920,
@@ -1003,6 +1115,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/lijiang-old-town/banner-lg.webp": {
+    "w": 1280,
+    "h": 676
+  },
   "/tours/lijiang-old-town/banner-md.jpg": {
     "w": 1024,
     "h": 576
@@ -1018,6 +1134,10 @@
   "/tours/lijiang-old-town/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/lijiang-old-town/banner-xl.webp": {
+    "w": 1600,
+    "h": 845
   },
   "/tours/lijiang-old-town/banner.jpg": {
     "w": 1920,
@@ -1071,6 +1191,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/living-waters-of-lashi/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/living-waters-of-lashi/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -1078,6 +1202,10 @@
   "/tours/living-waters-of-lashi/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/living-waters-of-lashi/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/living-waters-of-lashi/banner.webp": {
     "w": 2400,
@@ -1123,6 +1251,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/natgeo-forever-walk/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/natgeo-forever-walk/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -1130,6 +1262,10 @@
   "/tours/natgeo-forever-walk/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/natgeo-forever-walk/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/natgeo-forever-walk/banner.webp": {
     "w": 2400,
@@ -1243,6 +1379,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/tea-horse-road-snacks/banner-lg.webp": {
+    "w": 1280,
+    "h": 677
+  },
   "/tours/tea-horse-road-snacks/banner-md.webp": {
     "w": 1024,
     "h": 541
@@ -1250,6 +1390,10 @@
   "/tours/tea-horse-road-snacks/banner-sm.webp": {
     "w": 640,
     "h": 338
+  },
+  "/tours/tea-horse-road-snacks/banner-xl.webp": {
+    "w": 1600,
+    "h": 846
   },
   "/tours/tea-horse-road-snacks/banner.webp": {
     "w": 1920,
@@ -1295,6 +1439,10 @@
     "w": 500,
     "h": 300
   },
+  "/tours/wild-heart-of-lijiang/banner-lg.webp": {
+    "w": 1280,
+    "h": 720
+  },
   "/tours/wild-heart-of-lijiang/banner-md.webp": {
     "w": 1024,
     "h": 576
@@ -1302,6 +1450,10 @@
   "/tours/wild-heart-of-lijiang/banner-sm.webp": {
     "w": 640,
     "h": 360
+  },
+  "/tours/wild-heart-of-lijiang/banner-xl.webp": {
+    "w": 1600,
+    "h": 900
   },
   "/tours/wild-heart-of-lijiang/banner.webp": {
     "w": 2400,
