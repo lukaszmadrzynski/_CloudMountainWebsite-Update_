@@ -222,8 +222,8 @@ className={classNames(
                                         'flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary',
                                         'transition-all duration-300 font-medium',
                                         isExpanded 
-                                            ? 'text-primary hover:bg-primary/10' 
-                                            : 'bg-white text-primary hover:bg-primary/10'
+                                            ? 'text-primaryText hover:bg-primary/10' 
+                                            : 'bg-white text-primaryText hover:bg-primary/10'
                                     )}
                                     aria-expanded={isExpanded}
                                 >

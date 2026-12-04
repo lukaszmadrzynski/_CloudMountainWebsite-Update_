@@ -63,7 +63,7 @@ export default function FeaturedItem(props) {
             {/* Text content below */}
             <div className="flex flex-col flex-1 relative z-10">
                 {tagline && !isTestimonial && (
-                    <p className="text-xs text-primary font-medium" {...(fieldPath && { 'data-sb-field-path': '.tagline' })}>
+                    <p className="text-xs text-primaryText font-medium" {...(fieldPath && { 'data-sb-field-path': '.tagline' })}>
                         {tagline}
                     </p>
                 )}

@@ -53,7 +53,7 @@ export default function AccordionSection(props) {
                     <div className="w-full flex justify-center">
                         <button
                             onClick={() => setShowQuestions(true)}
-                            className="flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary text-primary hover:bg-primary/10 transition-all duration-300 font-medium"
+                            className="flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary text-primaryText hover:bg-primary/10 transition-all duration-300 font-medium"
                         >
                             <span>Show all Questions</span>
                         </button>
@@ -77,7 +77,7 @@ export default function AccordionSection(props) {
                                         setShowQuestions(false);
                                         setExpandedItems(new Set());
                                     }}
-                                    className="flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary text-primary hover:bg-primary/10 transition-all duration-300 font-medium"
+                                    className="flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary text-primaryText hover:bg-primary/10 transition-all duration-300 font-medium"
                                 >
                                     <span>Hide Questions</span>
                                 </button>
@@ -109,7 +109,7 @@ function AccordionItemComponent({ question, answer, isExpanded = false, onToggle
             >
                 <span className="font-semibold text-gray-900 pr-4">{question}</span>
                 <span className={classNames(
-                    'text-primary font-medium transition-transform duration-300 flex-shrink-0',
+                    'text-primaryText font-medium transition-transform duration-300 flex-shrink-0',
                     isExpanded && 'rotate-180'
                 )}>
                     ▼

@@ -81,7 +81,7 @@ body {
             @apply underline transition duration-200 ease-in;
         }
         a:hover {
-            @apply text-primary;
+            @apply text-primaryText;
         }
         b,
         strong {
@@ -179,10 +179,10 @@ body {
         @apply inline-flex justify-center items-center text-center border transition duration-200 ease-in hover:-translate-y-1;
     }
     .sb-component-button-primary {
-        @apply bg-primary border-primary text-white;
+        @apply bg-primaryText border-primaryText text-white;
     }
     .sb-component-button-secondary {
-        @apply bg-white border-primary text-primary;
+        @apply bg-white border-primary text-primaryText;
     }
     .sb-component-button-transparent {
         @apply bg-transparent border-2 border-gray-700 text-gray-800 hover:bg-gray-800 hover:text-white hover:border-gray-800;
@@ -193,10 +193,10 @@ body {
         @apply inline-flex justify-center items-center text-center transition duration-200 ease-linear;
     }
     .sb-component-link-primary {
-        @apply text-primary hover:underline;
+        @apply text-primaryText hover:underline;
     }
     .sb-component-link-secondary {
-        @apply text-current hover:text-primary;
+        @apply text-current hover:text-primaryText;
     }
 
     /* Form controls */
@@ -244,10 +244,10 @@ body {
             @apply placeholder-dark/50;
         }
         .sb-component-button-primary {
-            @apply bg-primary border-primary text-light;
+            @apply bg-primaryText border-primaryText text-light;
         }
         .sb-component-button-secondary {
-            @apply bg-white border-primary text-primary;
+            @apply bg-white border-primary text-primaryText;
         }
         .sb-image-strip-wrap {
             &:before,
@@ -279,10 +279,10 @@ body {
             @apply placeholder-dark/50;
         }
         .sb-component-button-primary {
-            @apply bg-primary border-primary text-light;
+            @apply bg-primaryText border-primaryText text-light;
         }
         .sb-component-button-secondary {
-            @apply bg-white border-primary text-primary;
+            @apply bg-white border-primary text-primaryText;
         }
         .sb-image-strip-wrap {
             &:before,
@@ -314,10 +314,10 @@ body {
             @apply placeholder-light/50;
         }
         .sb-component-button-primary {
-            @apply bg-primary border-primary text-light;
+            @apply bg-primaryText border-primaryText text-light;
         }
         .sb-component-button-secondary {
-            @apply bg-white border-primary text-primary;
+            @apply bg-white border-primary text-primaryText;
         }
         .sb-image-strip-wrap {
             &:before,
@@ -344,10 +344,10 @@ body {
     .bg-neutralAlt-fg-dark {
         @apply text-dark bg-neutralAlt;
         .sb-component-button-primary {
-            @apply bg-primary border-primary text-light;
+            @apply bg-primaryText border-primaryText text-light;
         }
         .sb-component-button-secondary {
-            @apply bg-white border-primary text-primary;
+            @apply bg-white border-primary text-primaryText;
         }
     }
 }
@@ -386,15 +386,15 @@ body {
     }
 /* Badge text color - adaptive based on background */
     .sb-component-badge {
-        @apply text-primary;
+        @apply text-primaryText;
         .sb-component-badge {
-            @apply text-primary;
+            @apply text-primaryText;
         }
     }
     .bg-light-fg-dark,
     .bg-neutral-fg-dark {
         .sb-component-badge {
-            @apply text-primary;
+            @apply text-primaryText;
         }
     }
     .bg-dark-fg-light {

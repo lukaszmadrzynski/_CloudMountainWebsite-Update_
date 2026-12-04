@@ -116,8 +116,8 @@ export default function FeaturedItemsSectionShowMore(props) {
                                 'flex items-center px-6 py-2 rounded-full border-2 border-primary',
                                 'transition-all duration-300 font-medium',
                                 showAll 
-                                    ? 'text-primary hover:bg-primary/10' 
-                                    : 'bg-primary text-white hover:bg-primary/90'
+                                    ? 'text-primaryText hover:bg-primary/10' 
+                                    : 'bg-primaryText text-white hover:bg-primaryText/90'
                             )}
                         >
                             <span>{showAll ? (showLessLabel || 'Show Less Highlights') : (showMoreLabel || 'Show All Highlights')}</span>

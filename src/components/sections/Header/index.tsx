@@ -415,7 +415,7 @@ function LinkWithSubnav(props) {
                     inMobileMenu ? 'w-full' : 'text-base',
                     {
                         'group-hover:no-underline hover:no-underline': !inMobileMenu && (link.labelStyle ?? 'primary') === 'primary',
-                        'group-hover:text-primary': !inMobileMenu && link.labelStyle === 'secondary'
+                        'group-hover:text-primaryText': !inMobileMenu && link.labelStyle === 'secondary'
                     }
                 )}
             >

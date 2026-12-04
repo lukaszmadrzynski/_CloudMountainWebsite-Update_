@@ -103,7 +103,7 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                         {contactNote.text}{' '}
                         <a 
                             href={contactNote.url} 
-                            className="text-primary hover:text-primaryHover underline transition-colors not-italic font-medium"
+                            className="text-primaryText hover:text-primaryTextHover underline transition-colors not-italic font-medium"
                         >
                             Contact us
                         </a>
@@ -144,7 +144,7 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                             <div className="mt-6 flex justify-center">
                                 <a
                                     href={bookingUrl}
-                                    className="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-primaryHover text-white font-semibold rounded-xl transition-colors duration-300 shadow-lg hover:shadow-xl"
+                                    className="inline-flex items-center gap-2 px-8 py-4 bg-primaryText hover:bg-primaryTextHover text-white font-semibold rounded-xl transition-colors duration-300 shadow-lg hover:shadow-xl"
                                 >
                                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />

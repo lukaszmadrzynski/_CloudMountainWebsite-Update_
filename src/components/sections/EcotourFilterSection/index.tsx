@@ -79,8 +79,8 @@ export default function EcotourFilterSection(props) {
                             'px-4 py-2 rounded-full font-medium border-2 transition-colors duration-200',
                             'focus:outline-none focus:ring-0',
                             activeFilter === filter.id
-                                ? 'bg-primary text-white border-primary'
-                                : 'bg-transparent text-gray-700 border-gray-300 hover:bg-white hover:border-primary hover:text-primary'
+                                ? 'bg-primaryText text-white border-primaryText'
+                                : 'bg-transparent text-gray-700 border-gray-300 hover:bg-white hover:border-primary hover:text-primaryText'
                         )}
                     >
                         {filter.label}

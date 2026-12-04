@@ -1,6 +1,7 @@
 // tailwind.config.js
 const plugin = require('tailwindcss/plugin');
 const themeStyle = require('./content/data/style.json');
+const brandColors = require('./src/utils/brand-colors.json');
 const defaultTheme = require('tailwindcss/defaultTheme'); // <<<< ADD THIS LINE
 
 module.exports = {
@@ -23,12 +24,19 @@ module.exports = {
                 neutral: themeStyle.neutral,
                 neutralAlt: themeStyle.neutralAlt,
                 primary: themeStyle.primary,
-                // Hover shades for the primary green: the same hue, darkened.
-                // They live here rather than in style.json because they are
-                // Tailwind-only states, and style.json belongs to the CMS
-                // (which rewrites it). Both clear 4.5:1 on white.
-                primaryHover: '#2f7a26',
-                primaryHoverDeep: '#2a6d22'
+                // The deep companion green.
+                //
+                // `primary` is the vivid brand green (#00a920). It is only
+                // allowed to carry large text (the 48px price) and UI shapes
+                // - borders, rules, dots - where WCAG AA asks for 3:1.
+                // Wherever the green is normal-size text, or sits behind
+                // white text, this deeper green is used instead: 5.17:1 on
+                // white, and white on it.
+                //
+                // Both live here rather than in style.json because style.json
+                // belongs to the CMS, which rewrites it.
+                primaryText: brandColors.primaryText,
+                primaryTextHover: brandColors.primaryTextHover
             },
             fontFamily: { // <<<< MODIFIED SECTION STARTS HERE
                 serif: ['var(--font-roboto-slab)', ...defaultTheme.fontFamily.serif]
