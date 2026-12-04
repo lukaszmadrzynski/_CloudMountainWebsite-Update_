@@ -162,7 +162,7 @@ slug: /imprint
 isDraft: false
 seo:
   type: Seo
-  metaTitle: Imprint | Lijiang Cloud Mountain Education Consulting Co., Ltd.
+  metaTitle: Imprint | Lijiang Cloud Mountain
   metaDescription: >-
     Imprint and legal notice for cloudmountain.top. Lijiang Cloud Mountain Education Consulting Co., Ltd. (USCC 91530702MAD534D13B), Shuhe, Lijiang, Yunnan, China.
   addTitleSuffix: false

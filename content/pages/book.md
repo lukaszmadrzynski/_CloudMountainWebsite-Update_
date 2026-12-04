@@ -294,7 +294,7 @@ isDraft: false
 seo:
   type: Seo
   metaTitle: >-
-    Plan Your Yunnan Programme | Cloud Mountain
+    Plan Your Yunnan Programme
   metaDescription: >-
     Tell us your dates, group size and interests. We reply within 24 hours with an itinerary and
     the licensed agency that contracts, invoices and insures your trip.

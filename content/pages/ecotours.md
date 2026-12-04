@@ -766,7 +766,7 @@ slug: /ecotours
 isDraft: false
 seo:
   type: Seo
-  metaTitle: 'Yunnan Eco Tours: Lijiang, Shangri-La, Dali, Kunming'
+  metaTitle: Yunnan Eco Tours in Lijiang & Shangri-La
   metaDescription: >-
     Small-group Yunnan tours and ecotours with a local guide: cultural heritage, Meili mountain
     adventures and endemic birding. Half-day from $48 per person.

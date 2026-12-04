@@ -179,7 +179,7 @@ sections:
         self:
           textAlign: center
     subtitle: ''
-    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We value your privacy. No information is shared with third parties.</span>'
+    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We value your privacy. Your details go only to the agency that contracts with you and the local partners needed to deliver your programme. We never sell your data.</span>'
     actions: []
     colors: bg-light-fg-dark
     styles:

@@ -448,7 +448,7 @@ sections:
         self:
           textAlign: center
     subtitle: ''
-    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We value your privacy. No information is shared with third parties.</span>'
+    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We value your privacy. Your details go only to the agency that contracts with you and the local partners needed to deliver your programme. We never sell your data.</span>'
     actions: []
     media:
       type: ImageBlock
@@ -687,7 +687,7 @@ slug: /partner-with-us
 isDraft: false
 seo:
   type: Seo
-  metaTitle: Partner With Cloud Mountain - Travel Agencies, Schools, Corporate
+  metaTitle: Travel Agency & School Partnerships
   metaDescription: >-
     Partner with Cloud Mountain to offer sustainable travel experiences in Yunnan: for travel
     agencies, schools, corporate groups and sustainability consulting.
