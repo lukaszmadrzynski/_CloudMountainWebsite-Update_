@@ -461,7 +461,7 @@ sections:
               - "Awaken with birdsong and venture into pristine forests at a local bird watching station. Learn from passionate conservationists as you spot some of the world's rarest birds in their natural habitat. Follow a crystal-clear stream into ancient forests. Spot beautiful endemic flowers, medicinal plants and curious mushrooms along the leisurely path. Arrive at alpine meadows with panoramic views of the Laojun Mountains."
           - period: Afternoon
             activities:
-              - "After a hearty local BBQ lunch it's time for a desert. A few spoonfuls of pure honey produced by the laborious Himalayan bees from countless species of wild flowers in these primeval forests. Take a peek into the traditional beehives and learn about the vital role the bees play in preserving this rich ecosystem. Before heading back to Lijiang, pay your last respect to the majestically sacred Dragon Spruce tree that stands as a local symbol of natures resilience."
+              - "After a hearty local BBQ lunch it's time for a desert. A few spoonfuls of pure honey produced by the laborious Himalayan bees from countless species of wild flowers in these primeval forests. Take a peek into the traditional beehives and learn about the vital role the bees play in preserving this rich ecosystem. Before heading back to Lijiang, pay your last respect to the majestically sacred Dragon Spruce tree that stands as a local symbol of nature's resilience."
           - period: Evening
             activities:
               - "Conclude your journey with a feast of Lijiang specialties in an Old Town restaurant before returning to your hotel full of wild memories."

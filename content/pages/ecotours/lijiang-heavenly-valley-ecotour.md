@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: Lijiang Heavenly Valey
+title: Lijiang Heavenly Valley
 sections:
   - type: HeroSection
     media:
@@ -113,14 +113,17 @@ sections:
             justifyContent: center
             textAlign: left
       - type: FeaturedItem
-        title: Wildlife Rescue Station
-        tagline: Wetland Preservation
-        subtitle: Lashi Wetland Conservation Bureau
-        text: 'Gain exclusive insights into wetland protection at the Conservation Bureau. Meet with conservationists, learn about their work, and understand the challenges and strategies involved in preserving this crucial ecosystem.'
+        title: Visit Local Bird Museum
+        tagline: Educational Stop
+        subtitle: Species Briefing
+        text: >-
+          Tour the small but well-curated wetland museum to identify the
+          species you're likely to spot — from resident swamphens to
+          wintering bar-headed geese.
         image:
           type: ImageBlock
-          url: /images/tours/lijiang-heavenly-valley/highlight-2.webp
-          altText: Lashi Wetland Conservation Bureau & Wildlife Rescue Station
+          url: /images/tours/living-waters-of-lashi/highlight-3.webp
+          altText: Lashi Wetland bird museum exhibit
           styles:
             self:
               borderRadius: full
@@ -305,7 +308,7 @@ sections:
         title: Nanyao Naxi Village
         tagline: Tea-Horse Heritage
         subtitle: Nanyao Village
-        text: 'Conclude your day with a visit to Nanyao Yi minority village and enjoy a traditional dinner of Huotang – a mix of hotpot and teppanyaki. Experience the Naxi hospitality and join a bonfire dance with the locals.'
+        text: 'Conclude your day with a visit to Nanyao Naxi minority village and enjoy a traditional dinner of Huotang – a mix of hotpot and teppanyaki. Experience the Naxi hospitality and join a bonfire dance with the locals.'
         image:
           type: ImageBlock
           url: /images/tours/lijiang-heavenly-valley/highlight-9.webp
@@ -371,7 +374,7 @@ sections:
               - 'After the morning at the Wetland Park, Conservation Bureau, and Nature Reserve, drive to Dayu Naxi Village for a traditional lunch with locals — cured meats, Tibetan barley bread, and yak butter tea — paired with locally roasted coffee and views of grassland, wetland, and lake. Then take a short trek to Luoma Cliffs for sweeping views of the valley, before stepping into the original headwater forest that feeds Lashi. End the afternoon in Boduoluo Yi village, tucked into the hills where the Tea-Horse Road once climbed from Southeast Asia to Tibet — witness the daily life and customs of the unique Yi ethnic group.'
           - period: Evening
             activities:
-              - 'Conclude your day with a visit to Nanyao Yi minority village, where you sit down to a traditional dinner of Huotang — a mix of hotpot and teppanyaki — and join a bonfire dance with the locals. After dinner, Lukas will lead a final discussion on the Lashi Community Conservation Project — the village-led program protecting wetland, watershed forest, and old water-source rules that your visit has helped sustain. Then return to your Lijiang hotel.'
+              - 'Conclude your day with a visit to Nanyao Naxi minority village, where you sit down to a traditional dinner of Huotang — a mix of hotpot and teppanyaki — and join a bonfire dance with the locals. After dinner, Lukas will lead a final discussion on the Lashi Community Conservation Project — the village-led program protecting wetland, watershed forest, and old water-source rules that your visit has helped sustain. Then return to your Lijiang hotel.'
     accentColors:
       morning: '#01aed9'
       afternoon: '#007dbd'

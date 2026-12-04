@@ -1,4 +1,4 @@
-﻿---
+---
 type: PageLayout
 title: Cloud Mountain Ecotours
 sections:
@@ -466,7 +466,7 @@ sections:
         tagline: Two Days | Deep Into Wilderness
         subtitle: Price on request
         text: >
-          Dive deep into Lijiang's wild heart. Two days of spectacular landscapes, pristine ancient forests, rare wildlife, and authentic encounters with mountain Lisu etnic group await - far from the tourist crowds.
+          Dive deep into Lijiang's wild heart. Two days of spectacular landscapes, pristine ancient forests, rare wildlife, and authentic encounters with mountain Lisu ethnic group await - far from the tourist crowds.
         image:
           type: ImageBlock
           url: /images/tours/wild-heart-of-lijiang/card.webp

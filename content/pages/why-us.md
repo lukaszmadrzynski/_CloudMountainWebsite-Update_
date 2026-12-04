@@ -551,7 +551,7 @@ sections:
       funded projects including the"Community Conservation Project in Lashihai",
       "Environmental Education Workshop for Primary School Teachers in Shitou
       Bai Minority Autonomous Township", "Environmental Education and Ecotourism
-      Training for the Staff of Baima Snow Mountain Nature Reserve in Shangrila
+      Training for the Staff of Baima Snow Mountain Nature Reserve in Shangri-La
       Tibetan Autonomous Prefecture", "Public Nature Education Lectures at
       Lijiang Municipal Library" and many other sustainability related projects
       in the region of Northwest Yunnan.
