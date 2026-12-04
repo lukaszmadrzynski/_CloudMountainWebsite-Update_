@@ -677,6 +677,6 @@ slug: /lijiang-heritage-in-depth-ecotour
 seo:
   type: Seo
   socialImage: /images/social/lijiang-heritage-in-depth-ecotour.jpg
-  metaTitle: Lijiang Heritage In-Depth Tour | Full-Day Yunnan Naxi Culture Experience
+  metaTitle: Lijiang Heritage In-Depth | One Day
   metaDescription: "Full day inside Lijiang UNESCO Old Town, Yunnan: Heritage Museum, Black Dragon Pond, Dongba pictograph workshop, Mu Palace and Naxi music. From $128 per person."
 ---

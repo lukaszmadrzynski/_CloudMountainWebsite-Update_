@@ -539,7 +539,7 @@ sections:
 slug: /lijiang-old-town-ecotour
 seo:
   type: Seo
-  metaTitle: Lijiang Old Town Tour | Naxi Heritage Walking Tour in Yunnan, China
+  metaTitle: Lijiang Old Town | Half-Day
   metaDescription: >-
     Half-day Naxi heritage walk in Lijiang Old Town, Yunnan: Mufu Palace, Black Dragon Pool and
     Zhongyi Market with a local guide. From $48 per person.

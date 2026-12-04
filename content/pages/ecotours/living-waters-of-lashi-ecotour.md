@@ -481,6 +481,6 @@ slug: /living-waters-of-lashi-ecotour
 seo:
   type: Seo
   socialImage: /images/social/living-waters-of-lashi-ecotour.jpg
-  metaTitle: Lashi Wetland Birding Tour | Yunnan Half-Day Ecotour from Lijiang
+  metaTitle: Lashi Wetland Birding | Half-Day
   metaDescription: "Half-day birding at Lashi Wetland near Lijiang, Yunnan: Black-necked Cranes in winter, migratory shorebirds, local conservationists. From $66 per person."
 ---

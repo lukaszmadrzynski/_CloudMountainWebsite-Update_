@@ -632,7 +632,7 @@ sections:
 slug: /shangri-la-monkey-trip-ecotour
 seo:
   type: Seo
-  metaTitle: Shangri-La Monkey Trip Ecotour | Yunnan Snub-nosed Monkey Experience
+  metaTitle: Shangri-La Monkey Trip | Two Days
   metaDescription: >-
     Two-day Shangri-La wildlife journey in Yunnan: Yunnan Snub-nosed Monkeys, Baima Snow
     Mountain, and Tibetan and Lisu culture. Quoted on request.

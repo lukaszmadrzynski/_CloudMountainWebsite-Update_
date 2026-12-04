@@ -624,6 +624,6 @@ slug: /lijiang-forgotten-forest-ecotour
 seo:
   type: Seo
   socialImage: /images/social/lijiang-forgotten-forest-ecotour.jpg
-  metaTitle: Lijiang Forgotten Forest Tour | Yunnan Biodiversity Half-Day Ecotour
+  metaTitle: Lijiang Forgotten Forest | Half-Day
   metaDescription: "Half-day walk into Lijiang's Forgotten Forest, Yunnan: rare orchids, birds and virgin broadleaf forest with a naturalist guide. From $46 per person."
 ---

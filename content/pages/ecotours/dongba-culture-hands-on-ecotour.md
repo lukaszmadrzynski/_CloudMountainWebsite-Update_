@@ -563,6 +563,6 @@ slug: /dongba-culture-hands-on-ecotour
 seo:
   type: Seo
   socialImage: /images/social/dongba-culture-hands-on-ecotour.jpg
-  metaTitle: Dongba Culture Hands-On Tour | Yunnan Naxi Writing Workshop in Lijiang
+  metaTitle: Dongba Culture Hands-On | Half-Day
   metaDescription: "Half-day Dongba pictograph and Naxi papermaking workshop in Lijiang Old Town, Yunnan, led by a Naxi cultural guide. From $68 per person."
 ---

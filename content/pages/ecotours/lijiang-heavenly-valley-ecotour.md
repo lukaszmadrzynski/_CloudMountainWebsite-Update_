@@ -542,6 +542,6 @@ slug: /lijiang-heavenly-valley-ecotour
 seo:
   type: Seo
   socialImage: /images/social/lijiang-heavenly-valley-ecotour.jpg
-  metaTitle: Lijiang Heavenly Valley Tour | Full-Day Yunnan Alpine Ecotour
+  metaTitle: Lijiang Heavenly Valley | One Day
   metaDescription: "Full-day alpine wetland and forest ecology walk in Lijiang Heavenly Valley, Yunnan, with a local guide. From $182 per person."
 ---

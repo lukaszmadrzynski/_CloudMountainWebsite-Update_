@@ -645,6 +645,6 @@ slug: /natgeo-forever-walk-ecotour
 seo:
   type: Seo
   socialImage: /images/social/natgeo-forever-walk-ecotour.jpg
-  metaTitle: NatGeo's Forever Walk Tour | Yunnan Out of Eden Walk Experience
+  metaTitle: NatGeo's Forever Walk | Three Days
   metaDescription: "Three-day walk on Jade Dragon Snow Mountain trails, Yunnan: Paul Salopek's Out of Eden route as filmed for NatGeo's Forever Walk: China. Quoted on request."
 ---

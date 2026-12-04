@@ -571,6 +571,6 @@ slug: /taste-of-tea-horse-road-ecotour
 seo:
   type: Seo
   socialImage: /images/social/tea-horse-road-snacks-ecotour.jpg
-  metaTitle: Tea & Horse Road Tour | Yunnan Culinary Walking Experience in Lijiang
+  metaTitle: Tea & Horse Road | Half-Day
   metaDescription: "Half-day Tea & Horse Road culinary walk in Lijiang, Yunnan: roasted tea, Naxi snacks and cobblestone lanes with a local guide. From $72 per person."
 ---

@@ -8,7 +8,7 @@ seo:
   type: Seo
   socialImage: /images/social/yunnan-four-kingdoms-ecotour.jpg
   addTitleSuffix: false
-  metaTitle: 7-Day Yunnan Four Kingdoms Tour | Kunming, Dali, Lijiang & Shangri-La
+  metaTitle: Yunnan Four Kingdoms | Seven Days
   metaDescription: "7-day classic Yunnan route through Dian, Nanzhao, Mu and Tibet: Erhai, Shibaoshan's grottoes, Lijiang Old Town and Tiger Leaping Gorge. Quoted on request."
 sections:
 - type: HeroSection

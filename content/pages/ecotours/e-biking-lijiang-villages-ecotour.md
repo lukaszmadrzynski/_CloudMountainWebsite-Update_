@@ -652,6 +652,6 @@ slug: /e-biking-lijiang-villages-ecotour
 seo:
   type: Seo
   socialImage: /images/social/e-biking-lijiang-villages-ecotour.jpg
-  metaTitle: E-Biking Lijiang Villages Tour | Yunnan Half-Day Naxi Village Ride
+  metaTitle: E-Biking Lijiang Villages | Half-Day
   metaDescription: "Half-day e-bike ride from Lijiang Old Town into Naxi villages, Yunnan: courtyard homes, a hidden church and farm fields. From $72 per person."
 ---

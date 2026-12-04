@@ -8,7 +8,7 @@ seo:
   type: Seo
   socialImage: /images/social/lijiang-meili-deep-dive-ecotour.jpg
   addTitleSuffix: false
-  metaTitle: 8-Day Yunnan Himalaya Foothills Ecotour - Deep Into Lijiang & Shangri-La
+  metaTitle: Yunnan Himalaya Foothills | Eight Days
   metaDescription: "8-day northwest Yunnan expedition from Lijiang: Tiger Leaping Gorge, Songzanlin, the Great Bend of the Yangtze, Kawagebo sunrise and the Snub-nosed Monkey."
 sections:
 - type: HeroSection

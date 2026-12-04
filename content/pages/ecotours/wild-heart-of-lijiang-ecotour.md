@@ -633,6 +633,6 @@ slug: /wild-heart-of-lijiang-ecotour
 seo:
   type: Seo
   socialImage: /images/social/wild-heart-of-lijiang-ecotour.jpg
-  metaTitle: Laojun Wild Heart Tour | Yunnan UNESCO Birding + Trekking Ecotour
+  metaTitle: Laojun Wild Heart | Two Days
   metaDescription: "Two days on Laojun Mountain, Yunnan: track Biet's Laughingthrush at a village birding station, alpine meadows, a night with a Lisu family. Quoted on request."
 ---

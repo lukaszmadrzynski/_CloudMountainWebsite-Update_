@@ -465,6 +465,6 @@ slug: /hidden-jade-dragon-ecotour
 seo:
   type: Seo
   socialImage: /images/social/hidden-jade-dragon-ecotour.jpg
-  metaTitle: Jade Dragon Hidden Trails Tour | Yunnan Ecotour in Lijiang
+  metaTitle: Jade Dragon Hidden Trails | One Day
   metaDescription: "One-day hike into Jade Dragon Snow Mountain Nature Reserve, Yunnan: alpine meadows, yak pastures and old trade paths. From $192 per person."
 ---
