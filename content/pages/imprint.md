@@ -77,7 +77,7 @@ sections:
     subtitle: ''
     text: >-
       **Email:** [contact@cloudmountain.top](mailto:lukas@cloudmountain.top)
-      **Telephone / WhatsApp / WeChat:** +86 186 8795 8551
+      **Telephone / WhatsApp / WeChat:** [+86 186 8795 8551](tel:+8618687958551)
     actions: []
     media:
       type: ImageBlock

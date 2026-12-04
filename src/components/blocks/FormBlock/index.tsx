@@ -210,12 +210,19 @@ function FormBlockInner(props) {
             
             {/* Status Messages */}
             {submitStatus === 'success' && (
-                <div className="mt-4 p-4 bg-green-50 border border-green-200 rounded-lg text-green-700 text-center">
+                <div
+                    role="status"
+                    aria-live="polite"
+                    className="mt-4 p-4 bg-green-50 border border-green-200 rounded-lg text-green-700 text-center"
+                >
                     {statusMessage}
                 </div>
             )}
             {submitStatus === 'error' && (
-                <div className="mt-4 p-4 bg-red-50 border border-red-200 rounded-lg text-red-700 text-center">
+                <div
+                    role="alert"
+                    className="mt-4 p-4 bg-red-50 border border-red-200 rounded-lg text-red-700 text-center"
+                >
                     {statusMessage}
                 </div>
             )}

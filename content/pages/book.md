@@ -171,7 +171,7 @@ sections:
         text: |
           **Email:** [lynne@cloudmountain.top](mailto:lynne@cloudmountain.top)
 
-          **Tel/WhatsApp/WeChat:** 0086 19813252518
+          **Tel/WhatsApp/WeChat:** [0086 19813252518](tel:+8619813252518)
         image:
           type: ImageBlock
           url: /images/shared/presets/Lynne2.webp
@@ -198,7 +198,7 @@ sections:
         text: |
           **Email:** [lukas@cloudmountain.top](mailto:lukas@cloudmountain.top)
 
-          **Tel/WhatsApp/WeChat:** 0086 18687958551
+          **Tel/WhatsApp/WeChat:** [0086 18687958551](tel:+8618687958551)
         image:
           type: ImageBlock
           url: /images/shared/presets/Lukas2.webp
