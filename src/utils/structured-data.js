@@ -233,7 +233,7 @@ function websiteNode() {
     };
 }
 
-function businessNode(site) {
+function businessNode(site, page) {
     // `site` comes from content/data/site.json, which supplies the single
     // source of truth for TripAdvisor aggregate rating data. If the file
     // is missing the reviews block we fall back to omitting aggregateRating
@@ -286,7 +286,18 @@ function businessNode(site) {
         parentOrganization: { '@id': ORG_ID }
     };
 
-    if (reviews && reviews.ratingValue && reviews.reviewCount) {
+    // The aggregate rating belongs on pages that actually show reviews. The
+    // legal pages (/terms, /privacy, /imprint) display no reviews and no
+    // visible rating, and a review count on a page that shows none is the
+    // kind of thing that earns a structured-data manual action.
+    const legalPaths = ['terms', 'privacy', 'imprint'];
+    const urlPath = (page?.__metadata?.urlPath || '/')
+        .replace(/\/+$/, '')
+        .replace(/^\/+/, '')
+        .toLowerCase();
+    const showsReviews = !legalPaths.includes(urlPath);
+
+    if (showsReviews && reviews && reviews.ratingValue && reviews.reviewCount) {
         // Single biggest AI-citable trust signal — Perplexity, Claude, and
         // Google AI Overviews all weight `aggregateRating` heavily.
         node.aggregateRating = {
@@ -650,7 +661,7 @@ export function generateStructuredData(page, site) {
     const graph = [
         organizationNode(),
         websiteNode(),
-        businessNode(site),
+        businessNode(site, page),
         lukasNode(),
         lynneNode(),
         natureForAllNode()
