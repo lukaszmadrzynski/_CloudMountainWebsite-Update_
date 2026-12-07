@@ -52,7 +52,7 @@ sections:
         label: Browse the Programmes
         altText: Browse all Yunnan ecotour programmes
         url: /ecotours
-        style: outline
+        style: secondary
         showIcon: false
         elementId: ''
     badge:
@@ -633,21 +633,21 @@ sections:
         label: For Schools & Education
         altText: Partnership programmes for schools and education
         url: /partner/schools
-        style: outline
+        style: secondary
         showIcon: false
         elementId: ''
       - type: Button
         label: For Corporate Groups
         altText: Team building and corporate retreats in Yunnan
         url: /partner/corporate
-        style: outline
+        style: secondary
         showIcon: false
         elementId: ''
       - type: Button
         label: For Sustainability Consulting
         altText: Sustainability consulting for destinations and DMC partners
         url: /partner/consulting
-        style: outline
+        style: secondary
         showIcon: false
         elementId: ''
       - type: Button
