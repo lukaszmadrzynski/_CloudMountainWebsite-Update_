@@ -532,6 +532,39 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: GenericSection
+    title:
+      text: Ready to Taste Lijiang's Old Town?
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    actions:
+      - type: Button
+        label: Plan This Trip!
+        url: /book?tour=Tea+%26+Horse+Road+Snacks
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+      - type: Button
+        label: Check Other Ecotours
+        url: /ecotours
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+    badge:
+      label: START YOUR CULINARY ADVENTURE
+      color: text-primary
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-6
+          - pb-4
+          - pl-4
+          - pr-4
   - type: HighlightsSection
     title:
       text: Related EcoTours
@@ -651,43 +684,11 @@ sections:
             margin:
               - ml-1
               - mr-1
-  - type: GenericSection
-    title:
-      text: Ready to Taste Lijiang's Old Town?
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    actions:
-      - type: Button
-        label: Plan This Trip!
-        url: /book?tour=Tea+%26+Horse+Road+Snacks
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-      - type: Button
-        label: Check Other Ecotours
-        url: /ecotours
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-    badge:
-      label: START YOUR CULINARY ADVENTURE
-      color: text-primary
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        alignItems: center
-        justifyContent: center
-        padding:
-          - pt-6
-          - pb-4
-          - pl-4
-          - pr-4
 slug: /taste-of-tea-horse-road-ecotour
 seo:
   type: Seo
   socialImage: /images/social/tea-horse-road-snacks-ecotour.jpg
   metaTitle: Tea & Horse Road | Half-Day
   metaDescription: "Half-day Tea & Horse Road culinary walk in Lijiang, Yunnan: roasted tea, Naxi snacks and cobblestone lanes with a local guide. From $72 per person."
+
 ---

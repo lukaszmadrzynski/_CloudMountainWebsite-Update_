@@ -585,6 +585,39 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: GenericSection
+    title:
+      text: Ready to Hike Through the Forgotten Forest?
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    actions:
+      - type: Button
+        label: Plan This Trip!
+        url: /book?tour=Lijiang+Forgotten+Forest+Adventure
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+      - type: Button
+        label: Check Other Ecotours
+        url: /ecotours
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+    badge:
+      label: START YOUR ADVENTURE
+      color: text-primary
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-6
+          - pb-4
+          - pl-4
+          - pr-4
   - type: HighlightsSection
     title:
       text: Related EcoTours
@@ -704,43 +737,11 @@ sections:
             margin:
               - ml-1
               - mr-1
-  - type: GenericSection
-    title:
-      text: Ready to Hike Through the Forgotten Forest?
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    actions:
-      - type: Button
-        label: Plan This Trip!
-        url: /book?tour=Lijiang+Forgotten+Forest+Adventure
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-      - type: Button
-        label: Check Other Ecotours
-        url: /ecotours
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-    badge:
-      label: START YOUR ADVENTURE
-      color: text-primary
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        alignItems: center
-        justifyContent: center
-        padding:
-          - pt-6
-          - pb-4
-          - pl-4
-          - pr-4
 slug: /lijiang-forgotten-forest-ecotour
 seo:
   type: Seo
   socialImage: /images/social/lijiang-forgotten-forest-ecotour.jpg
   metaTitle: Lijiang Forgotten Forest | Half-Day
   metaDescription: "Half-day walk into Lijiang's Forgotten Forest, Yunnan: rare orchids, birds and virgin broadleaf forest with a naturalist guide. From $46 per person."
+
 ---

@@ -594,6 +594,39 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: GenericSection
+    title:
+      text: Ready to Visit Tibetan Shangri-La?
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    actions:
+      - type: Button
+        label: Plan This Trip!
+        url: /book?tour=Shangri-La+Monkey+Trip
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+      - type: Button
+        label: Check Other Ecotours
+        url: /ecotours
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+    badge:
+      label: START YOUR ADVENTURE
+      color: text-primary
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-6
+          - pb-4
+          - pl-4
+          - pr-4
   - type: HighlightsSection
     title:
       text: Related EcoTours
@@ -713,39 +746,6 @@ sections:
             margin:
               - ml-1
               - mr-1
-  - type: GenericSection
-    title:
-      text: Ready to Visit Tibetan Shangri-La?
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    actions:
-      - type: Button
-        label: Plan This Trip!
-        url: /book?tour=Shangri-La+Monkey+Trip
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-      - type: Button
-        label: Check Other Ecotours
-        url: /ecotours
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-    badge:
-      label: START YOUR ADVENTURE
-      color: text-primary
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        alignItems: center
-        justifyContent: center
-        padding:
-          - pt-6
-          - pb-4
-          - pl-4
-          - pr-4
 slug: /shangri-la-monkey-trip-ecotour
 seo:
   type: Seo
@@ -758,4 +758,5 @@ seo:
     - type: MetaTag
       content: >-
         Yunnan Snub-nosed Monkey, Yunnan ecotour, China ecotour, snub-nosed monkey tour, Shangri-La travel, Tibet travel China, Yunnan wildlife tour, China nature tour, Yunnan culture tour, family ecotour China, group ecotour Yunnan, hiking Shangri-La, Baima Snow Mountain, Lashi Wetlands, Yangtze River First Bend, Shigu Town, sustainable tourism China, Black-and-white snub-nosed monkey, Yunnan Golden Monkey, private tour, 2-day Yunnan tour, conservation tourism China
+
 ---

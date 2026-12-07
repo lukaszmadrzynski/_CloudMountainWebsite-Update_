@@ -503,6 +503,39 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: GenericSection
+    title:
+      text: Ready to Visit the Heavenly Valley?
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    actions:
+      - type: Button
+        label: Plan This Trip!
+        url: /book?tour=Lijiang+Heavenly+Valley
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+      - type: Button
+        label: Check Other Ecotours
+        url: /ecotours
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+    badge:
+      label: START YOUR ADVENTURE
+      color: text-primary
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-6
+          - pb-4
+          - pl-4
+          - pr-4
   - type: HighlightsSection
     title:
       text: Related EcoTours
@@ -622,43 +655,11 @@ sections:
             margin:
               - ml-1
               - mr-1
-  - type: GenericSection
-    title:
-      text: Ready to Visit the Heavenly Valley?
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    actions:
-      - type: Button
-        label: Plan This Trip!
-        url: /book?tour=Lijiang+Heavenly+Valley
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-      - type: Button
-        label: Check Other Ecotours
-        url: /ecotours
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-    badge:
-      label: START YOUR ADVENTURE
-      color: text-primary
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        alignItems: center
-        justifyContent: center
-        padding:
-          - pt-6
-          - pb-4
-          - pl-4
-          - pr-4
 slug: /lijiang-heavenly-valley-ecotour
 seo:
   type: Seo
   socialImage: /images/social/lijiang-heavenly-valley-ecotour.jpg
   metaTitle: Lijiang Heavenly Valley | One Day
   metaDescription: "Full-day alpine wetland and forest ecology walk in Lijiang Heavenly Valley, Yunnan, with a local guide. From $182 per person."
+
 ---

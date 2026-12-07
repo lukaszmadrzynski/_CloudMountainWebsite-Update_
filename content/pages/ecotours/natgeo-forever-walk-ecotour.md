@@ -606,6 +606,39 @@ sections:
           - pl-1
           - pb-4
           - pr-1
+  - type: GenericSection
+    title:
+      text: Ready to Join the Forever Walk?
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    actions:
+      - type: Button
+        label: Plan This Trip!
+        url: /book?tour=Forever+Walk+Adventure
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+      - type: Button
+        label: Check Other Ecotours
+        url: /ecotours
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+    badge:
+      label: START YOUR ADVENTURE
+      color: text-primary
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-6
+          - pb-4
+          - pl-4
+          - pr-4
   - type: HighlightsSection
     title:
       text: Related EcoTours
@@ -725,43 +758,11 @@ sections:
             margin:
               - ml-1
               - mr-1
-  - type: GenericSection
-    title:
-      text: Ready to Join the Forever Walk?
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    actions:
-      - type: Button
-        label: Plan This Trip!
-        url: /book?tour=Forever+Walk+Adventure
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-      - type: Button
-        label: Check Other Ecotours
-        url: /ecotours
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-    badge:
-      label: START YOUR ADVENTURE
-      color: text-primary
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        alignItems: center
-        justifyContent: center
-        padding:
-          - pt-6
-          - pb-4
-          - pl-4
-          - pr-4
 slug: /natgeo-forever-walk-ecotour
 seo:
   type: Seo
   socialImage: /images/social/natgeo-forever-walk-ecotour.jpg
   metaTitle: NatGeo's Forever Walk | Three Days
   metaDescription: "Three-day walk on Jade Dragon Snow Mountain trails, Yunnan: Paul Salopek's Out of Eden route as filmed for NatGeo's Forever Walk: China. Quoted on request."
+
 ---
