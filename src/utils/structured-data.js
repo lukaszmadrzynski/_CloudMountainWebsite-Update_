@@ -449,15 +449,32 @@ function breadcrumbNode(page) {
     let acc = '';
     segments.forEach((seg, i) => {
         acc += '/' + seg;
-        const label = seg
+        const isLast = i === segments.length - 1;
+        let label = seg
             .split('-')
             .map(w => w.charAt(0).toUpperCase() + w.slice(1))
             .join(' ');
+        let item = SITE_URL + acc + '/';
+
+        // The partner subpages live under /partner/<type>/, but /partner/ is
+        // not a page - it 404s. A breadcrumb that points at a 404 is a broken
+        // link in the markup, so the first segment is mapped onto the real
+        // hub page instead.
+        if (i === 0 && seg === 'partner') {
+            label = 'Partner With Us';
+            item = SITE_URL + '/partner-with-us/';
+        }
+        // A page may name its own last crumb ("Travel Agency Partnership"
+        // reads better than the slug-derived "Travel Agencies").
+        if (isLast && page.breadcrumbLabel) {
+            label = page.breadcrumbLabel;
+        }
+
         items.push({
             '@type': 'ListItem',
             position: i + 2,
             name: label,
-            item: SITE_URL + acc + '/'
+            item
         });
     });
     return {
@@ -465,7 +482,6 @@ function breadcrumbNode(page) {
         itemListElement: items
     };
 }
-
 // WebPage — generic fallback for any page that doesn't get a richer type.
 function webPageNode(page) {
     const urlPath = page.__metadata?.urlPath || '/';
@@ -625,6 +641,54 @@ function faqSchema(page) {
     };
 }
 
+// Service — for the B2B partner pages.
+//
+// What Cloud Mountain offers a partner is a partnership service: programme
+// design, field delivery, interpretation and marketing support. The travel
+// contract, the invoice and the travel insurance belong to the licensed
+// Yunnan agency that contracts with the partner. The node says exactly that,
+// so an AI reader cannot mistake a partnership programme for a tour sale.
+//
+// Emitted only when a page carries a `partnerService` block.
+function serviceNode(page) {
+    const ps = page.partnerService;
+    if (!ps || !ps.name) return null;
+
+    const urlPath = page.__metadata?.urlPath || '/';
+    const url = SITE_URL + urlPath + '/';
+
+    const node = {
+        '@type': 'Service',
+        '@id': url + '#service',
+        name: ps.name,
+        url,
+        description: ps.description || firstSentence(stripMarkdown(page.text || '')),
+        provider: { '@id': ORG_ID },
+        areaServed: ps.areaServed || [
+            { '@type': 'AdministrativeArea', name: 'Worldwide' }
+        ],
+        availableChannel: [
+            {
+                '@type': 'ServiceChannel',
+                serviceUrl: url,
+                serviceEmail: ps.contactEmail || 'lukas@cloudmountain.top',
+                servicePhone: {
+                    '@type': 'ContactPoint',
+                    telephone: '+86-18687958551',
+                    contactType: 'sales'
+                },
+                availableLanguage: ['en', 'zh']
+            }
+        ]
+    };
+
+    if (ps.serviceType) node.serviceType = ps.serviceType;
+    if (ps.audience) {
+        node.audience = { '@type': 'BusinessAudience', audienceType: ps.audience };
+    }
+    return node;
+}
+
 // BlogPosting — for blog posts (PostLayout)
 // BlogPosting is richer than the generic Article type and is what Google
 // AI Overviews surface preferentially for blog content. Author uses the
@@ -687,6 +751,8 @@ export function generateStructuredData(page, site) {
         if (t) graph.push(t);
         const f = faqSchema(page);
         if (f) graph.push(f);
+        const s = serviceNode(page);
+        if (s) graph.push(s);
     }
 
     // Blog post?

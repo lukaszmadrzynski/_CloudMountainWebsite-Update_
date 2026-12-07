@@ -237,7 +237,5 @@ seo:
     Yunnan, China. Learn more!
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
-  metaTags:
-    - type: MetaTag
-    - type: MetaTag
+  metaTags: []
 ---

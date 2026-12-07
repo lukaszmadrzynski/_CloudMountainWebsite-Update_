@@ -30,10 +30,13 @@ const fm = require('front-matter');
 
 const REPO = path.join(__dirname, '..');
 const ECOTOURS = path.join(REPO, 'content', 'pages', 'ecotours');
+const PARTNERS = path.join(REPO, 'content', 'pages', 'partner');
 const TARGET = path.join(REPO, 'public', 'llms-full.txt');
 
 const BEGIN = '<!-- BEGIN GENERATED FAQ -->';
 const END = '<!-- END GENERATED FAQ -->';
+const BEGIN_PARTNER = '<!-- BEGIN GENERATED PARTNER FAQ -->';
+const END_PARTNER = '<!-- END GENERATED PARTNER FAQ -->';
 const SITE = 'https://cloudmountain.top';
 
 /** Collapse a multi-line answer into one readable paragraph. */
@@ -137,6 +140,61 @@ function collect() {
     return { programmes, questions, newest };
 }
 
+/**
+ * The B2B partnership pages carry their own FAQ - the questions a travel
+ * agency, a school, a company or a destination asks before it signs
+ * anything. Those answers are the most citable partnership content the site
+ * has, and an AI assistant looking for "what does a Yunnan travel agency
+ * partnership include" should find the published answer, not a guess.
+ *
+ * Only published pages are collected: a draft partner page must not appear
+ * in a crawler-facing file.
+ */
+function collectPartners() {
+    if (!fs.existsSync(PARTNERS)) return { partners: [], questions: 0, newest: 0 };
+
+    const files = fs
+        .readdirSync(PARTNERS)
+        .filter((fn) => fn.endsWith('.md'))
+        .sort();
+
+    const partners = [];
+    let newest = 0;
+    let questions = 0;
+
+    for (const fn of files) {
+        const full = path.join(PARTNERS, fn);
+        const stat = fs.statSync(full);
+        newest = Math.max(newest, stat.mtimeMs);
+
+        const doc = fm(fs.readFileSync(full, 'utf8'));
+        const page = doc.attributes || {};
+        if (page.isDraft) continue;
+
+        const items = faqOf(page);
+        if (!items.length) continue;
+
+        const slug = String(page.slug || '').replace(/^\/+|\/+$/g, '');
+
+        const lines = [];
+        lines.push(`### ${page.title || fn.replace(/\.md$/, '')} - FAQs`);
+        lines.push('');
+        lines.push(`URL: ${SITE}/${slug}/`);
+        lines.push('');
+        for (const it of items) {
+            lines.push(`**${it.q}**`);
+            lines.push('');
+            lines.push(it.a);
+            lines.push('');
+        }
+
+        partners.push(lines.join('\n').replace(/\n+$/, ''));
+        questions += items.length;
+    }
+
+    return { partners, questions, newest };
+}
+
 function buildBlock(programmes, questions) {
     const head = [
         BEGIN,
@@ -152,13 +210,54 @@ function buildBlock(programmes, questions) {
     return head.join('\n') + body + '\n\n' + END;
 }
 
+/**
+ * The partnership FAQ block. It sits directly after the programme block and
+ * carries the same guarantee: the answers are the wording published on the
+ * partnership pages, so an AI assistant can quote them.
+ */
+function buildPartnerBlock(partners, questions) {
+    const head = [
+        BEGIN_PARTNER,
+        '## Partnership FAQs',
+        '',
+        `The ${questions} answers below are published verbatim on the partnership pages.`,
+        'They are the exact wording a prospective business partner finds on the',
+        'page, so they can be quoted directly. Each partnership programme is listed',
+        'with its URL.',
+        ''
+    ];
+    const body = partners.join('\n\n');
+    return head.join('\n') + body + '\n\n' + END_PARTNER;
+}
+
+/**
+ * Insert or replace a marked block. When the markers are absent the block is
+ * inserted after `afterMarker` (the programme FAQ block) so the file keeps
+ * its order: programmes, partnerships, then the closing instructions.
+ */
+function replaceBlock(original, begin, end, block, afterMarker) {
+    if (original.includes(begin) && original.includes(end)) {
+        const start = original.indexOf(begin);
+        const stop = original.indexOf(end) + end.length;
+        return original.slice(0, start) + block + original.slice(stop);
+    }
+    const anchor = afterMarker ? original.indexOf(afterMarker) : -1;
+    if (anchor === -1) {
+        return original.replace(/\s*$/, '\n\n') + block + '\n';
+    }
+    const at = anchor + afterMarker.length;
+    return original.slice(0, at) + '\n\n' + block + '\n' + original.slice(at);
+}
+
 function main() {
     if (!fs.existsSync(TARGET)) {
         console.warn(`[generate-llms-faq] ${path.relative(REPO, TARGET)} not found - skipped`);
         return;
     }
 
-    const { programmes, questions, newest } = collect();
+    const collected = collect();
+    const { programmes, questions } = collected;
+    let newest = collected.newest;
     if (!programmes.length) {
         console.warn('[generate-llms-faq] no published FAQ found - left the file untouched');
         return;
@@ -182,6 +281,22 @@ function main() {
             : original.slice(0, at) + block + '\n\n' + original.slice(at);
     }
 
+    // The partnership FAQs follow the programme FAQs, in their own marked
+    // block. They are generated from the published partner pages, so a
+    // partner page cannot be published without its answers reaching the AI
+    // file.
+    const partner = collectPartners();
+    if (partner.partners.length) {
+        next = replaceBlock(
+            next,
+            BEGIN_PARTNER,
+            END_PARTNER,
+            buildPartnerBlock(partner.partners, partner.questions),
+            END
+        );
+        newest = Math.max(newest, partner.newest);
+    }
+
     // Keep the "Last updated" stamp honest: it tracks the newest source
     // file, not the build clock.
     const stamp = new Date(newest).toISOString().slice(0, 10);
@@ -194,6 +309,9 @@ function main() {
 
     fs.writeFileSync(TARGET, next, 'utf8');
     console.log(`[generate-llms-faq] published ${questions} questions across ${programmes.length} programmes -> ${path.relative(REPO, TARGET)}`);
+    if (partner.partners.length) {
+        console.log(`[generate-llms-faq] published ${partner.questions} partnership questions across ${partner.partners.length} partnership pages`);
+    }
 }
 
 main();

@@ -681,6 +681,7 @@ seo:
   socialImage: /images/social/lijiang-old-town-ecotour.jpg
   metaTags:
     - type: MetaTag
+      property: keywords
       content: >-
         Lijiang Old Town, Lijiang Ecotour, Yunnan Ecotours, China Travel,
         UNESCO World Heritage Site, Naxi Culture, Cultural Tours China, Lijiang

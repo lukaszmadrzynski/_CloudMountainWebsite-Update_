@@ -774,6 +774,7 @@ seo:
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
+      property: keywords
       content: >
         about us cloud mountain ecotours, cloud mountain founders, lukas
         madrzynski, lynne lyu, sustainable travel yunnan, responsible tourism

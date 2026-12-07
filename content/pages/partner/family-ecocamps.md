@@ -352,6 +352,7 @@ seo:
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
+      property: keywords
       content: >-
         Lijiang Family EcoCamps, Shangri-La Family EcoCamps, Yunnan Family
         Adventure Tours, China Family EcoTours, Yunnan Monkey Conservation

@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: For Corporate Groups
+title: Corporate Groups Partnership
 sections:
   - type: GenericSection
     title:
@@ -12,8 +12,8 @@ sections:
     actions: []
     media:
       type: ImageBlock
-      url: /images/partner/consulting/about-us-banner.webp
-      altText: Corporate Groups Partnership with Cloud Mountain
+      url: /images/pages/partner-with-us/partnership-corporate-groups.webp
+      altText: A team in matching rain jackets splashing water at each other in a field after a Yunnan programme
     badge:
       type: Badge
       label: ''
@@ -30,22 +30,34 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: For Corporate Groups
+      text: Team Building Nobody Has Done Before
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Team building and corporate retreat programs that combine authentic
-      experiences with sustainability.
+      Genuine field work, real conversation and a place your team cannot
+      book on a Friday afternoon - designed around your ESG and leadership
+      goals.
     text: ''
-    actions: []
-    media:
-      type: ImageBlock
-      altText: Fun feature preview
+    actions:
+      - type: Button
+        label: Request a Corporate Proposal
+        altText: Request a corporate team programme proposal
+        url: '#partner-inquiry-form'
+        style: primary
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: See the Programmes
+        altText: See the Yunnan ecotour programmes
+        url: /ecotours
+        style: outline
+        showIcon: false
+        elementId: ''
     badge:
       type: Badge
-      label: CORPORATE
+      label: CORPORATE GROUPS
       color: text-primary
     colors: bg-light-fg-dark
     styles:
@@ -73,22 +85,23 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: Why Choose Cloud Mountain for Your Team?
+      text: Why Companies Book With Us
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Break away from conventional team building. Our programs combine
-      adventure, cultural immersion, and sustainability for transformative
-      corporate experiences.
+      A team day in Yunnan is not a conference day with better catering.
     text: >
-      Perfect for companies with ESG goals, leadership development programs,
-      or teams looking for meaningful bonding experiences.
+      Cloud Mountain runs small-group nature and culture programmes for
+      companies with sustainability goals, leadership development needs or a
+      team that needs to spend real time together. Our founders have more
+      than 12 years in conservation and ecotourism, and our groups are small
+      enough that the conversation actually happens.
     actions: []
     media:
       type: ImageBlock
-      altText: Corporate team experience
+      altText: ''
     badge:
       type: Badge
       label: ''
@@ -108,24 +121,25 @@ sections:
   - type: FeaturedItemsSection
     title:
       type: TitleBlock
-      text: Program Options
+      text: Programme Options
       color: text-dark
       styles:
         self:
           textAlign: center
-    subtitle: ''
+    subtitle: >
+      Four formats, all customisable around your dates and your goals.
     items:
       - type: FeaturedItem
         title: Team Building Adventures
-        tagline: ''
+        tagline: One day | Half-day and one-day programmes
         subtitle: ''
         text: >
-          Challenge your team with outdoor adventures that build trust,
-          communication, and problem-solving skills in a natural setting.
+          Village e-bike routes, bird surveys and heritage walks that build
+          trust and shared experience without a facilitator with a clipboard.
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon1.svg
-          altText: Team Building
+          url: /images/tours/e-biking-lijiang-villages/card.webp
+          altText: E-biking through a Lijiang village
         colors: bg-dark-fg-light
         styles:
           self:
@@ -138,15 +152,16 @@ sections:
             flexDirection: row
       - type: FeaturedItem
         title: Leadership Retreats
-        tagline: ''
+        tagline: Two to eight days | Multi-day
         subtitle: ''
         text: >
-          Executive retreats that combine reflective experiences with
-          leadership coaching in inspiring natural environments.
+          Multi-day programmes with space built in for reflection - a morning
+          in the field, an afternoon of structured discussion, an evening with
+          nothing scheduled.
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon2.svg
-          altText: Leadership Retreats
+          url: /images/tours/lijiang-heavenly-valley/card.webp
+          altText: Heavenly Valley near Lijiang
         colors: bg-dark-fg-light
         styles:
           self:
@@ -158,16 +173,17 @@ sections:
             borderRadius: x-large
             flexDirection: row
       - type: FeaturedItem
-        title: CSR Programs
-        tagline: ''
+        title: Conservation and CSR Days
+        tagline: One day | Half-day and one-day programmes
         subtitle: ''
         text: >
-          Corporate Social Responsibility trips where your team contributes
-          to real conservation projects and community initiatives.
+          A working day with the reserve and the local conservation teams -
+          wetland patrols, restoration work and a briefing from the people
+          doing it year-round.
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon3.svg
-          altText: CSR Programs
+          url: /images/tours/hidden-jade-dragon/card.webp
+          altText: The Wenhai wetland in the Hidden Jade Dragon area
         colors: bg-dark-fg-light
         styles:
           self:
@@ -179,16 +195,17 @@ sections:
             borderRadius: x-large
             flexDirection: row
       - type: FeaturedItem
-        title: Custom Experiences
-        tagline: ''
+        title: Custom Multi-Day Expeditions
+        tagline: Three days and up | Fully tailored
         subtitle: ''
         text: >
-          Tailored programs designed around your company's specific goals,
-          timeline, and team dynamics.
+          Longer routes built around your objectives - the Meili and
+          Kawagebo region, the Tea Horse Road, or a loop through four
+          cultural regions.
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon1.svg
-          altText: Custom Experiences
+          url: /images/tours/natgeo-forever-walk/card.webp
+          altText: A high altitude trail in the Meili Snow Mountain region
         colors: bg-dark-fg-light
         styles:
           self:
@@ -226,83 +243,39 @@ sections:
   - type: FeaturedItemsSection
     title:
       type: TitleBlock
-      text: ESG & Sustainability Benefits
+      text: ESG and Sustainability Benefits
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Demonstrate your commitment to sustainability
+      Something you can put in the report, not just in the brochure.
     items:
       - type: FeaturedItem
-        title: Verified Impact
+        title: Documented Impact
         tagline: ''
         subtitle: ''
         text: >
-          Receive detailed impact reports documenting your team's
-          contribution to conservation and community projects.
-        image:
-          type: ImageBlock
-          url: /images/partner/consulting/icon1.svg
-          altText: Verified Impact
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-6
-              - pl-6
-              - pb-6
-              - pr-6
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+          A written summary after the trip of what your team actually did, with
+          photographs, the partner organisations involved and the fieldwork
+          records - usable in your internal or external reporting.
       - type: FeaturedItem
-        title: Carbon Offsetting
+        title: Money That Stays in the Region
         tagline: ''
         subtitle: ''
         text: >
-          All programs include carbon footprint calculations and
-          certified offset contributions.
-        image:
-          type: ImageBlock
-          url: /images/partner/consulting/icon2.svg
-          altText: Carbon Offsetting
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-6
-              - pl-6
-              - pb-6
-              - pr-6
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+          Our programmes use locally-owned homestays, village guesthouses and
+          family-run restaurants wherever the route allows, and pay the
+          conservation teams and local guides directly.
       - type: FeaturedItem
-        title: IUCN Partnership
+        title: IUCN Credentials
         tagline: ''
         subtitle: ''
         text: >
-          Partner with our IUCN affiliation for credible sustainability
-          credentials and ESG reporting.
-        image:
-          type: ImageBlock
-          url: /images/partner/consulting/icon3.svg
-          altText: IUCN Partnership
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-6
-              - pl-6
-              - pb-6
-              - pr-6
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+          Cloud Mountain is an official partner of the IUCN Task Force on
+          Nature Education and a member of the global #NatureForAll initiative,
+          so the sustainability claim behind your programme has a name behind
+          it.
     actions: []
     variant: three-col-grid
     colors: bg-neutral-fg-dark
@@ -327,66 +300,339 @@ sections:
           - pl-4
           - pb-4
           - pr-4
-  - type: FeaturedItemsSection
+  - type: TestimonialsSection
     title:
       type: TitleBlock
       text: Client Testimonials
+      color: text-dark
+    subtitle: >
+      What two corporate groups said afterwards.
+    testimonials:
+      - quote: Our leadership retreat with Cloud Mountain was transformative. The combination of challenging adventures and reflective moments helped our team bond like never before.
+        author: Tech Company
+        location: Shanghai, China
+      - quote: As a company with strong ESG commitments, we needed a partner who shared our values. Cloud Mountain delivered an experience that our entire team still talks about.
+        author: Finance Firm
+        location: Hong Kong
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-4
+          - pb-8
+          - pr-4
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: GenericSection
+    title:
+      type: TitleBlock
+      text: How a Corporate Programme Works
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      Four steps from the first email to the report.
+    text: |
+      **1. Tell us about the team.** Team size, dates, budget range and what the programme has to achieve - bonding, leadership, ESG reporting, or all three.
+
+      **2. Get a programme proposal.** We come back within one business day with the route, the schedule, the inclusions and the price for your group.
+
+      **3. Contract with our licensed agency.** The travel contract, the invoice and the travel insurance are issued by the licensed Yunnan travel agency that contracts with you. Cloud Mountain designs and delivers the programme.
+
+      **4. We run it and report back.** Your team is picked up, guided, fed and looked after. Afterwards you get a short written impact summary with photographs.
+    actions: []
+    media:
+      type: ImageBlock
+      altText: ''
+    badge:
+      type: Badge
+      label: ''
+      color: text-primary
+    colors: bg-light-fg-dark
+    sectionStyle: practical-info
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-8
+          - pl-3
+          - pr-3
+          - pb-8
+      subtitle:
+        textAlign: center
+      text:
+        textAlign: left
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: AccordionSection
+    title:
+      type: TitleBlock
+      text: Corporate Partnership FAQs
+      color: text-dark
+    subtitle: >
+      The questions a people or events team asks us first.
+    expandAll: true
+    items:
+      - type: AccordionItem
+        question: >-
+          How many people can join a programme?
+        answer: >-
+          Our published programmes are built for two to six guests, so a corporate group runs as several small groups, each with its own guide. For a larger team we design a custom programme - a three-day or longer expedition works better than a big group on a half-day route. Tell us the headcount and we will be straight about what is workable.
+      - type: AccordionItem
+        question: >-
+          What is the difference between a team building day and a multi-day retreat?
+        answer: >-
+          A team building day is one of our published half-day or one-day programmes, adapted for a group, with the social part built into the route. A multi-day retreat adds the meals, the accommodation and the unstructured time - the reflection sessions and the evenings that make a leadership programme work.
+      - type: AccordionItem
+        question: >-
+          Can you tailor a programme to our ESG goals?
+        answer: >-
+          Yes, and we prefer to. We will shape the route around the outcome you need to report on - a conservation contribution, a community visit, a waste and logistics footprint - and we give you a written summary of what the team did, with photographs, afterwards.
+      - type: AccordionItem
+        question: >-
+          What is included in the price?
+        answer: >-
+          The programme, the local guides, the transport on the route, the entrance fees and the meals listed in the proposal. For multi-day programmes the proposal also lists the accommodation. The travel contract, invoice and travel insurance are issued by the licensed Yunnan travel agency that contracts with you.
+      - type: AccordionItem
+        question: >-
+          How do you handle a bad weather forecast?
+        answer: >-
+          Every route has a wet-weather alternative planned, because this is a monsoon region. We make the call with you around 48 hours out, and the cancellation terms are set out in the travel contract.
+      - type: AccordionItem
+        question: >-
+          What language do the programmes run in?
+        answer: >-
+          In English throughout, by our own team, in cooperation with our local partners. We can arrange Chinese-speaking local guides for a mixed group, or a Chinese version of the programme brief for your colleagues who need it.
+      - type: AccordionItem
+        question: >-
+          How far in advance should we book?
+        answer: >-
+          For the published day programmes, a week or two is usually enough. For multi-day programmes we suggest four to eight weeks, because the routes and the accommodation are planned individually. Peak season runs from October to April and fills first.
+      - type: AccordionItem
+        question: >-
+          How quickly do you reply to a corporate enquiry?
+        answer: >-
+          Within one business day. Send the headcount, the dates and the objective, and the proposal can come back with real numbers rather than a brochure.
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-4
+          - pb-8
+          - pr-4
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: GenericSection
+    elementId: partner-inquiry-form
+    title:
+      type: TitleBlock
+      text: Request a Corporate Proposal
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      Send us the headcount, the dates and the objective. We reply within one
+      business day.
+    text: ''
+    actions: []
+    media:
+      type: FormBlock
+      elementId: corporate-partner-form
+      styles:
+        self:
+          justifyContent: center
+      fields:
+        - type: SelectFormControl
+          name: partnershipType
+          label: Partnership Inquiry Type
+          hideLabel: false
+          defaultValue: corporate
+          options:
+            - label: For Travel Agencies
+              value: travel-agencies
+            - label: For Schools & Education
+              value: schools
+            - label: For Businesses & Corporate Groups
+              value: corporate
+            - label: For Sustainability Consulting
+              value: consulting
+          isRequired: true
+        - type: TextFormControl
+          name: companyName
+          label: Your Company Name
+          hideLabel: false
+          placeholder: ''
+          isRequired: true
+        - type: TextFormControl
+          name: contactPerson
+          label: Contact Person Name and Position
+          hideLabel: false
+          placeholder: ''
+          isRequired: true
+        - type: EmailFormControl
+          name: email
+          label: Email Address
+          hideLabel: false
+          placeholder: ''
+          isRequired: true
+        - type: TextareaFormControl
+          name: message
+          label: Team Size, Dates and Objectives
+          hideLabel: false
+          placeholder: 'For example: 14 people, 6-8 March, a two-day leadership retreat with a conservation component.'
+          isRequired: false
+      submitButton:
+        type: SubmitButtonFormControl
+        label: Request a Corporate Proposal
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+    badge:
+      type: Badge
+      label: ''
+      color: text-primary
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-10
+          - pb-4
+          - pl-4
+          - pr-4
+      subtitle:
+        textAlign: center
+  - type: GenericSection
+    title:
+      type: TitleBlock
+      text: ''
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: ''
+    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We value your privacy. Your details go only to the agency that contracts with you and the local partners needed to deliver your programme. We never sell your data.</span>'
+    actions: []
+    media:
+      type: ImageBlock
+      altText: ''
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-0
+          - pb-0
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: FeaturedItemsSection
+    title:
+      type: TitleBlock
+      text: Talk to Us Directly
+      color: text-primary
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      One of the founders answers every corporate enquiry.
     items:
       - type: FeaturedItem
-        title: ''
+        title: Lynne Lyu
         tagline: ''
-        subtitle: Tech Company, Shanghai
-        text: >+
-          #### *"Our leadership retreat with Cloud Mountain was transformative.
-          The combination of challenging adventures and reflective moments helped
-          our team bond like never before."*
+        subtitle: ''
+        text: |
+          **Email:** [lynne@cloudmountain.top](mailto:lynne@cloudmountain.top)
 
+          **Tel/WhatsApp/WeChat:** [0086 19813252518](tel:+8619813252518)
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon1.svg
-          altText: Corporate testimonial
-        colors: bg-neutralAlt-fg-dark
+          url: /images/shared/presets/Lynne2.webp
+          altText: Lynne Lyu - Cofounder of Lijiang Cloud Mountain Education
+          styles:
+            self:
+              borderRadius: x-large
+        actions: []
+        colors: bg-light-fg-dark
         styles:
           self:
             padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
             borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+            flexDirection: col
+            textAlign: center
       - type: FeaturedItem
-        title: ''
+        title: Lukasz Madrzynski
         tagline: ''
-        subtitle: Finance Firm, Hong Kong
-        text: >+
-          #### *"As a company with strong ESG commitments, we needed a partner
-          who shared our values. Cloud Mountain delivered an experience that
-          our entire team still talks about."*
+        subtitle: ''
+        text: |
+          **Email:** [lukas@cloudmountain.top](mailto:lukas@cloudmountain.top)
 
+          **Tel/WhatsApp/WeChat:** [0086 18687958551](tel:+8618687958551)
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon2.svg
-          altText: Corporate testimonial
-        colors: bg-neutralAlt-fg-dark
+          url: /images/shared/presets/Lukas2.webp
+          altText: Lukasz Madrzynski - Cofounder of Lijiang Cloud Mountain Education
+          styles:
+            self:
+              borderRadius: x-large
+        actions: []
+        colors: bg-light-fg-dark
         styles:
           self:
             padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
             borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+            flexDirection: col
+            textAlign: center
     actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
@@ -414,21 +660,43 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: Plan Your Corporate Experience
+      text: Other Ways to Partner With Us
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Let's create a custom program that meets your team's goals.
-    text: |
-      Contact our corporate team to discuss options, pricing, and
-      custom itineraries.
+      The same team, a different programme.
+    text: ''
     actions:
       - type: Button
-        label: Request a Custom Proposal
-        url: /contact-us?type=corporate
-        style: primary
+        label: For Travel Agencies
+        altText: Partnership programme for travel agencies
+        url: /partner/travel-agencies
+        style: outline
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: For Schools & Education
+        altText: Partnership programmes for schools and education
+        url: /partner/schools
+        style: outline
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: For Sustainability Consulting
+        altText: Sustainability consulting for destinations and DMC partners
+        url: /partner/consulting
+        style: outline
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: All Partnership Options
+        altText: See all Cloud Mountain partnership options
+        url: /partner-with-us
+        style: secondary
+        showIcon: false
+        elementId: ''
     badge:
       type: Badge
       label: ''
@@ -439,27 +707,42 @@ sections:
         alignItems: center
         justifyContent: center
         padding:
-          - pt-12
+          - pt-8
           - pb-12
+          - pl-4
+          - pr-4
       subtitle:
         textAlign: center
-      text:
-        textAlign: center
 slug: /partner/corporate
-isDraft: true
+isDraft: false
+breadcrumbLabel: Corporate Groups
+partnerService:
+  name: Corporate Team Programme Partnership
+  serviceType: B2B corporate team building, leadership retreat and CSR programme partnership in Yunnan, China
+  audience: Companies, corporate groups and CSR or ESG teams
+  description: >
+    Team building, leadership retreats and conservation and CSR days for
+    corporate groups in Yunnan: small-group field programmes, multi-day
+    retreats built around reflection, and a written impact summary with
+    photographs after the trip. Delivered in English by Cloud Mountain's own
+    team with local partners. The travel contract, invoice and travel
+    insurance are issued by the licensed Yunnan travel agency that contracts
+    with the company.
+  contactEmail: lukas@cloudmountain.top
 seo:
   type: Seo
-  metaTitle: Corporate Team Building & Retreats - Cloud Mountain
+  metaTitle: Corporate Team Building and Retreats in Yunnan
   metaDescription: >
-    Corporate team building programs in Yunnan, China. Leadership retreats,
-    CSR trips, and team adventures with ESG benefits. Custom programs for
-    companies with sustainability goals.
+    Corporate team building and leadership retreats in Yunnan: conservation and
+    CSR days, multi-day retreats and documented impact outcomes.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
+      property: keywords
       content: >
         corporate team building China, company retreats Yunnan, leadership
         development China, CSR trips China, ESG team building, corporate
-        sustainability retreats, corporate travel China, team bonding China
+        sustainability retreats, corporate travel China, team bonding China,
+        conservation team day Yunnan
 ---

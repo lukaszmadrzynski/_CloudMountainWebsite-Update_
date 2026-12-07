@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: For Schools & Education
+title: Schools and Education Partnership
 sections:
   - type: GenericSection
     title:
@@ -12,8 +12,8 @@ sections:
     actions: []
     media:
       type: ImageBlock
-      url: /images/partner/consulting/about-us-banner.webp
-      altText: Schools and Education Partnership with Cloud Mountain
+      url: /images/pages/partner-with-us/partnership-schools.webp
+      altText: A group of students holding an IUCN flag on the riverbank during a sustainability camp in Yunnan
     badge:
       type: Badge
       label: ''
@@ -30,22 +30,33 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: For Schools & Education
+      text: Bring Your Students Into the Field
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Project-Based Learning programs that create real-world impact and
-      lasting memories.
+      Project-based programmes in Yunnan that turn a curriculum unit into six
+      days a student talks about for years - with documented learning outcomes.
     text: ''
-    actions: []
-    media:
-      type: ImageBlock
-      altText: Fun feature preview
+    actions:
+      - type: Button
+        label: Request a Programme Proposal
+        altText: Request a school programme proposal
+        url: '#partner-inquiry-form'
+        style: primary
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: See the Programmes
+        altText: See the Yunnan ecotour programmes
+        url: /ecotours
+        style: outline
+        showIcon: false
+        elementId: ''
     badge:
       type: Badge
-      label: EDUCATION
+      label: SCHOOLS AND EDUCATION
       color: text-primary
     colors: bg-light-fg-dark
     styles:
@@ -73,23 +84,24 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: Why Choose Our Programs?
+      text: Why Schools Choose Us
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Cloud Mountain's educational programs are designed for international
-      schools and educational institutions looking to provide transformative
-      learning experiences.
+      The programme is designed with the learning outcomes attached, not
+      bolted on afterwards.
     text: >
-      Our programs align with IB, AP, and A-Level curricula, featuring
-      Project-Based Learning (PBL) methodology that connects classroom knowledge
-      to real-world conservation and sustainability challenges.
+      Cloud Mountain runs nature and culture programmes for international
+      schools and educational institutions across Yunnan and southwest China.
+      Our founders have more than 12 years in conservation and ecotourism,
+      and one of them sits on the IUCN Commission on Education and
+      Communication - so the pedagogy is as considered as the fieldwork.
     actions: []
     media:
       type: ImageBlock
-      altText: Student learning experience
+      altText: ''
     badge:
       type: Badge
       label: ''
@@ -109,24 +121,69 @@ sections:
   - type: FeaturedItemsSection
     title:
       type: TitleBlock
-      text: Program Types
+      text: Programme Types
       color: text-dark
       styles:
         self:
           textAlign: center
-    subtitle: ''
+    subtitle: >
+      Four formats, all run in English by our own team.
     items:
       - type: FeaturedItem
         title: Student EcoCamps
-        tagline: Middle & High School
+        tagline: Middle and high school | Multi-day
         subtitle: ''
         text: >
-          Multi-day immersive camps for student groups. Focus on leadership
-          development, teamwork, and environmental conservation.
+          Immersive multi-day camps for student groups, built around
+          conservation fieldwork, leadership and teamwork, with a daily
+          reflection that turns the day into learning.
         image:
           type: ImageBlock
           url: /images/partner/schools/ledership-hero-icon2.webp
-          altText: Student EcoCamps
+          altText: Students holding a Yunnan sustainability leadership programme banner on a riverbank
+        colors: bg-dark-fg-light
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pl-8
+              - pb-8
+              - pr-8
+            borderRadius: x-large
+            flexDirection: row
+      - type: FeaturedItem
+        title: Leadership and Team Programmes
+        tagline: Secondary and university | Multi-day
+        subtitle: ''
+        text: >
+          Programmes for older students that put them in the role of project
+          lead - designing a field protocol, running the survey and
+          presenting the results.
+        image:
+          type: ImageBlock
+          url: /images/partner/student-ecocamps/ledership-hero2.webp
+          altText: A group of students on a field trip beside a river in Yunnan
+        colors: bg-dark-fg-light
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pl-8
+              - pb-8
+              - pr-8
+            borderRadius: x-large
+            flexDirection: row
+      - type: FeaturedItem
+        title: Field Study Days
+        tagline: All ages | One day
+        subtitle: ''
+        text: >
+          A single day of wetland bird survey, biodiversity sampling or
+          heritage interpretation, delivered on our published day programmes.
+        image:
+          type: ImageBlock
+          url: /images/tours/living-waters-of-lashi/card.webp
+          altText: Wetland bird survey at the Lashi Lake nature reserve
         colors: bg-dark-fg-light
         styles:
           self:
@@ -139,15 +196,15 @@ sections:
             flexDirection: row
       - type: FeaturedItem
         title: Family EcoCamps
-        tagline: For Families with Kids 5+
+        tagline: Families with children aged 5 and up
         subtitle: ''
         text: >
-          Quality bonding time for families while teaching children about
-          nature, sustainability, and cultural heritage.
+          The same field programmes delivered as a family camp, for schools
+          that run a family engagement week alongside the student trip.
         image:
           type: ImageBlock
           url: /images/partner/schools/family-camp-hero-icon.webp
-          altText: Family EcoCamps
+          altText: A family group holding a Yunnan sustainability family camp banner
         colors: bg-dark-fg-light
         styles:
           self:
@@ -191,100 +248,39 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      Our programs support multiple educational frameworks
+      We map every programme against the frameworks your school already uses.
     items:
       - type: FeaturedItem
         title: IB Programme
         tagline: ''
         subtitle: ''
         text: >
-          CAS (Creativity, Activity, Service) hours, Extended Essay research,
-          and Theory of Knowledge connections.
-        image:
-          type: ImageBlock
-          url: /images/partner/consulting/icon1.svg
-          altText: IB Programme
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-6
-              - pl-6
-              - pb-6
-              - pr-6
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+          Creativity, Activity and Service hours, Extended Essay research
+          support and Theory of Knowledge connections, documented per
+          programme.
       - type: FeaturedItem
-        title: AP & A-Level
+        title: AP and A-Level
         tagline: ''
         subtitle: ''
         text: >
-          Environmental Science, Geography, and Biology field study components
-          with documented learning outcomes.
-        image:
-          type: ImageBlock
-          url: /images/partner/consulting/icon2.svg
-          altText: AP and A-Level
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-6
-              - pl-6
-              - pb-6
-              - pr-6
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+          Environmental science, geography and biology field study components
+          with written learning outcomes and assessment-ready fieldwork
+          records.
       - type: FeaturedItem
-        title: SDGs Integration
+        title: Sustainable Development Goals
         tagline: ''
         subtitle: ''
         text: >
-          United Nations Sustainable Development Goals alignment. Students
-          contribute to real conservation projects.
-        image:
-          type: ImageBlock
-          url: /images/partner/consulting/icon3.svg
-          altText: SDGs Integration
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-6
-              - pl-6
-              - pb-6
-              - pr-6
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+          Programmes mapped against the UN Sustainable Development Goals, with
+          students contributing to real conservation and community work
+          rather than only observing it.
       - type: FeaturedItem
         title: Service Learning
         tagline: ''
         subtitle: ''
         text: >
-          Meaningful community service integrated with reflection and
-          academic content for holistic education.
-        image:
-          type: ImageBlock
-          url: /images/partner/consulting/icon1.svg
-          altText: Service Learning
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-6
-              - pl-6
-              - pb-6
-              - pr-6
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+          Community service integrated with structured reflection, so the hours
+          count and the learning is visible to the school.
     actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
@@ -309,67 +305,339 @@ sections:
           - pl-4
           - pb-4
           - pr-4
-  - type: FeaturedItemsSection
+  - type: TestimonialsSection
     title:
       type: TitleBlock
       text: What Schools Say
+      color: text-dark
+    subtitle: >
+      Feedback from two international schools after a student camp.
+    testimonials:
+      - quote: Through six days of close interaction, our students have been exploring the rules of getting along with others while uncovering the mysteries of the world! Truly an experience with profound educational value.
+        author: Shanghai International School
+        location: Shanghai, China
+      - quote: The expertise and knowledge of the guides go far beyond what we expected. The topic of sustainability will continue indefinitely, and seeds of love have already been planted in the hearts of our students.
+        author: Singapore American School
+        location: Singapore
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-4
+          - pb-8
+          - pr-4
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: GenericSection
+    title:
+      type: TitleBlock
+      text: How a School Programme Works
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      From first email to the parent evening.
+    text: |
+      **1. Tell us about the group.** Age range, group size, dates, your curriculum framework and any access needs. We come back with a programme outline and a proposal within one business day.
+
+      **2. We design the programme with you.** A draft itinerary, the learning outcomes mapped to your framework, the risk assessment and the cost. We revise it with you until it fits your calendar.
+
+      **3. Contract and logistics.** The travel contract, the invoice and the travel insurance are issued by the licensed Yunnan travel agency that contracts with your school. Cloud Mountain designs and delivers the programme and supplies the supervision.
+
+      **4. The programme runs, then we report.** Daily briefings and a final written report with photographs, the fieldwork records and the learning outcomes achieved.
+    actions: []
+    media:
+      type: ImageBlock
+      altText: ''
+    badge:
+      type: Badge
+      label: ''
+      color: text-primary
+    colors: bg-light-fg-dark
+    sectionStyle: practical-info
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-8
+          - pl-3
+          - pr-3
+          - pb-8
+      subtitle:
+        textAlign: center
+      text:
+        textAlign: left
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: AccordionSection
+    title:
+      type: TitleBlock
+      text: School Partnership FAQs
+      color: text-dark
+    subtitle: >
+      The questions a trip coordinator asks us first.
+    expandAll: true
+    items:
+      - type: AccordionItem
+        question: >-
+          How large can a student group be?
+        answer: >-
+          Our programmes run for small groups of two to six guests, and school camps are built around that number per group. Larger cohorts are split into several groups, each with its own guide, which is what keeps the fieldwork personal. Tell us your numbers and we will say what is workable rather than promising a coach group.
+      - type: AccordionItem
+        question: >-
+          How much supervision do you provide?
+        answer: >-
+          Our team leads every session and we work with vetted local partners for the guiding work. The programme runs in English throughout, and the daily briefings and the final report are written for your staff, not for the students.
+      - type: AccordionItem
+        question: >-
+          What happens if the weather turns?
+        answer: >-
+          Every programme has a wet-weather route, because this is a monsoon region and we plan for it rather than hope. Where a school needs a formal position, the cancellation terms are set out in the travel contract by the licensed agency that contracts with you.
+      - type: AccordionItem
+        question: >-
+          Can you align the programme to our curriculum framework?
+        answer: >-
+          Yes. Tell us the framework - IB, AP, A-Level or your own - and the units you want covered, and we map each programme against it with written learning outcomes. Our co-founder is a member of the IUCN Commission on Education and Communication, and one of the 2024 IUCN-CEC Asia Award winners.
+      - type: AccordionItem
+        question: >-
+          How do you handle risk assessment and safeguarding?
+        answer: >-
+          We supply the programme-specific risk assessment, the emergency contacts and the daily schedule before you travel, and we follow the safeguarding ratio and chaperone rules your school sets. The travel insurance is issued with the travel contract by the licensed agency that contracts with your school.
+      - type: AccordionItem
+        question: >-
+          What are the age and fitness requirements?
+        answer: >-
+          The published day programmes are suitable for most school groups; each programme page states what is involved. Multi-day camps involve walking on uneven ground, so we ask for an age range and any mobility needs before we propose anything.
+      - type: AccordionItem
+        question: >-
+          How long is a typical school programme?
+        answer: >-
+          Most school groups run four to six days in Yunnan, which is enough for a full fieldwork cycle and a real project cycle without turning the trip into a tourism stop. Shorter one-day field study days and longer two-week exchanges are both possible.
+      - type: AccordionItem
+        question: >-
+          How quickly do you reply to a school enquiry?
+        answer: >-
+          Within one business day, with a programme outline and a proposal rather than a brochure. If you send us your dates and group size in the first message, the proposal can carry real numbers.
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-4
+          - pb-8
+          - pr-4
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: GenericSection
+    elementId: partner-inquiry-form
+    title:
+      type: TitleBlock
+      text: Request a Programme Proposal
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      Send us the age range, the group size and the dates. We reply within one
+      business day.
+    text: ''
+    actions: []
+    media:
+      type: FormBlock
+      elementId: schools-partner-form
+      styles:
+        self:
+          justifyContent: center
+      fields:
+        - type: SelectFormControl
+          name: partnershipType
+          label: Partnership Inquiry Type
+          hideLabel: false
+          defaultValue: schools
+          options:
+            - label: For Travel Agencies
+              value: travel-agencies
+            - label: For Schools & Education
+              value: schools
+            - label: For Businesses & Corporate Groups
+              value: corporate
+            - label: For Sustainability Consulting
+              value: consulting
+          isRequired: true
+        - type: TextFormControl
+          name: companyName
+          label: Your School or Institution Name
+          hideLabel: false
+          placeholder: ''
+          isRequired: true
+        - type: TextFormControl
+          name: contactPerson
+          label: Contact Person Name and Position
+          hideLabel: false
+          placeholder: ''
+          isRequired: true
+        - type: EmailFormControl
+          name: email
+          label: Email Address
+          hideLabel: false
+          placeholder: ''
+          isRequired: true
+        - type: TextareaFormControl
+          name: message
+          label: Age Range, Group Size, Dates and Curriculum Framework
+          hideLabel: false
+          placeholder: 'For example: 32 students aged 13-15, 4 chaperones, March and April 2027, IB MYP.'
+          isRequired: false
+      submitButton:
+        type: SubmitButtonFormControl
+        label: Request a Programme Proposal
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+    badge:
+      type: Badge
+      label: ''
+      color: text-primary
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-10
+          - pb-4
+          - pl-4
+          - pr-4
+      subtitle:
+        textAlign: center
+  - type: GenericSection
+    title:
+      type: TitleBlock
+      text: ''
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: ''
+    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We value your privacy. Your details go only to the agency that contracts with you and the local partners needed to deliver your programme. We never sell your data.</span>'
+    actions: []
+    media:
+      type: ImageBlock
+      altText: ''
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        justifyContent: center
+        padding:
+          - pt-0
+          - pb-0
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: FeaturedItemsSection
+    title:
+      type: TitleBlock
+      text: Talk to Us Directly
+      color: text-primary
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      One of the founders answers every school enquiry.
     items:
       - type: FeaturedItem
-        title: ''
+        title: Lynne Lyu
         tagline: ''
-        subtitle: Shanghai International School
-        text: >+
-          #### *"Through six days of close interaction, our students have been
-          exploring the rules of getting along with others while uncovering the
-          mysteries of the world! Truly an experience with profound educational
-          value."*
+        subtitle: ''
+        text: |
+          **Email:** [lynne@cloudmountain.top](mailto:lynne@cloudmountain.top)
 
+          **Tel/WhatsApp/WeChat:** [0086 19813252518](tel:+8619813252518)
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon1.svg
-          altText: School testimonial
-        colors: bg-neutralAlt-fg-dark
+          url: /images/shared/presets/Lynne2.webp
+          altText: Lynne Lyu - Cofounder of Lijiang Cloud Mountain Education
+          styles:
+            self:
+              borderRadius: x-large
+        actions: []
+        colors: bg-light-fg-dark
         styles:
           self:
             padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
             borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+            flexDirection: col
+            textAlign: center
       - type: FeaturedItem
-        title: ''
+        title: Lukasz Madrzynski
         tagline: ''
-        subtitle: Singapore American School
-        text: >+
-          #### *"The expertise and knowledge of the guides go far beyond what we
-          expected. The topic of sustainability will continue indefinitely, and
-          seeds of love have already been planted in the hearts of our students."*
+        subtitle: ''
+        text: |
+          **Email:** [lukas@cloudmountain.top](mailto:lukas@cloudmountain.top)
 
+          **Tel/WhatsApp/WeChat:** [0086 18687958551](tel:+8618687958551)
         image:
           type: ImageBlock
-          url: /images/partner/consulting/icon2.svg
-          altText: School testimonial
-        colors: bg-neutralAlt-fg-dark
+          url: /images/shared/presets/Lukas2.webp
+          altText: Lukasz Madrzynski - Cofounder of Lijiang Cloud Mountain Education
+          styles:
+            self:
+              borderRadius: x-large
+        actions: []
+        colors: bg-light-fg-dark
         styles:
           self:
             padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
             borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
+            flexDirection: col
+            textAlign: center
     actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
@@ -397,22 +665,43 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: Plan Your School Trip
+      text: Other Ways to Partner With Us
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Contact us to discuss program options, pricing, and custom itineraries
-      for your school.
-    text: |
-      Our team will help you design a program that meets your educational
-      goals and fits your school's schedule and budget.
+      The same team, a different programme.
+    text: ''
     actions:
       - type: Button
-        label: Request a Program Proposal
-        url: /contact-us?type=school
-        style: primary
+        label: For Travel Agencies
+        altText: Partnership programme for travel agencies
+        url: /partner/travel-agencies
+        style: outline
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: For Corporate Groups
+        altText: Team building and corporate retreats in Yunnan
+        url: /partner/corporate
+        style: outline
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: For Sustainability Consulting
+        altText: Sustainability consulting for destinations and DMC partners
+        url: /partner/consulting
+        style: outline
+        showIcon: false
+        elementId: ''
+      - type: Button
+        label: All Partnership Options
+        altText: See all Cloud Mountain partnership options
+        url: /partner-with-us
+        style: secondary
+        showIcon: false
+        elementId: ''
     badge:
       type: Badge
       label: ''
@@ -423,27 +712,43 @@ sections:
         alignItems: center
         justifyContent: center
         padding:
-          - pt-12
+          - pt-8
           - pb-12
+          - pl-4
+          - pr-4
       subtitle:
         textAlign: center
-      text:
-        textAlign: center
 slug: /partner/schools
-isDraft: true
+isDraft: false
+breadcrumbLabel: Schools and Education
+partnerService:
+  name: School and Education Programme Partnership
+  serviceType: B2B school and education programme partnership in Yunnan, China
+  audience: International schools, educational institutions and universities
+  description: >
+    Curriculum-aligned, project-based nature and culture programmes for
+    schools in Yunnan: multi-day student eco camps, leadership and team
+    programmes, one-day field study days and family eco camps, delivered in
+    English by Cloud Mountain's own team with documented learning outcomes
+    mapped to IB, AP and A-Level frameworks and the UN Sustainable
+    Development Goals. The travel contract, invoice and travel insurance are
+    issued by the licensed Yunnan travel agency that contracts with the
+    school.
+  contactEmail: lukas@cloudmountain.top
 seo:
   type: Seo
-  metaTitle: For Schools & Education - EcoCamp Programs | Cloud Mountain
+  metaTitle: School Trip and EcoCamp Partnership in Yunnan
   metaDescription: >
-    School trip programs in Yunnan, China. IB CAS, AP, and A-Level aligned
-    sustainability camps for students. Project-Based Learning with real-world
-    conservation impact.
+    Curriculum-aligned student eco camps in Yunnan: IB, AP and A-Level field
+    studies, leadership programmes and one-day trips for schools.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
+      property: keywords
       content: >
         school trips China, student camps Yunnan, IB CAS programs China, AP
         field studies, sustainability education China, school eco programs,
-        student leadership camps China, international school trips Yunnan
+        student leadership camps China, international school trips Yunnan,
+        educational travel Yunnan, PBL field study China
 ---

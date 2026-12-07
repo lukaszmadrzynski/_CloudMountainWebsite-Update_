@@ -10,9 +10,19 @@ interface AccordionItem {
 }
 
 export default function AccordionSection(props) {
-    const { elementId, colors, backgroundImage, badge, title, subtitle, items = [], styles = {}, enableAnnotations } = props;
-    const [showQuestions, setShowQuestions] = React.useState(false);
-    const [expandedItems, setExpandedItems] = React.useState<Set<number>>(new Set());
+    const { elementId, colors, backgroundImage, badge, title, subtitle, items = [], styles = {}, enableAnnotations, expandAll = false } = props;
+    // `expandAll: true` renders the questions and answers into the static HTML
+    // instead of hiding them behind the "Show all Questions" button. The
+    // programme pages keep the collapsed behaviour (the default); the partner
+    // pages turn it on because a crawler that does not run JavaScript would
+    // otherwise never see a single answer, while the FAQPage JSON-LD would
+    // still claim them.
+    const [showQuestions, setShowQuestions] = React.useState(expandAll);
+    // With `expandAll`, every answer is open too - the questions are on the page
+    // as real, readable text, not a list of closed accordion headers.
+    const [expandedItems, setExpandedItems] = React.useState<Set<number>>(
+        new Set(expandAll ? items.map((_: unknown, i: number) => i) : [])
+    );
 
     const toggleItem = (index: number) => {
         setExpandedItems(prev => {
@@ -70,7 +80,8 @@ export default function AccordionSection(props) {
                 >
                     {showQuestions && (
                         <>
-                            {/* Collapse Button */}
+                            {/* Collapse Button - not shown on an always-open FAQ */}
+                            {!expandAll && (
                             <div className="mb-6 w-full flex justify-center">
                                 <button
                                     onClick={() => {
@@ -82,6 +93,7 @@ export default function AccordionSection(props) {
                                     <span>Hide Questions</span>
                                 </button>
                             </div>
+                            )}
                             
                             {items.map((item: AccordionItem, index: number) => (
                                 <AccordionItemComponent

@@ -774,6 +774,7 @@ seo:
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
+      property: keywords
       content: >-
         yunnan ecotours, china adventure tours, lijiang ecotours, shangri-la
         ecotours, tibet china tours, hiking tours yunnan, cultural travel china,

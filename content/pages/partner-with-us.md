@@ -77,6 +77,7 @@ sections:
             - pt-0
             - pb-0
     subtitle: ''
+    text: Prefer to ask directly? Use the partnership inquiry form further down this page.
     items:
       - type: FeaturedItem
         title: For Travel Agencies
@@ -94,9 +95,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Ask Us
-            altText: 'Ask us about Travel Agency partnership'
-            url: '/partner-with-us?type=travel-agencies#partner-form-section'
+            label: Travel Agency Partnership
+            altText: 'Travel agency partnership programme with Cloud Mountain'
+            url: '/partner/travel-agencies'
             showIcon: false
             style: outline
             elementId: ''
@@ -126,9 +127,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Ask Us
-            altText: 'Ask us about Schools & Education partnership'
-            url: '/partner-with-us?type=schools#partner-form-section'
+            label: Schools & Education
+            altText: 'School and education partnership programme with Cloud Mountain'
+            url: '/partner/schools'
             showIcon: false
             style: outline
             elementId: ''
@@ -158,9 +159,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Ask Us
-            altText: 'Ask us about Corporate Groups partnership'
-            url: '/partner-with-us?type=corporate#partner-form-section'
+            label: Corporate Groups
+            altText: 'Corporate team programme partnership with Cloud Mountain'
+            url: '/partner/corporate'
             showIcon: false
             style: outline
             elementId: ''
@@ -190,9 +191,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Ask Us
-            altText: 'Ask us about Sustainability Consulting partnership'
-            url: '/partner-with-us?type=consulting#partner-form-section'
+            label: Sustainability Consulting
+            altText: 'Sustainability consulting partnership with Cloud Mountain'
+            url: '/partner/consulting'
             showIcon: false
             style: outline
             elementId: ''
@@ -685,9 +686,23 @@ sections:
           - pr-3
 slug: /partner-with-us
 isDraft: false
+partnerService:
+  name: Yunnan Partnership Programmes
+  serviceType: B2B partnership programmes for travel agencies, schools, corporate groups and destinations in Yunnan, China
+  audience: Travel agencies, schools and educational institutions, corporate groups, destination management organisations and DMC partners
+  description: >
+    Four partnership programmes from Cloud Mountain: a travel agency
+    partnership programme with net partner rates and original photography, a
+    school and education programme with curriculum-aligned student eco camps,
+    a corporate programme with team building and conservation days, and
+    sustainability consulting for destinations and DMC partners. Programme
+    design and delivery are Cloud Mountain's; the travel contract, invoice
+    and travel insurance are issued by the licensed Yunnan travel agency that
+    contracts with the partner.
+  contactEmail: lukas@cloudmountain.top
 seo:
   type: Seo
-  metaTitle: Travel Agency & School Partnerships
+  metaTitle: Partner With Us | Yunnan Partnership Programmes
   metaDescription: >-
     Partner with Cloud Mountain to offer sustainable travel experiences in Yunnan: for travel
     agencies, schools, corporate groups and sustainability consulting.
@@ -695,6 +710,7 @@ seo:
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
+      property: keywords
       content: >
         Yunnan travel agency partners, school trips China, corporate retreats Yunnan,
         sustainable tourism partnership, IUCN member China, EcoCamp schools,
