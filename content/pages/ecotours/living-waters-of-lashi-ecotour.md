@@ -471,8 +471,8 @@ sections:
         alignItems: center
         justifyContent: center
         padding:
-          - pt-6
-          - pb-8
+          - pt-4
+          - pb-4
           - pl-4
           - pr-4
   - type: DividerSection
@@ -492,12 +492,12 @@ sections:
         self:
           textAlign: center
     styles:
-    self:
-    padding:
-    - pt-4
-    - pl-4
-    - pb-8
-    - pr-4
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
     items:
       - type: EcotourCard
         title: "Lijiang's Forgotten Forest"
