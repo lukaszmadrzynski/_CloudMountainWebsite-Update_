@@ -582,8 +582,6 @@ sections:
           - pb-4
           - pr-4
   - type: TripAdvisorReviews
-    ratings: 5
-    reviewCount: 8
     badge:
       label: OUR REVIEWS
       color: text-primary
@@ -596,6 +594,113 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: HighlightsSection
+    title:
+      text: Related EcoTours
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    items:
+      - type: FeaturedItem
+        title: Shangri-La Monkey Trip
+        tagline: Two Days | Tibetan Nature and Culture
+        text: "Snub-nosed monkeys in their natural habitat, Tibetan highlands, and time with local families."
+        image:
+          type: ImageBlock
+          url: /images/tours/shangri-la-monkey/card.webp
+          altText: Snub-nosed monkeys in the wild
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /shangri-la-monkey-trip-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: NatGeo's "Forever Walk"
+        tagline: Three Days | Long Hike Experience
+        text: "The trail of Paul Salopek through the Jade Dragon corridor, walked with the guides from the documentary."
+        image:
+          type: ImageBlock
+          url: /images/tours/natgeo-forever-walk/card.webp
+          altText: Four hikers walk across a wide golden meadow towards distant mountains
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /natgeo-forever-walk-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Yunnan Himalaya Foothills
+        tagline: Eight Days | Deep North Expedition
+        text: "Eight days into the high north - Meili at dawn, and the source waters of the Mekong and Yangtze."
+        image:
+          type: ImageBlock
+          url: /images/tours/himalaya-foothills/card.webp
+          altText: Meili Snow Mountain, the snow-capped range at dawn
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /yunnan-himalaya-foothills-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
   - type: GenericSection
     title:
       text: Ready to Go Deep into Wilderness?

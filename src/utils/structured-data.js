@@ -22,6 +22,11 @@
 // returns the @graph array; the layout is responsible for serializing it
 // into a single <script type="application/ld+json"> tag.
 
+import {
+    TRIPADVISOR_REVIEW_COUNT,
+    TRIPADVISOR_RATING_VALUE
+} from './tripadvisor-reviews';
+
 const SITE_NAME = 'Cloud Mountain';
 // Registered legal name of the operating entity (USCC 91530702MAD534D13B).
 // "Cloud Mountain" is the brand; this is the name a compliance desk, insurer
@@ -286,27 +291,33 @@ function businessNode(site, page) {
         parentOrganization: { '@id': ORG_ID }
     };
 
-    // The aggregate rating belongs on pages that actually show reviews. The
-    // legal pages (/terms, /privacy, /imprint) display no reviews and no
-    // visible rating, and a review count on a page that shows none is the
-    // kind of thing that earns a structured-data manual action.
-    const legalPaths = ['terms', 'privacy', 'imprint'];
-    const urlPath = (page?.__metadata?.urlPath || '/')
-        .replace(/\/+$/, '')
-        .replace(/^\/+/, '')
-        .toLowerCase();
-    const showsReviews = !legalPaths.includes(urlPath);
+    // The aggregate rating belongs on pages that actually show reviews, and it
+    // must describe exactly the reviews the page shows.
+    //
+    // The count and the average are DERIVED from the review list the page
+    // renders, so the markup can never drift from the visible content. Before
+    // this, the rating claimed 19 reviews on 20 of 23 pages - including
+    // /book/, /contact-us/, /ecotours/, /partner-with-us/ and /why-us/, which
+    // show no reviews at all - while every page actually displayed the same 11
+    // reviews. A rating on a page that displays none is exactly the kind of
+    // thing that earns a structured-data manual action.
+    const showsReviews = Array.isArray(page?.sections)
+        && page.sections.some((s) => s && s.type === 'TripAdvisorReviews');
 
-    if (showsReviews && reviews && reviews.ratingValue && reviews.reviewCount) {
+    if (showsReviews && reviews) {
         // Single biggest AI-citable trust signal — Perplexity, Claude, and
         // Google AI Overviews all weight `aggregateRating` heavily.
+        const shown = TRIPADVISOR_REVIEW_COUNT;
+        const total = reviews.total || shown;
         node.aggregateRating = {
             '@type': 'AggregateRating',
-            ratingValue: reviews.ratingValue,
-            reviewCount: reviews.reviewCount,
+            ratingValue: TRIPADVISOR_RATING_VALUE,
+            reviewCount: shown,
             bestRating: reviews.bestRating || 5,
             worstRating: reviews.worstRating || 1,
-            description: `${reviews.source || 'TripAdvisor'} rating as of ${reviews.asOf || 'today'}`,
+            description: shown >= total
+                ? `${reviews.source || 'TripAdvisor'} rating — all ${total} reviews shown on this page`
+                : `${reviews.source || 'TripAdvisor'} rating — ${shown} of ${total} reviews shown on this page`,
             url: reviews.url || TRIPADVISOR_URL
         };
     }

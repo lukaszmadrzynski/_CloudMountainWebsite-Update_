@@ -573,8 +573,6 @@ sections:
           - pb-4
           - pr-4
   - type: TripAdvisorReviews
-    ratings: 5
-    reviewCount: 12
     badge:
       label: OUR REVIEWS
       color: text-primary
@@ -587,6 +585,113 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: HighlightsSection
+    title:
+      text: Related EcoTours
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    items:
+      - type: FeaturedItem
+        title: Living Waters of Lashi
+        tagline: Half-Day | Bird Watching
+        text: "A citizen-science bird survey in the Lashi Alpine Wetland with the people who rescue injured birds."
+        image:
+          type: ImageBlock
+          url: /images/tours/living-waters-of-lashi/card.webp
+          altText: Lashi Alpine Wetland with waterbirds and mountain backdrop
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /living-waters-of-lashi-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Heavenly Valley
+        tagline: One Day | Sustainability Focus
+        text: "Alpine meadows above Lashi Wetland, with open views of the Jade Dragon range."
+        image:
+          type: ImageBlock
+          url: /images/tours/lijiang-heavenly-valley/card.webp
+          altText: Lashi Wetland lake view from the Heavenly Valley trail
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /lijiang-heavenly-valley-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: NatGeo's "Forever Walk"
+        tagline: Three Days | Long Hike Experience
+        text: "The trail of Paul Salopek through the Jade Dragon corridor, walked with the guides from the documentary."
+        image:
+          type: ImageBlock
+          url: /images/tours/natgeo-forever-walk/card.webp
+          altText: Four hikers walk across a wide golden meadow towards distant mountains
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /natgeo-forever-walk-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
   - type: GenericSection
     title:
       text: Ready to Hike Through the Forgotten Forest?

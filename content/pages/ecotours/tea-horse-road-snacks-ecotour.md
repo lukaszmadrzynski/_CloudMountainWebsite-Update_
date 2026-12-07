@@ -520,8 +520,6 @@ sections:
           - pb-4
           - pr-4
   - type: TripAdvisorReviews
-    ratings: 5
-    reviewCount: 12
     badge:
       label: OUR REVIEWS
       color: text-primary
@@ -534,6 +532,113 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: HighlightsSection
+    title:
+      text: Related EcoTours
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    items:
+      - type: FeaturedItem
+        title: Naxi Heritage Walk
+        tagline: Half-Day | Cultural Heritage Walk
+        text: "Mufu Palace, Black Dragon Pool and Zhongyi Market with a local Naxi guide."
+        image:
+          type: ImageBlock
+          url: /images/tours/lijiang-old-town/card.webp
+          altText: lijiang old town ecotour
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /lijiang-old-town-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Lijiang Heritage In-Depth
+        tagline: One Day | Full Naxi Heritage Immersion
+        text: "A full day in the UNESCO Old Town - museums, palaces, Dongba workshops, music and Naxi food."
+        image:
+          type: ImageBlock
+          url: /images/tours/lijiang-heritage-in-depth/card.webp
+          altText: Traditional Naxi architecture in Lijiang UNESCO Old Town
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /lijiang-heritage-in-depth-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Yunnan Four Kingdoms
+        tagline: Seven Days | Cultural Heritage Loop
+        text: "Seven days, four historical kingdoms and three UNESCO sites, from Kunming to Shangri-La."
+        image:
+          type: ImageBlock
+          url: /images/tours/four-kingdoms/card.webp
+          altText: Black Dragon Pond in Lijiang with Jade Dragon Snow Mountain and the historic Moon-Arch Bridge
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /yunnan-four-kingdoms-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
   - type: GenericSection
     title:
       text: Ready to Taste Lijiang's Old Town?

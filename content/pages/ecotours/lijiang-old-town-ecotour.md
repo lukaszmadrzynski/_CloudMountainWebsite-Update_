@@ -489,8 +489,6 @@ sections:
           - pb-4
           - pr-4
   - type: TripAdvisorReviews
-    ratings: 5
-    reviewCount: 15
     badge:
       label: OUR REVIEWS
       color: text-primary
@@ -503,6 +501,113 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: HighlightsSection
+    title:
+      text: Related EcoTours
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    items:
+      - type: FeaturedItem
+        title: Dongba Culture Hands-On
+        tagline: Half-Day | Cultural Heritage Workshop
+        text: "Write Dongba pictographs and craft Naxi paper with heritage practitioners in the Old Town."
+        image:
+          type: ImageBlock
+          url: /images/tours/dongba-culture-hands-on/card.webp
+          altText: Traditional Dongba script writing in Lijiang Old Town
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /dongba-culture-hands-on-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Lijiang Heritage In-Depth
+        tagline: One Day | Full Naxi Heritage Immersion
+        text: "A full day in the UNESCO Old Town - museums, palaces, Dongba workshops, music and Naxi food."
+        image:
+          type: ImageBlock
+          url: /images/tours/lijiang-heritage-in-depth/card.webp
+          altText: Traditional Naxi architecture in Lijiang UNESCO Old Town
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /lijiang-heritage-in-depth-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Shangri-La Monkey Trip
+        tagline: Two Days | Tibetan Nature and Culture
+        text: "Snub-nosed monkeys in their natural habitat, Tibetan highlands, and time with local families."
+        image:
+          type: ImageBlock
+          url: /images/tours/shangri-la-monkey/card.webp
+          altText: Snub-nosed monkeys in the wild
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /shangri-la-monkey-trip-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
   - type: GenericSection
     title:
       text: Ready to Visit the Old Town?

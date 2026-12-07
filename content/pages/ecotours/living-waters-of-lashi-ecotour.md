@@ -430,8 +430,6 @@ sections:
           - pb-4
           - pr-4
   - type: TripAdvisorReviews
-    ratings: 5
-    reviewCount: 12
     badge:
       label: OUR REVIEWS
       color: text-primary
@@ -444,6 +442,113 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: HighlightsSection
+    title:
+      text: Related EcoTours
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    items:
+      - type: FeaturedItem
+        title: Lijiang's Forgotten Forest
+        tagline: Half-Day | Biodiversity Hike
+        text: "A naturalist walk into the Black Dragon Pool forest reserve for orchids, birds and virgin broadleaf forest."
+        image:
+          type: ImageBlock
+          url: /images/tours/lijiang-forgotten-forest/card.webp
+          altText: Lijiang's Forgotten Forest Ecotour
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /lijiang-forgotten-forest-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Hidden Jade Dragon
+        tagline: One Day | Off-the-beaten-path
+        text: "A misty high trail into the hidden Jade Dragon region, with lunch in a Yi village."
+        image:
+          type: ImageBlock
+          url: /images/tours/hidden-jade-dragon/card.webp
+          altText: Misty mountain trail in the Hidden Jade Dragon region of Lijiang
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /hidden-jade-dragon-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: NatGeo's "Forever Walk"
+        tagline: Three Days | Long Hike Experience
+        text: "The trail of Paul Salopek through the Jade Dragon corridor, walked with the guides from the documentary."
+        image:
+          type: ImageBlock
+          url: /images/tours/natgeo-forever-walk/card.webp
+          altText: Four hikers walk across a wide golden meadow towards distant mountains
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /natgeo-forever-walk-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
   - type: GenericSection
     title:
       text: Ready to Observe Rare Birds?

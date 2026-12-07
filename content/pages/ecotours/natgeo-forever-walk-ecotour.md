@@ -594,8 +594,6 @@ sections:
           - pb-4
           - pr-1
   - type: TripAdvisorReviews
-    ratings: 5
-    reviewCount: 8
     badge:
       label: OUR REVIEWS
       color: text-primary
@@ -608,6 +606,113 @@ sections:
           - pl-1
           - pb-4
           - pr-1
+  - type: HighlightsSection
+    title:
+      text: Related EcoTours
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    items:
+      - type: FeaturedItem
+        title: Living Waters of Lashi
+        tagline: Half-Day | Bird Watching
+        text: "A citizen-science bird survey in the Lashi Alpine Wetland with the people who rescue injured birds."
+        image:
+          type: ImageBlock
+          url: /images/tours/living-waters-of-lashi/card.webp
+          altText: Lashi Alpine Wetland with waterbirds and mountain backdrop
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /living-waters-of-lashi-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Hidden Jade Dragon
+        tagline: One Day | Off-the-beaten-path
+        text: "A misty high trail into the hidden Jade Dragon region, with lunch in a Yi village."
+        image:
+          type: ImageBlock
+          url: /images/tours/hidden-jade-dragon/card.webp
+          altText: Misty mountain trail in the Hidden Jade Dragon region of Lijiang
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /hidden-jade-dragon-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+      - type: FeaturedItem
+        title: Yunnan Himalaya Foothills
+        tagline: Eight Days | Deep North Expedition
+        text: "Eight days into the high north - Meili at dawn, and the source waters of the Mekong and Yangtze."
+        image:
+          type: ImageBlock
+          url: /images/tours/himalaya-foothills/card.webp
+          altText: Meili Snow Mountain, the snow-capped range at dawn
+          styles:
+            self:
+              borderRadius: full
+        colors: bg-white-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pb-4
+              - pl-4
+              - pr-4
+            borderRadius: large
+            borderWidth: 1
+            borderStyle: solid
+            borderColor: border-neutral
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+        actions:
+          - type: Button
+            label: View EcoTour
+            url: /yunnan-himalaya-foothills-ecotour
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
   - type: GenericSection
     title:
       text: Ready to Join the Forever Walk?

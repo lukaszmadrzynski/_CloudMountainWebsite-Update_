@@ -335,8 +335,6 @@ sections:
           - pb-4
           - pr-4
   - type: TripAdvisorReviews
-    ratings: 5
-    reviewCount: 19
   - type: DividerSection
     title: Divider
     colors: bg-neutral-fg-dark
