@@ -533,8 +533,17 @@ sections:
         justifyContent: center
         padding:
           - pt-6
-          - pb-4
+          - pb-8
           - pl-4
+          - pr-4
+  - type: DividerSection
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
           - pr-4
   - type: HighlightsSection
     title:
@@ -543,6 +552,13 @@ sections:
       styles:
         self:
           textAlign: center
+    styles:
+    self:
+    padding:
+    - pt-4
+    - pl-4
+    - pb-8
+    - pr-4
     items:
       - type: EcotourCard
         title: Living Waters of Lashi
