@@ -7,7 +7,7 @@ import { imageDims } from '../../../utils/image-dims';
 import Action from '../../atoms/Action';
 
 export default function EcotourCard(props) {
-    const { elementId, title, tagline, subtitle, text, image, actions = [], styles = {}, hasSectionTitle } = props;
+    const { elementId, title, tagline, subtitle, text, image, actions = [], styles = {}, hasSectionTitle, hideActions } = props;
     const fieldPath = props['data-sb-field-path'];
     const TitleTag = hasSectionTitle ? 'h3' : 'h2';
     
@@ -113,7 +113,7 @@ export default function EcotourCard(props) {
                         <Markdown>{text}</Markdown>
                     </div>
                 )}
-                {actions.length > 0 && firstActionUrl && (
+                {actions.length > 0 && firstActionUrl && !hideActions && (
                     <div
                         className="mt-4 w-full flex justify-center"
                         {...(fieldPath && { 'data-sb-field-path': '.actions' })}

@@ -697,105 +697,117 @@ sections:
       self:
         textAlign: center
   items:
-    - type: FeaturedItem
+    - type: EcotourCard
       title: Shangri-La Monkey Trip
       tagline: Two Days | Tibetan Nature and Culture
-      text: "Snub-nosed monkeys in their natural habitat, Tibetan highlands, and time with local families."
       image:
         type: ImageBlock
         url: /images/tours/shangri-la-monkey/card.webp
         altText: Snub-nosed monkeys in the wild
+        elementId: ''
         styles:
           self:
-            borderRadius: full
-      colors: bg-white-fg-dark
+            borderRadius: x-large
+      actions:
+        - type: Button
+          label: View EcoTour
+          altText: ''
+          url: /shangri-la-monkey-trip-ecotour/
+          showIcon: false
+          icon: arrowRight
+          iconPosition: right
+          style: secondary
+          elementId: ''
+      hideActions: true
+      colors: bg-neutralAlt-fg-dark
       styles:
         self:
           padding:
             - pt-4
-            - pb-4
             - pl-4
+            - pb-4
             - pr-4
-          borderRadius: large
-          borderWidth: 1
-          borderStyle: solid
-          borderColor: border-neutral
+          borderRadius: x-large
           flexDirection: col
           justifyContent: center
           textAlign: left
-      actions:
-        - type: Button
-          label: View EcoTour
-          url: /shangri-la-monkey-trip-ecotour
-          icon: arrowRight
-          iconPosition: right
-          style: secondary
-    - type: FeaturedItem
-      title: NatGeo's "Forever Walk"
+          margin:
+            - ml-1
+            - mr-1
+    - type: EcotourCard
+      title: "NatGeo's \"Forever Walk\""
       tagline: Three Days | Long Hike Experience
-      text: "The trail of Paul Salopek through the Jade Dragon corridor, walked with the guides from the documentary."
       image:
         type: ImageBlock
         url: /images/tours/natgeo-forever-walk/card.webp
         altText: Four hikers walk across a wide golden meadow towards distant mountains
+        elementId: ''
         styles:
           self:
-            borderRadius: full
-      colors: bg-white-fg-dark
+            borderRadius: x-large
+      actions:
+        - type: Button
+          label: View EcoTour
+          altText: ''
+          url: /natgeo-forever-walk-ecotour/
+          showIcon: false
+          icon: arrowRight
+          iconPosition: right
+          style: secondary
+          elementId: ''
+      hideActions: true
+      colors: bg-neutralAlt-fg-dark
       styles:
         self:
           padding:
             - pt-4
-            - pb-4
             - pl-4
+            - pb-4
             - pr-4
-          borderRadius: large
-          borderWidth: 1
-          borderStyle: solid
-          borderColor: border-neutral
+          borderRadius: x-large
           flexDirection: col
           justifyContent: center
           textAlign: left
-      actions:
-        - type: Button
-          label: View EcoTour
-          url: /natgeo-forever-walk-ecotour
-          icon: arrowRight
-          iconPosition: right
-          style: secondary
-    - type: FeaturedItem
+          margin:
+            - ml-1
+            - mr-1
+    - type: EcotourCard
       title: Yunnan Four Kingdoms
       tagline: Seven Days | Cultural Heritage Loop
-      text: "Seven days, four historical kingdoms and three UNESCO sites, from Kunming to Shangri-La."
       image:
         type: ImageBlock
         url: /images/tours/four-kingdoms/card.webp
         altText: Black Dragon Pond in Lijiang with Jade Dragon Snow Mountain and the historic Moon-Arch Bridge
+        elementId: ''
         styles:
           self:
-            borderRadius: full
-      colors: bg-white-fg-dark
+            borderRadius: x-large
+      actions:
+        - type: Button
+          label: View EcoTour
+          altText: ''
+          url: /yunnan-four-kingdoms-ecotour/
+          showIcon: false
+          icon: arrowRight
+          iconPosition: right
+          style: secondary
+          elementId: ''
+      hideActions: true
+      colors: bg-neutralAlt-fg-dark
       styles:
         self:
           padding:
             - pt-4
-            - pb-4
             - pl-4
+            - pb-4
             - pr-4
-          borderRadius: large
-          borderWidth: 1
-          borderStyle: solid
-          borderColor: border-neutral
+          borderRadius: x-large
           flexDirection: col
           justifyContent: center
           textAlign: left
-      actions:
-        - type: Button
-          label: View EcoTour
-          url: /yunnan-four-kingdoms-ecotour
-          icon: arrowRight
-          iconPosition: right
-          style: secondary
+          margin:
+            - ml-1
+            - mr-1
 - type: GenericSection
   title:
     text: Ready for the Himalaya Foothills?

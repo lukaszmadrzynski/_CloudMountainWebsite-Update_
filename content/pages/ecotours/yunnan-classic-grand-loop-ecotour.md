@@ -620,105 +620,117 @@ sections:
       self:
         textAlign: center
   items:
-    - type: FeaturedItem
+    - type: EcotourCard
       title: Taste of Tea & Horse Road
       tagline: Half-Day | Cultural Culinary Tour
-      text: "Roasted tea over a charcoal brazier with the last caravaneer, and the Zhongyi Bazaar stalls."
       image:
         type: ImageBlock
         url: /images/tours/tea-horse-road-snacks/card.webp
         altText: South Gate Square of Lijiang Old Town with traditional Naxi architecture
+        elementId: ''
         styles:
           self:
-            borderRadius: full
-      colors: bg-white-fg-dark
+            borderRadius: x-large
+      actions:
+        - type: Button
+          label: View EcoTour
+          altText: ''
+          url: /taste-of-tea-horse-road-ecotour/
+          showIcon: false
+          icon: arrowRight
+          iconPosition: right
+          style: secondary
+          elementId: ''
+      hideActions: true
+      colors: bg-neutralAlt-fg-dark
       styles:
         self:
           padding:
             - pt-4
-            - pb-4
             - pl-4
+            - pb-4
             - pr-4
-          borderRadius: large
-          borderWidth: 1
-          borderStyle: solid
-          borderColor: border-neutral
+          borderRadius: x-large
           flexDirection: col
           justifyContent: center
           textAlign: left
-      actions:
-        - type: Button
-          label: View EcoTour
-          url: /taste-of-tea-horse-road-ecotour
-          icon: arrowRight
-          iconPosition: right
-          style: secondary
-    - type: FeaturedItem
+          margin:
+            - ml-1
+            - mr-1
+    - type: EcotourCard
       title: Shangri-La Monkey Trip
       tagline: Two Days | Tibetan Nature and Culture
-      text: "Snub-nosed monkeys in their natural habitat, Tibetan highlands, and time with local families."
       image:
         type: ImageBlock
         url: /images/tours/shangri-la-monkey/card.webp
         altText: Snub-nosed monkeys in the wild
+        elementId: ''
         styles:
           self:
-            borderRadius: full
-      colors: bg-white-fg-dark
+            borderRadius: x-large
+      actions:
+        - type: Button
+          label: View EcoTour
+          altText: ''
+          url: /shangri-la-monkey-trip-ecotour/
+          showIcon: false
+          icon: arrowRight
+          iconPosition: right
+          style: secondary
+          elementId: ''
+      hideActions: true
+      colors: bg-neutralAlt-fg-dark
       styles:
         self:
           padding:
             - pt-4
-            - pb-4
             - pl-4
+            - pb-4
             - pr-4
-          borderRadius: large
-          borderWidth: 1
-          borderStyle: solid
-          borderColor: border-neutral
+          borderRadius: x-large
           flexDirection: col
           justifyContent: center
           textAlign: left
-      actions:
-        - type: Button
-          label: View EcoTour
-          url: /shangri-la-monkey-trip-ecotour
-          icon: arrowRight
-          iconPosition: right
-          style: secondary
-    - type: FeaturedItem
+          margin:
+            - ml-1
+            - mr-1
+    - type: EcotourCard
       title: Yunnan Himalaya Foothills
       tagline: Eight Days | Deep North Expedition
-      text: "Eight days into the high north - Meili at dawn, and the source waters of the Mekong and Yangtze."
       image:
         type: ImageBlock
         url: /images/tours/himalaya-foothills/card.webp
         altText: Meili Snow Mountain, the snow-capped range at dawn
+        elementId: ''
         styles:
           self:
-            borderRadius: full
-      colors: bg-white-fg-dark
+            borderRadius: x-large
+      actions:
+        - type: Button
+          label: View EcoTour
+          altText: ''
+          url: /yunnan-himalaya-foothills-ecotour/
+          showIcon: false
+          icon: arrowRight
+          iconPosition: right
+          style: secondary
+          elementId: ''
+      hideActions: true
+      colors: bg-neutralAlt-fg-dark
       styles:
         self:
           padding:
             - pt-4
-            - pb-4
             - pl-4
+            - pb-4
             - pr-4
-          borderRadius: large
-          borderWidth: 1
-          borderStyle: solid
-          borderColor: border-neutral
+          borderRadius: x-large
           flexDirection: col
           justifyContent: center
           textAlign: left
-      actions:
-        - type: Button
-          label: View EcoTour
-          url: /yunnan-himalaya-foothills-ecotour
-          icon: arrowRight
-          iconPosition: right
-          style: secondary
+          margin:
+            - ml-1
+            - mr-1
 - type: GenericSection
   title:
     text: Ready to Discover the Four Kingdoms?

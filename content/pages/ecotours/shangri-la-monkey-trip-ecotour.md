@@ -602,105 +602,117 @@ sections:
         self:
           textAlign: center
     items:
-      - type: FeaturedItem
+      - type: EcotourCard
         title: Wild Heart of Lijiang
         tagline: Two Days | Deep Into Wilderness
-        text: "Two days deep into the wilderness of the Laojun Mountains - forests, wildlife and silence."
         image:
           type: ImageBlock
           url: /images/tours/wild-heart-of-lijiang/card.webp
           altText: Lush green forested mountains shrouded in thick white mist
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /wild-heart-of-lijiang-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /wild-heart-of-lijiang-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
-      - type: FeaturedItem
-        title: NatGeo's "Forever Walk"
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
+        title: "NatGeo's \"Forever Walk\""
         tagline: Three Days | Long Hike Experience
-        text: "The trail of Paul Salopek through the Jade Dragon corridor, walked with the guides from the documentary."
         image:
           type: ImageBlock
           url: /images/tours/natgeo-forever-walk/card.webp
           altText: Four hikers walk across a wide golden meadow towards distant mountains
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /natgeo-forever-walk-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /natgeo-forever-walk-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
-      - type: FeaturedItem
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
         title: Yunnan Himalaya Foothills
         tagline: Eight Days | Deep North Expedition
-        text: "Eight days into the high north - Meili at dawn, and the source waters of the Mekong and Yangtze."
         image:
           type: ImageBlock
           url: /images/tours/himalaya-foothills/card.webp
           altText: Meili Snow Mountain, the snow-capped range at dawn
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /yunnan-himalaya-foothills-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /yunnan-himalaya-foothills-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
+            margin:
+              - ml-1
+              - mr-1
   - type: GenericSection
     title:
       text: Ready to Visit Tibetan Shangri-La?

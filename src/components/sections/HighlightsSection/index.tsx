@@ -11,6 +11,11 @@ const INITIAL_SHOW_COUNT = 3;
 export default function HighlightsSection(props) {
     const { elementId, colors, backgroundImage, badge, title, subtitle, items = [], styles = {}, enableAnnotations } = props;
     const FeaturedItem = getComponent('FeaturedItem');
+    // A card can pick its own component. The Related EcoTours blocks ask for
+    // EcotourCard - the same card the catalogue on /ecotours/ uses - so they
+    // carry the green outline and the hover lift. The rest of the site keeps
+    // the plain FeaturedItem look.
+    const EcotourCard = getComponent('EcotourCard');
     const sectionRef = React.useRef(null);
     const gridRef = React.useRef(null);
     const buttonRef = React.useRef(null);
@@ -88,18 +93,22 @@ export default function HighlightsSection(props) {
                         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
                     >
                         {/* First 3 cards - always visible */}
-                        {items.slice(0, INITIAL_SHOW_COUNT).map((item, index) => (
-                            <div 
-                                key={`visible-${index}`}
-                                {...(enableAnnotations && { 'data-sb-field-path': `.${index}` })}
-                            >
-                                <FeaturedItem {...item} hasSectionTitle={!!title?.text} />
-                            </div>
-                        ))}
+                        {items.slice(0, INITIAL_SHOW_COUNT).map((item, index) => {
+                            const CardComponent = item.type === 'EcotourCard' ? EcotourCard : FeaturedItem;
+                            return (
+                                <div 
+                                    key={`visible-${index}`}
+                                    {...(enableAnnotations && { 'data-sb-field-path': `.${index}` })}
+                                >
+                                    <CardComponent {...item} hasSectionTitle={!!title?.text} />
+                                </div>
+                            );
+                        })}
                         
                         {/* Additional cards - only shown when showAll is true */}
                         {showAll && items.slice(INITIAL_SHOW_COUNT).map((item, index) => {
                             const actualIndex = index + INITIAL_SHOW_COUNT;
+                            const CardComponent = item.type === 'EcotourCard' ? EcotourCard : FeaturedItem;
                             return (
                                 <div 
                                     key={`hidden-${actualIndex}`}
@@ -107,7 +116,7 @@ export default function HighlightsSection(props) {
                                     style={{ animationDelay: `${index * 200}ms` }}
                                     {...(enableAnnotations && { 'data-sb-field-path': `.${actualIndex}` })}
                                 >
-                                    <FeaturedItem {...item} hasSectionTitle={!!title?.text} />
+                                    <CardComponent {...item} hasSectionTitle={!!title?.text} />
                                 </div>
                             );
                         })}

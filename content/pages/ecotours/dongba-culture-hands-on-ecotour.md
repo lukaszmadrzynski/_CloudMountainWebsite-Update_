@@ -532,105 +532,117 @@ sections:
         self:
           textAlign: center
     items:
-      - type: FeaturedItem
+      - type: EcotourCard
         title: Naxi Heritage Walk
         tagline: Half-Day | Cultural Heritage Walk
-        text: "Mufu Palace, Black Dragon Pool and Zhongyi Market with a local Naxi guide."
         image:
           type: ImageBlock
           url: /images/tours/lijiang-old-town/card.webp
           altText: lijiang old town ecotour
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /lijiang-old-town-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /lijiang-old-town-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
-      - type: FeaturedItem
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
         title: Lijiang Heritage In-Depth
         tagline: One Day | Full Naxi Heritage Immersion
-        text: "A full day in the UNESCO Old Town - museums, palaces, Dongba workshops, music and Naxi food."
         image:
           type: ImageBlock
           url: /images/tours/lijiang-heritage-in-depth/card.webp
           altText: Traditional Naxi architecture in Lijiang UNESCO Old Town
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /lijiang-heritage-in-depth-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /lijiang-heritage-in-depth-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
-      - type: FeaturedItem
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
         title: Shangri-La Monkey Trip
         tagline: Two Days | Tibetan Nature and Culture
-        text: "Snub-nosed monkeys in their natural habitat, Tibetan highlands, and time with local families."
         image:
           type: ImageBlock
           url: /images/tours/shangri-la-monkey/card.webp
           altText: Snub-nosed monkeys in the wild
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /shangri-la-monkey-trip-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /shangri-la-monkey-trip-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
+            margin:
+              - ml-1
+              - mr-1
   - type: GenericSection
     title:
       text: Ready to Create Your Own Dongba Script?

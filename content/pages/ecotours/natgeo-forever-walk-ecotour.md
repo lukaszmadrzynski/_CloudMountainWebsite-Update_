@@ -614,105 +614,117 @@ sections:
         self:
           textAlign: center
     items:
-      - type: FeaturedItem
+      - type: EcotourCard
         title: Living Waters of Lashi
         tagline: Half-Day | Bird Watching
-        text: "A citizen-science bird survey in the Lashi Alpine Wetland with the people who rescue injured birds."
         image:
           type: ImageBlock
           url: /images/tours/living-waters-of-lashi/card.webp
           altText: Lashi Alpine Wetland with waterbirds and mountain backdrop
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /living-waters-of-lashi-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /living-waters-of-lashi-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
-      - type: FeaturedItem
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
         title: Hidden Jade Dragon
         tagline: One Day | Off-the-beaten-path
-        text: "A misty high trail into the hidden Jade Dragon region, with lunch in a Yi village."
         image:
           type: ImageBlock
           url: /images/tours/hidden-jade-dragon/card.webp
           altText: Misty mountain trail in the Hidden Jade Dragon region of Lijiang
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /hidden-jade-dragon-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /hidden-jade-dragon-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
-      - type: FeaturedItem
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
         title: Yunnan Himalaya Foothills
         tagline: Eight Days | Deep North Expedition
-        text: "Eight days into the high north - Meili at dawn, and the source waters of the Mekong and Yangtze."
         image:
           type: ImageBlock
           url: /images/tours/himalaya-foothills/card.webp
           altText: Meili Snow Mountain, the snow-capped range at dawn
+          elementId: ''
           styles:
             self:
-              borderRadius: full
-        colors: bg-white-fg-dark
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: View EcoTour
+            altText: ''
+            url: /yunnan-himalaya-foothills-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        hideActions: true
+        colors: bg-neutralAlt-fg-dark
         styles:
           self:
             padding:
               - pt-4
-              - pb-4
               - pl-4
+              - pb-4
               - pr-4
-            borderRadius: large
-            borderWidth: 1
-            borderStyle: solid
-            borderColor: border-neutral
+            borderRadius: x-large
             flexDirection: col
             justifyContent: center
             textAlign: left
-        actions:
-          - type: Button
-            label: View EcoTour
-            url: /yunnan-himalaya-foothills-ecotour
-            icon: arrowRight
-            iconPosition: right
-            style: secondary
+            margin:
+              - ml-1
+              - mr-1
   - type: GenericSection
     title:
       text: Ready to Join the Forever Walk?
