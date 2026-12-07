@@ -391,7 +391,7 @@ sections:
         answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The 4-5 km walk is at a slow pace with frequent stops, achievable for most ages. The bird survey in particular is a hit with kids who enjoy looking for birds and using binoculars.
       - type: AccordionItem
         question: "What's the cancellation policy?"
-        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours."
+        answer: "Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour runs in light rain (remember to bring umbrellas and/or raincoats). For heavy storms we'll shorten the outdoor boardwalk portions and spend more time at the bird museum and conservation bureau.

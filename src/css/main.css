@@ -458,3 +458,19 @@ article img,
     opacity: 1;
     background: #166534;
 }
+
+/* Keyboard focus indicator.
+   The booking and contact form controls (text, email, textarea, select) and
+   the mobile menu button all set `focus:outline-none`, which leaves keyboard
+   focus completely invisible - a WCAG 2.4.7 failure on the site's main
+   conversion path. This rule restores a visible ring.
+   `!important` is needed: Tailwind compiles that utility to
+   `.focus\:outline-none:focus{outline:2px solid transparent}`, which is more
+   specific than a bare `:focus-visible` and is emitted after this rule, so
+   without it the utility would win and the ring would stay invisible.
+   `:focus-visible` matches keyboard focus only: a mouse or finger still gets
+   the transparent outline, so nothing changes visually for pointer users. */
+:focus-visible {
+    outline: 2px solid #008f1a !important;
+    outline-offset: 2px !important;
+}

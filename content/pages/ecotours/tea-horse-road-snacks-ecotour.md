@@ -478,7 +478,7 @@ sections:
         answer: Yes! This tour is family-friendly. Children under 12 should be accompanied by an adult. The slow pace and 2-3 km walk are achievable for most ages. Note that some local snacks (spicy, fried) may be too strong for very young children.
       - type: AccordionItem
         question: "What's the cancellation policy?"
-        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives."
+        answer: "Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours. Weather contingencies always have alternatives."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour continues during light rain. For heavy storms we'll adjust to spend more time indoors (covered sections of bazaar, museum and caravaneer's courtyard house).

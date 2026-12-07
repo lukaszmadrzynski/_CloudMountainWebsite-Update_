@@ -31,6 +31,8 @@
 # Backup / preview / orphan images (defense in depth — already cleaned up)
 /**/_backup/
 /**/*.prev
+*.bak
+*.backup
 
 # production
 /build

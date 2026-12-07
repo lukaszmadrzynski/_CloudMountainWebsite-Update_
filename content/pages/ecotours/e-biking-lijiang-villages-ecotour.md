@@ -562,7 +562,7 @@ sections:
         answer: Comfortable closed-toe shoes, sunglasses, sunscreen, a jacket for the breeze, and your camera. Helmets are provided.
       - type: AccordionItem
         question: "What's the cancellation policy?"
-        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies are treated as exceptions and can be fully refunded."
+        answer: "Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours. Weather contingencies are treated as exceptions and can be fully refunded."
       - type: AccordionItem
         question: "What happens if it rains?"
         answer: "This is a seasonal ecotour that happens during dry season with very little chances of rain. However, in case of rain we might need to cancel the tour and will fully refund your fee."

@@ -473,7 +473,7 @@ sections:
         answer: Yes! This tour is family-friendly. The 3 km walk is at a slow pace with frequent stops, achievable for most ages. The hands-on paper-making and pictograph writing are a hit with kids.
       - type: AccordionItem
         question: "What's the cancellation policy?"
-        answer: "Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives or rescheduling."
+        answer: "Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours. Weather contingencies always have alternatives or rescheduling."
       - type: AccordionItem
         question: What happens if it rains?
         answer: The tour runs in light and medium rain. Have your umbrellas and/or raincoats handy. We will spend bigger portions of the tour in indoor workshops.

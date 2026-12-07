@@ -180,7 +180,7 @@ sections:
     text: >-
       You may ask us at any time to show, correct or delete your data, or
       to withdraw your consent. Write to
-      [contact@cloudmountain.top](mailto:lukas@cloudmountain.top). If your
+      [lukas@cloudmountain.top](mailto:lukas@cloudmountain.top). If your
       enquiry has already been handed to a contracting travel agency, we
       will forward your request to that agency as well, because it holds
       the contract record.

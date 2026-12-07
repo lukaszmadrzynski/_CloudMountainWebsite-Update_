@@ -198,7 +198,7 @@ function organizationNode() {
             {
                 '@type': 'ContactPoint',
                 contactType: 'customer service',
-                email: 'contact@cloudmountain.top',
+                email: 'lukas@cloudmountain.top',
                 availableLanguage: ['English', 'Chinese'],
                 areaServed: 'Worldwide'
             },

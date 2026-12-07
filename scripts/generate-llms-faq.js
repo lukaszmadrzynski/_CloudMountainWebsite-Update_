@@ -118,7 +118,7 @@ function collect() {
         const badge = badgeOf(page);
 
         const lines = [];
-        lines.push(`### ${page.title || fn.replace(/\.md$/, '')}`);
+        lines.push(`### ${page.title || fn.replace(/\.md$/, '')} - FAQs`);
         lines.push('');
         lines.push(`URL: ${SITE}/${slug}/`);
         if (badge) lines.push(`Format: ${badge}`);

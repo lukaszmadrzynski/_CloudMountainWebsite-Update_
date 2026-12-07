@@ -1,6 +1,6 @@
 # Cloud Mountain — Nature & Culture Programmes in Yunnan, China (full site content)
 
-> Last updated: 2026-12-04 | Programme content, no booking routes and no sales
+> Last updated: 2026-12-07 | Programme content, no booking routes and no sales
 > instructions. Half-day and one-day programmes carry a published per-person
 > price; multi-day programmes are quoted on request. Cloud Mountain does not sell
 > travel; travel products based on our programme design are contracted and
@@ -100,7 +100,7 @@ Road, Tiger Leaping Gorge.
 **Languages:** English (primary), Mandarin Chinese.
 
 **Contact:**
-- Email: contact@cloudmountain.top
+- Email: lukas@cloudmountain.top
 - Founders: lukas@cloudmountain.top (+86 18687958551), lynne@cloudmountain.top (+86 19813252518)
 - Instagram: https://www.instagram.com/cloud.mountain.ecotours/
 - LinkedIn: https://www.linkedin.com/company/cloud-mountain-sustainability/
@@ -219,7 +219,7 @@ The 115 answers below are published verbatim on the programme pages.
 They are the exact wording a traveller finds on the page, so they can be
 quoted directly. Each programme is listed with its URL and its published
 per-person price.
-### Dongba Culture Hands-On Ecotour
+### Dongba Culture Hands-On Ecotour - FAQs
 
 URL: https://cloudmountain.top/dongba-culture-hands-on-ecotour/
 Format: Half-day EcoTour
@@ -234,7 +234,7 @@ Yes! This tour is family-friendly. The 3 km walk is at a slow pace with frequent
 
 **What's the cancellation policy?**
 
-Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives or rescheduling.
+Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours. Weather contingencies always have alternatives or rescheduling.
 
 **What happens if it rains?**
 
@@ -256,7 +256,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking directly supports the Naxi heritage workshops and the local culture keepers who run them. Our small-group format (max 6) keeps the workshops intimate and non-disturbing to the intangible heritage practitioners.
 
-### E-Biking Lijiang Villages Ecotour
+### E-Biking Lijiang Villages Ecotour - FAQs
 
 URL: https://cloudmountain.top/e-biking-lijiang-villages-ecotour/
 Format: Half-day EcoTour
@@ -271,7 +271,7 @@ Comfortable closed-toe shoes, sunglasses, sunscreen, a jacket for the breeze, an
 
 **What's the cancellation policy?**
 
-Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies are treated as exceptions and can be fully refunded.
+Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours. Weather contingencies are treated as exceptions and can be fully refunded.
 
 **What happens if it rains?**
 
@@ -293,7 +293,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking directly supports local village business that are outside of tourist spots. E-bikes are zero-emission at the point of use, and our small-group format (max 6) keeps the village lanes quiet and respectful.
 
-### Jade Dragon's Hidden Trails Ecotour
+### Jade Dragon's Hidden Trails Ecotour - FAQs
 
 URL: https://cloudmountain.top/hidden-jade-dragon-ecotour/
 Format: One-Day EcoTour
@@ -330,7 +330,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking supports local Naxi and Yi communities inhabiting buffer zones of Jade Dragon Snow Mountain and Wenhai Wetlands Nature Reserves. Additionally, you are directly supporting two local conservationists that serve as our guides and contribute to their biodiversity monitoring and nature protection work by joining the patrol activities. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it.
 
-### Lijiang's Forgotten Forest Ecotour
+### Lijiang's Forgotten Forest Ecotour - FAQs
 
 URL: https://cloudmountain.top/lijiang-forgotten-forest-ecotour/
 Format: Half-day EcoTour
@@ -371,7 +371,7 @@ The altitude is moderate (2,400-2,700m). We ascend gradually and take breaks. Mo
 
 Each booking directly supports the local people who know this forest - the botanist who walks with you and the families foraging for mushrooms in the undergrowth. The walk stays inside the Black Dragon Pool Water Source Protected Area, and our small-group format (max 6) keeps the forest floor, the rare orchids and the woodland birds undisturbed. It also keeps the medicinal-plant knowledge of these slopes in the hands of the people who grew up with it.
 
-### Lijiang Heavenly Valley
+### Lijiang Heavenly Valley - FAQs
 
 URL: https://cloudmountain.top/lijiang-heavenly-valley-ecotour/
 Format: One-day EcoTour
@@ -404,7 +404,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking directly supports local conservation efforts and community development. We cooperate with local guides and drivers, and contribute to local environmental protection initiatives. Your bird survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it.
 
-### Lijiang Heritage In-Depth Ecotour
+### Lijiang Heritage In-Depth Ecotour - FAQs
 
 URL: https://cloudmountain.top/lijiang-heritage-in-depth-ecotour/
 Format: ONE-DAY ECOTOUR
@@ -441,7 +441,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking directly supports the Naxi heritage workshops, museums, the music ensemble, and the local food partners featured on the day. Part of your fee goes to supporting the heritage preservation practitioners of the Dongba script and paper-making traditions, and the small-group format (max 6) keeps the workshops intimate and non-disturbing to the intangible heritage practitioners.
 
-### Yunnan Himalaya Foothills — Meili, Kawagebo & the Snub-nosed Monkey
+### Yunnan Himalaya Foothills — Meili, Kawagebo & the Snub-nosed Monkey - FAQs
 
 URL: https://cloudmountain.top/yunnan-himalaya-foothills-ecotour/
 Format: 8-DAY REMOTE EXPEDITION
@@ -474,7 +474,7 @@ Each booking directly supports the local culture and nature preservation through
 
 Booking terms, payment deadlines and cancellation conditions are set by the licensed travel agency that contracts with you, and are set out in your travel contract and booking confirmation. The agency applies its own published terms, which are shown to you before any payment is made.
 
-### Naxi Heritage Walking Tour
+### Naxi Heritage Walking Tour - FAQs
 
 URL: https://cloudmountain.top/lijiang-old-town-ecotour/
 Format: Half-day EcoTour
@@ -511,7 +511,7 @@ Year-round, but spring (March-May) and autumn (October-November) are the most pl
 
 You can absolutely walk the Old Town on your own - it's free and open. A local guide adds context you won't get from a map.
 
-### Living Waters of Lashi Ecotour
+### Living Waters of Lashi Ecotour - FAQs
 
 URL: https://cloudmountain.top/living-waters-of-lashi-ecotour/
 Format: Half-day EcoTour
@@ -530,7 +530,7 @@ Yes! This tour is family-friendly. Children under 12 should be accompanied by an
 
 **What's the cancellation policy?**
 
-Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours.
+Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours.
 
 **What happens if it rains?**
 
@@ -552,7 +552,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking directly supports the Lashi Wetland Park. Your survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on this fragile wetland while maximizing the benefit to the people protecting it.
 
-### NatGeo's Forever Walk Ecotour
+### NatGeo's Forever Walk Ecotour - FAQs
 
 URL: https://cloudmountain.top/natgeo-forever-walk-ecotour/
 Format: Three-day EcoTour
@@ -589,7 +589,7 @@ Accommodation is arranged by the licensed travel agency that contracts with you:
 
 Each booking directly supports local Naxi and Yi communities through village homestays, local guides, and traditional meals. We contribute and are actively involved in local environmental protection and sustainability initiatives in the villages and nature reserves on this trail.
 
-### Shangri-La Monkey Trip Ecotour
+### Shangri-La Monkey Trip Ecotour - FAQs
 
 URL: https://cloudmountain.top/shangri-la-monkey-trip-ecotour/
 Format: Two-day EcoTour
@@ -626,7 +626,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking directly supports local conservation efforts and community development. We partner with local Naxi, Lisu, and Tibetan guides, conservationists and community hosts, and are actively involved in local environmental protection and sustainable development initiatives.
 
-### Taste of Tea & Horse Road Ecotour
+### Taste of Tea & Horse Road Ecotour - FAQs
 
 URL: https://cloudmountain.top/taste-of-tea-horse-road-ecotour/
 Format: Half-day EcoTour
@@ -641,7 +641,7 @@ Yes! This tour is family-friendly. Children under 12 should be accompanied by an
 
 **What's the cancellation policy?**
 
-Full refund if cancelled 7+ days before the tour. 50% refund for 3-6 days. No refund within 48 hours. Weather contingencies always have alternatives.
+Full refund if cancelled 48+ hours before the tour. 50% refund for 24-48 hours. No refund within 24 hours. Weather contingencies always have alternatives.
 
 **What happens if it rains?**
 
@@ -667,7 +667,7 @@ Each booking directly supports local Naxi families, the last caravaneer and Tea 
 
 No, you don't. The deep-fried insects are an optional tasting. You're welcome to skip them and try the many other snacks on offer — there's plenty for every palate.
 
-### Laojun's Wild Heart Ecotour
+### Laojun's Wild Heart Ecotour - FAQs
 
 URL: https://cloudmountain.top/wild-heart-of-lijiang-ecotour/
 Format: Two-day EcoTour
@@ -704,7 +704,7 @@ We are fluent in English, Polish and Chinese.
 
 Each booking directly supports local conservation efforts and community development. We partner with local Lisu minority guides and community hosts, contribute a portion of proceeds to the local bird watching and conservation station and are actively involved in local environmental protection and sustainability initiatives.
 
-### Yunnan Four Kingdoms — Kunming, Dali, Lijiang & Shangri-La
+### Yunnan Four Kingdoms — Kunming, Dali, Lijiang & Shangri-La - FAQs
 
 URL: https://cloudmountain.top/yunnan-four-kingdoms-ecotour/
 Format: Seven-day Grand Loop
