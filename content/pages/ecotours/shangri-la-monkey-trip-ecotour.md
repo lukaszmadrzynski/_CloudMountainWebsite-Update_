@@ -643,6 +643,8 @@ sections:
       styles:
         self:
           textAlign: center
+          margin:
+            - mb-8
     styles:
       self:
         padding:
