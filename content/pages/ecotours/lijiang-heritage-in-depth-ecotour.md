@@ -605,7 +605,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports the Naxi heritage workshops, museums, the music ensemble, and the local food partners featured on the day. Part of your fee goes to supporting the heritage preservation practitioners of the Dongba script and paper-making traditions, and the small-group format (max 6) keeps the workshops intimate and non-disturbing to the intangible heritage practitioners.
+        answer: Each booking directly supports the Naxi heritage workshops, museums, the music ensemble, and the local food partners featured on the day. Part of your fee goes to supporting the heritage preservation practitioners of the Dongba script and paper-making traditions, and the small-group format keeps the workshops intimate and non-disturbing to the intangible heritage practitioners.
     badge:
       label: FAQ
       color: text-primary

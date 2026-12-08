@@ -393,7 +393,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking supports local Naxi and Yi communities inhabiting buffer zones of Jade Dragon Snow Mountain and Wenhai Wetlands Nature Reserves. Additionally, you are directly supporting two local conservationists that serve as our guides and contribute to their biodiversity monitoring and nature protection work by joining the patrol activities. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it.
+        answer: Each booking supports local Naxi and Yi communities inhabiting buffer zones of Jade Dragon Snow Mountain and Wenhai Wetlands Nature Reserves. Additionally, you are directly supporting two local conservationists that serve as our guides and contribute to their biodiversity monitoring and nature protection work by joining the patrol activities. Our small-group format minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it.
     badge:
       label: FAQ
       color: text-primary

@@ -552,7 +552,7 @@ sections:
         answer: The altitude is moderate (2,400-2,700m). We ascend gradually and take breaks. Most people adjust well, but please inform us in advance if you feel unwell after your arrival in Lijiang.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports the local people who know this forest - the botanist who walks with you and the families foraging for mushrooms in the undergrowth. The walk stays inside the Black Dragon Pool Water Source Protected Area, and our small-group format (max 6) keeps the forest floor, the rare orchids and the woodland birds undisturbed. It also keeps the medicinal-plant knowledge of these slopes in the hands of the people who grew up with it.
+        answer: Each booking directly supports the local people who know this forest - the botanist who walks with you and the families foraging for mushrooms in the undergrowth. The walk stays inside the Black Dragon Pool Water Source Protected Area, and our small-group format keeps the forest floor, the rare orchids and the woodland birds undisturbed. It also keeps the medicinal-plant knowledge of these slopes in the hands of the people who grew up with it.
     badge:
       label: FAQ
       color: text-primary

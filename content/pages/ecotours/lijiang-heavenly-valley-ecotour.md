@@ -470,7 +470,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: "How does this trip support conservation?"
-        answer: "Each booking directly supports local conservation efforts and community development. We cooperate with local guides and drivers, and contribute to local environmental protection initiatives. Your bird survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it."
+        answer: "Each booking directly supports local conservation efforts and community development. We cooperate with local guides and drivers, and contribute to local environmental protection initiatives. Your bird survey counts feed the reserve's biodiversity database. Our small-group format minimizes impact on these fragile ecosystems while maximizing the benefit to the people protecting it."
     badge:
       label: FAQ
       color: text-primary

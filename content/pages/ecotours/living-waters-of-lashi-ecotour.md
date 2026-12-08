@@ -409,7 +409,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports the Lashi Wetland Park. Your survey counts feed the reserve's biodiversity database. Our small-group format (max 6) minimizes impact on this fragile wetland while maximizing the benefit to the people protecting it.
+        answer: Each booking directly supports the Lashi Wetland Park. Your survey counts feed the reserve's biodiversity database. Our small-group format minimizes impact on this fragile wetland while maximizing the benefit to the people protecting it.
     badge:
       label: FAQ
       color: text-primary

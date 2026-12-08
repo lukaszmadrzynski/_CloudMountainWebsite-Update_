@@ -580,7 +580,7 @@ sections:
         answer: We are fluent in English, Polish and Chinese.
       - type: AccordionItem
         question: How does this trip support conservation and sustainable development?
-        answer: Each booking directly supports local village business that are outside of tourist spots. E-bikes are zero-emission at the point of use, and our small-group format (max 6) keeps the village lanes quiet and respectful.
+        answer: Each booking directly supports local village business that are outside of tourist spots. E-bikes are zero-emission at the point of use, and our small-group format keeps the village lanes quiet and respectful.
     badge:
       label: FAQ
       color: text-primary
