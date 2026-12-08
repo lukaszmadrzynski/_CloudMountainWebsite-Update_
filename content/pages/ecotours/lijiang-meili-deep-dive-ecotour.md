@@ -155,7 +155,7 @@ sections:
   - type: FeaturedItem
     title: "Crystal Stupa Qudengge"
     tagline: "The pilgrimage key to Meili"
-    subtitle: "5 km south of Deqin town"
+    subtitle: "5 km south of Dêqên town"
     text: "A 200-year-old crystal stupa where pilgrims 'collect the key' to Meili's inner kora. White-washed walls from a thousand generations of prayers, prayer wheels spinning, monks in a small hall."
     image:
       type: ImageBlock
@@ -541,17 +541,17 @@ sections:
       activities:
       - Morning stop at Lashi Wetlands of International Importance - dawn crane flight, waterfowl, Black Drongo roosts. Continue north toward Shangri-La. Visit the legendary Tiger Leaping Gorge (Hutiaoxia) - one of the deepest river canyons on Earth. Arrive in mystical Shangri-La. Dukezong Old Town - the spiritual heart of Tibetan Yunnan. Dinner and overnight in Shangri-La.
   - day: 4
-    title: Songzanlin + Great Bend + Dongzhulin + Deqen
+    title: Songzanlin + Great Bend + Dongzhulin + Dêqên
     schedule:
     - period: ''
       activities:
-      - Visit the magnificent Songzanlin Monastery - the 'Little Potala Palace', a major centre of Tibetan Buddhism. Drive north via Benzilan to the dramatic Great Bend of Golden Sand River. Visit the peaceful Dongzhulin Monastery. Arrive in Deqin - the gateway town to Meili Snow Mountain. Dinner and overnight in the snow-capped mountain setting.
+      - Visit the magnificent Songzanlin Monastery - the 'Little Potala Palace', a major centre of Tibetan Buddhism. Drive north via Benzilan to the dramatic Great Bend of Golden Sand River. Visit the peaceful Dongzhulin Monastery. Arrive in Dêqên - the gateway town to Meili Snow Mountain. Dinner and overnight in the snow-capped mountain setting.
   - day: 5
     title: Kawagebo Sunrise + Crystal Stupa + Cizhong Village
     schedule:
     - period: ''
       activities:
-      - Pre-dawn departure to the Feilai Monastery viewpoint for sunrise view of Kawagebo (6,740m) - Yunnan's highest peak. A clear-morning alpine glow that stays with you for years. Late-morning stop at Qudengge, a small 200-year-old crystal stupa 5 km south of Deqin - where pilgrims collect the key to Meili's inner kora, white-washed walls, prayer wheels spinning. Continue south to Cizhong Village on the Mekong - the 100-year-old French Catholic church, still active, surrounded by old vineyards. Walk along the Mekong. Traditional dinner paired with local Cizhong wine. Overnight in Cizhong.
+      - Pre-dawn departure to the Feilai Monastery viewpoint for sunrise view of Kawagebo (6,740m) - Yunnan's highest peak. A clear-morning alpine glow that stays with you for years. Late-morning stop at Qudengge, a small 200-year-old crystal stupa 5 km south of Dêqên - where pilgrims collect the key to Meili's inner kora, white-washed walls, prayer wheels spinning. Continue south to Cizhong Village on the Mekong - the 100-year-old French Catholic church, still active, surrounded by old vineyards. Walk along the Mekong. Traditional dinner paired with local Cizhong wine. Overnight in Cizhong.
   - day: 6
     title: Tacheng Bee Farm and Sacred Spring
     schedule:
