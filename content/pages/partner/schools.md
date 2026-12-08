@@ -719,7 +719,7 @@ sections:
       subtitle:
         textAlign: center
 slug: /partner/schools
-isDraft: false
+isDraft: true
 breadcrumbLabel: Schools and Education
 partnerService:
   name: School and Education Programme Partnership

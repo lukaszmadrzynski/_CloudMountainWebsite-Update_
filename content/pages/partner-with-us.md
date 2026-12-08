@@ -77,7 +77,7 @@ sections:
             - pt-0
             - pb-0
     subtitle: ''
-    text: Prefer to ask directly? Use the partnership inquiry form further down this page.
+    text: Pick the partnership that fits you and tell us what you need — each button opens the inquiry form below with your type already selected.
     items:
       - type: FeaturedItem
         title: For Travel Agencies
@@ -97,7 +97,7 @@ sections:
           - type: Button
             label: Travel Agency Partnership
             altText: 'Travel agency partnership programme with Cloud Mountain'
-            url: '/partner/travel-agencies'
+            url: '/partner/?type=travel-agencies#partner-form-section'
             showIcon: false
             style: outline
             elementId: ''
@@ -129,7 +129,7 @@ sections:
           - type: Button
             label: Schools & Education
             altText: 'School and education partnership programme with Cloud Mountain'
-            url: '/partner/schools'
+            url: '/partner/?type=schools#partner-form-section'
             showIcon: false
             style: outline
             elementId: ''
@@ -161,7 +161,7 @@ sections:
           - type: Button
             label: Corporate Groups
             altText: 'Corporate team programme partnership with Cloud Mountain'
-            url: '/partner/corporate'
+            url: '/partner/?type=corporate#partner-form-section'
             showIcon: false
             style: outline
             elementId: ''
@@ -193,7 +193,7 @@ sections:
           - type: Button
             label: Sustainability Consulting
             altText: 'Sustainability consulting partnership with Cloud Mountain'
-            url: '/partner/consulting'
+            url: '/partner/?type=consulting#partner-form-section'
             showIcon: false
             style: outline
             elementId: ''

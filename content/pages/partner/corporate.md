@@ -714,7 +714,7 @@ sections:
       subtitle:
         textAlign: center
 slug: /partner/corporate
-isDraft: false
+isDraft: true
 breadcrumbLabel: Corporate Groups
 partnerService:
   name: Corporate Team Programme Partnership

@@ -249,6 +249,21 @@ function replaceBlock(original, begin, end, block, afterMarker) {
     return original.slice(0, at) + '\n\n' + block + '\n' + original.slice(at);
 }
 
+/**
+ * Remove a marked block, markers included, and tidy the blank lines it left.
+ * Used when a generated block has no content to publish any more - the
+ * block must go, because a stale block would keep publishing URLs and
+ * answers for pages that are no longer on the site.
+ */
+function removeBlock(original, begin, end) {
+    if (!original.includes(begin) || !original.includes(end)) return original;
+    const start = original.indexOf(begin);
+    const stop = original.indexOf(end) + end.length;
+    const before = original.slice(0, start).replace(/\s+$/, '');
+    const after = original.slice(stop).replace(/^\s+/, '');
+    return before + '\n\n' + after;
+}
+
 function main() {
     if (!fs.existsSync(TARGET)) {
         console.warn(`[generate-llms-faq] ${path.relative(REPO, TARGET)} not found - skipped`);
@@ -284,7 +299,10 @@ function main() {
     // The partnership FAQs follow the programme FAQs, in their own marked
     // block. They are generated from the published partner pages, so a
     // partner page cannot be published without its answers reaching the AI
-    // file.
+    // file - and a partner page that goes back to draft must take its
+    // answers out of the file with it. The four partner programme pages are
+    // drafts as of 2026-12-08 (Lukas: not ready to be online), so the
+    // block is removed until they come back.
     const partner = collectPartners();
     if (partner.partners.length) {
         next = replaceBlock(
@@ -295,6 +313,8 @@ function main() {
             END
         );
         newest = Math.max(newest, partner.newest);
+    } else {
+        next = removeBlock(next, BEGIN_PARTNER, END_PARTNER);
     }
 
     // Keep the "Last updated" stamp honest: it tracks the newest source
