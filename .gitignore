@@ -33,6 +33,7 @@
 /**/*.prev
 *.bak
 *.backup
+*.bak-*
 
 # production
 /build

@@ -108,7 +108,7 @@ const SITE_KEYWORDS = [
     'Shangri-La tours', 'Shangri-La tour', 'Dali tours', 'Kunming tours',
     'small group tours Yunnan', 'sustainable tourism Yunnan',
     'cultural tours Yunnan', 'Yunnan cultural heritage', 'Yunnan birding',
-    'Yunnan endemic birding', 'Meili Snow Mountain tour', 'Kawagebo tour',
+    'Meili Snow Mountain tour', 'Kawagebo tour',
     'Tiger Leaping Gorge trek', 'Tea Horse Road tour', 'Naxi cultural tour',
     'Naxi heritage tour', 'Tibetan cultural tour Yunnan',
     'Bai cultural tour Dali', 'Jade Dragon Snow Mountain',
