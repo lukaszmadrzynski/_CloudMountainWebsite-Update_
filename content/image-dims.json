@@ -331,6 +331,14 @@
     "w": 600,
     "h": 300
   },
+  "/shared/reviews/andreas-i.jpg": {
+    "w": 100,
+    "h": 100
+  },
+  "/shared/reviews/halina-s.jpg": {
+    "w": 100,
+    "h": 100
+  },
   "/shared/reviews/hollie-c.jpg": {
     "w": 100,
     "h": 100
@@ -359,6 +367,14 @@
     "w": 150,
     "h": 150
   },
+  "/shared/reviews/oguz.jpg": {
+    "w": 100,
+    "h": 100
+  },
+  "/shared/reviews/paloma-m.jpg": {
+    "w": 50,
+    "h": 50
+  },
   "/shared/reviews/paradise.jpg": {
     "w": 100,
     "h": 100
@@ -367,11 +383,19 @@
     "w": 123,
     "h": 120
   },
+  "/shared/reviews/ronan-b.jpg": {
+    "w": 100,
+    "h": 100
+  },
   "/shared/reviews/shirley-o.jpg": {
     "w": 100,
     "h": 100
   },
   "/shared/reviews/sven.jpg": {
+    "w": 100,
+    "h": 100
+  },
+  "/shared/reviews/virginie-v.jpg": {
     "w": 100,
     "h": 100
   },

@@ -195,35 +195,70 @@ export default function TripAdvisorReviews({ badge }) {
         return () => clearInterval(interval);
     }, [isPaused, isMobile, scrollAmount, totalCards]);
 
+    // The scroll position that brings each review to the front of the
+    // track. Measured from the cards themselves, because the card width is
+    // CSS-driven and changes with the viewport. The last few positions are
+    // unreachable - there is not enough room to scroll them to the front -
+    // so they are clamped to the end of the track.
+    const dotTargetsRef = React.useRef<number[]>([]);
+
+    const measureDotTargets = React.useCallback(() => {
+        const el = scrollRef.current;
+        if (!el) return;
+        const cards = Array.from(el.children) as HTMLElement[];
+        if (!cards.length) {
+            dotTargetsRef.current = [];
+            return;
+        }
+        const pitch = cards.length > 1
+            ? cards[1].offsetLeft - cards[0].offsetLeft
+            : 0;
+        const maxScroll = el.scrollWidth - el.clientWidth;
+        dotTargetsRef.current = cards.map((_, index) =>
+            Math.min(index * pitch, maxScroll)
+        );
+    }, []);
+
+    // The dot that belongs to the current scroll position: the last one
+    // whose target the track has already reached.
+    const currentDotFor = React.useCallback((scrollLeft: number) => {
+        const targets = dotTargetsRef.current;
+        let index = 0;
+        for (let i = 0; i < targets.length; i++) {
+            if (targets[i] <= scrollLeft + 1) index = i;
+            else break;
+        }
+        return index;
+    }, []);
+
+    // Re-measure when the track is laid out or the viewport changes.
+    React.useEffect(() => {
+        measureDotTargets();
+        window.addEventListener('resize', measureDotTargets);
+        return () => window.removeEventListener('resize', measureDotTargets);
+    }, [measureDotTargets, totalCards]);
+
     // Update dot indicator
     React.useEffect(() => {
         if (!scrollRef.current) return;
-        
+
         const handleScroll = () => {
             if (scrollRef.current) {
-                const scrollLeft = scrollRef.current.scrollLeft;
-                let cardIndex = Math.round(scrollLeft / scrollAmount);
-                
-                // Cap at the last card (no duplicates = no wrap-around needed)
-                if (cardIndex >= totalCards) {
-                    cardIndex = totalCards - 1;
-                }
-                
-                setCurrentIndex(cardIndex);
+                setCurrentIndex(currentDotFor(scrollRef.current.scrollLeft));
             }
         };
 
         const scrollContainer = scrollRef.current;
         scrollContainer.addEventListener('scroll', handleScroll, { passive: true });
-        
+
         return () => scrollContainer.removeEventListener('scroll', handleScroll);
-    }, [scrollAmount, totalCards]);
+    }, [currentDotFor]);
 
     const handleDotClick = (index) => {
         if (scrollRef.current) {
-            const newPosition = index * scrollAmount;
+            const target = dotTargetsRef.current[index] ?? 0;
             scrollRef.current.scrollTo({
-                left: newPosition,
+                left: target,
                 behavior: 'smooth'
             });
             setCurrentIndex(index);
@@ -372,16 +407,17 @@ export default function TripAdvisorReviews({ badge }) {
                 </p>
             )}
 
-            {/* Dots Indicator - only 9 dots for visible reviews */}
-            <div className="flex justify-center gap-2 mt-2">
-                {reviews.slice(0, 9).map((_, index) => (
+            {/* One dot per review - all 20 of them. They are smaller and
+                tighter on a phone so all 20 still fit on one line. */}
+            <div className="flex justify-center gap-1 md:gap-2 mt-2">
+                {reviews.map((_, index) => (
                     <button
                         key={index}
                         onClick={() => handleDotClick(index)}
                         className={`h-2.5 rounded-full transition-all duration-700 ${
-                            index === currentIndex 
-                                ? 'bg-green-700 w-6' 
-                                : 'bg-gray-300 hover:bg-gray-400 w-2.5'
+                            index === currentIndex
+                                ? 'bg-green-700 w-4 md:w-6'
+                                : 'bg-gray-300 hover:bg-gray-400 w-1.5 md:w-2.5'
                         }`}
                         aria-label={`Go to review ${index + 1}`}
                     />
