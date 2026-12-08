@@ -694,12 +694,12 @@ sections:
               - ml-1
               - mr-1
       - type: EcotourCard
-        title: "NatGeo's \"Forever Walk\""
-        tagline: Three Days | Long Hike Experience
+        title: Yunnan Four Kingdoms
+        tagline: Seven Days | Cultural Heritage Loop
         image:
           type: ImageBlock
-          url: /images/tours/natgeo-forever-walk/card.webp
-          altText: Four hikers walk across a wide golden meadow towards distant mountains
+          url: /images/tours/four-kingdoms/card.webp
+          altText: Black Dragon Pond in Lijiang with Jade Dragon Snow Mountain and the historic Moon-Arch Bridge
           elementId: ''
           styles:
             self:
@@ -708,7 +708,7 @@ sections:
           - type: Button
             label: View EcoTour
             altText: ''
-            url: /natgeo-forever-walk-ecotour/
+            url: /yunnan-four-kingdoms-ecotour/
             showIcon: false
             icon: arrowRight
             iconPosition: right

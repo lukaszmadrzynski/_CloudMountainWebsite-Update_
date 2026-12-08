@@ -722,12 +722,12 @@ sections:
               - ml-1
               - mr-1
       - type: EcotourCard
-        title: "NatGeo's \"Forever Walk\""
-        tagline: Three Days | Long Hike Experience
+        title: E-Biking Lijiang Villages
+        tagline: Half-Day | Active Village Discovery
         image:
           type: ImageBlock
-          url: /images/tours/natgeo-forever-walk/card.webp
-          altText: Four hikers walk across a wide golden meadow towards distant mountains
+          url: /images/tours/e-biking-lijiang-villages/card.webp
+          altText: E-bike on a quiet Naxi village lane with mountains in the background
           elementId: ''
           styles:
             self:
@@ -736,7 +736,7 @@ sections:
           - type: Button
             label: View EcoTour
             altText: ''
-            url: /natgeo-forever-walk-ecotour/
+            url: /e-biking-lijiang-villages-ecotour/
             showIcon: false
             icon: arrowRight
             iconPosition: right

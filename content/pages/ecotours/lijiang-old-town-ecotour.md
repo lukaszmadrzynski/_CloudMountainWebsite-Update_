@@ -638,12 +638,12 @@ sections:
               - ml-1
               - mr-1
       - type: EcotourCard
-        title: Shangri-La Monkey Trip
-        tagline: Two Days | Tibetan Nature and Culture
+        title: E-Biking Lijiang Villages
+        tagline: Half-Day | Active Village Discovery
         image:
           type: ImageBlock
-          url: /images/tours/shangri-la-monkey/card.webp
-          altText: Snub-nosed monkeys in the wild
+          url: /images/tours/e-biking-lijiang-villages/card.webp
+          altText: E-bike on a quiet Naxi village lane with mountains in the background
           elementId: ''
           styles:
             self:
@@ -652,7 +652,7 @@ sections:
           - type: Button
             label: View EcoTour
             altText: ''
-            url: /shangri-la-monkey-trip-ecotour/
+            url: /e-biking-lijiang-villages-ecotour/
             showIcon: false
             icon: arrowRight
             iconPosition: right

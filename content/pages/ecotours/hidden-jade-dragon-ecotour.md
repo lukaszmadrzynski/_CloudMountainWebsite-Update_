@@ -563,12 +563,12 @@ sections:
               - ml-1
               - mr-1
       - type: EcotourCard
-        title: "NatGeo's \"Forever Walk\""
-        tagline: Three Days | Long Hike Experience
+        title: Dongba Culture Hands-On
+        tagline: Half-Day | Cultural Heritage Workshop
         image:
           type: ImageBlock
-          url: /images/tours/natgeo-forever-walk/card.webp
-          altText: Four hikers walk across a wide golden meadow towards distant mountains
+          url: /images/tours/dongba-culture-hands-on/card.webp
+          altText: Traditional Dongba script writing in Lijiang Old Town
           elementId: ''
           styles:
             self:
@@ -577,7 +577,7 @@ sections:
           - type: Button
             label: View EcoTour
             altText: ''
-            url: /natgeo-forever-walk-ecotour/
+            url: /dongba-culture-hands-on-ecotour/
             showIcon: false
             icon: arrowRight
             iconPosition: right

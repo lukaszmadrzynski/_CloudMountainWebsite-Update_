@@ -750,12 +750,12 @@ sections:
               - ml-1
               - mr-1
       - type: EcotourCard
-        title: Shangri-La Monkey Trip
-        tagline: Two Days | Tibetan Nature and Culture
+        title: Dongba Culture Hands-On
+        tagline: Half-Day | Cultural Heritage Workshop
         image:
           type: ImageBlock
-          url: /images/tours/shangri-la-monkey/card.webp
-          altText: Snub-nosed monkeys in the wild
+          url: /images/tours/dongba-culture-hands-on/card.webp
+          altText: Traditional Dongba script writing in Lijiang Old Town
           elementId: ''
           styles:
             self:
@@ -764,7 +764,7 @@ sections:
           - type: Button
             label: View EcoTour
             altText: ''
-            url: /shangri-la-monkey-trip-ecotour/
+            url: /dongba-culture-hands-on-ecotour/
             showIcon: false
             icon: arrowRight
             iconPosition: right
