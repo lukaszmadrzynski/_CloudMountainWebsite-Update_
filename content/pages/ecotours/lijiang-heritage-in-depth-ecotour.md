@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Lijiang Heritage In-Depth Ecotour
+touristType:
+  - Cultural tourists
+  - History enthusiasts
+  - Art and craft enthusiasts
+  - Families
 sections:
   - type: HeroSection
     media:

@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Taste of Tea & Horse Road Ecotour
+touristType:
+  - Food lovers
+  - Cultural tourists
+  - History enthusiasts
+  - First-time visitors
 sections:
   - type: HeroSection
     media:

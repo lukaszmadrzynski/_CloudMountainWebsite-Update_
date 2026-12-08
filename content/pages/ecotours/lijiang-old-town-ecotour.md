@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Naxi Heritage Walking Tour
+touristType:
+  - Cultural tourists
+  - History enthusiasts
+  - Photography travellers
+  - First-time visitors
 sections:
   - type: HeroSection
     media:

@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Dongba Culture Hands-On Ecotour
+touristType:
+  - Cultural tourists
+  - Art and craft enthusiasts
+  - Families
+  - History enthusiasts
 sections:
   - type: HeroSection
     media:

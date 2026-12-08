@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Laojun's Wild Heart Ecotour
+touristType:
+  - Nature tourists
+  - Bird watchers
+  - Cultural tourists
+  - Adventure tourists
 sections:
   - type: HeroSection
     media:

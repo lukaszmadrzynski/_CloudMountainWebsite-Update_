@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Yunnan Himalaya Foothills — Meili, Kawagebo & the Snub-nosed Monkey
+touristType:
+  - Nature tourists
+  - Hikers
+  - Wildlife lovers
+  - Cultural tourists
 slug: /yunnan-himalaya-foothills-ecotour
 isDraft: false
 addTitleSuffix: true

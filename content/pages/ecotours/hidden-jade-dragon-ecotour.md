@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: "Jade Dragon's Hidden Trails Ecotour"
+touristType:
+  - Nature tourists
+  - Hikers
+  - Cultural tourists
+  - Adventure tourists
 sections:
   - type: HeroSection
     media:

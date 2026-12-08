@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Shangri-La Monkey Trip Ecotour
+touristType:
+  - Wildlife lovers
+  - Nature tourists
+  - Families
+  - Bird watchers
 sections:
   - type: HeroSection
     media:

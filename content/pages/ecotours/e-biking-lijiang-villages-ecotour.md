@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: E-Biking Lijiang Villages Ecotour
+touristType:
+  - Active travellers
+  - Cultural tourists
+  - Adventure tourists
+  - Solo travellers
 sections:
   - type: HeroSection
     media:

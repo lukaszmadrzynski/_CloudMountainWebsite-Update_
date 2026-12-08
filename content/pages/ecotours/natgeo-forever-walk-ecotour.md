@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: NatGeo's Forever Walk Ecotour
+touristType:
+  - Hikers
+  - Nature tourists
+  - Adventure tourists
+  - Photography travellers
 sections:
   - type: HeroSection
     media:

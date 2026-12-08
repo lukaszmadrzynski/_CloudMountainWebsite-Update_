@@ -1,6 +1,11 @@
 ---
 type: PageLayout
 title: Lijiang Heavenly Valley
+touristType:
+  - Nature tourists
+  - Cultural tourists
+  - Bird watchers
+  - Conservation volunteers
 sections:
   - type: HeroSection
     media:

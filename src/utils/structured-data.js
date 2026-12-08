@@ -510,6 +510,93 @@ function findHeroImage(page) {
     return null;
 }
 
+// The audience a programme is actually for.
+//
+// The list used to be the same four values on every page - "Nature tourists,
+// Cultural tourists, Adventure tourists, Bird watchers" - even on the Old
+// Town walk, where none of them is the reason anyone goes. It now comes from
+// the page's own `touristType` frontmatter field, so each programme names the
+// people it is really for. The shared list is kept as the fallback for a page
+// that has not set one.
+const DEFAULT_TOURIST_TYPES = [
+    'Nature tourists',
+    'Cultural tourists',
+    'Adventure tourists',
+    'Bird watchers'
+];
+
+function touristTypesFor(page) {
+    const own = page?.touristType;
+    if (Array.isArray(own)) {
+        const list = own
+            .map(v => String(v).trim())
+            .filter(Boolean);
+        if (list.length) return list;
+    }
+    return DEFAULT_TOURIST_TYPES;
+}
+
+// The day-by-day plan, read off the page's own ItinerarySection.
+//
+// schema.org's `itinerary` on a Tour is an ItemList whose items are
+// TouristAttraction stops - the shape AI engines quote when they answer
+// "what does the trip actually look like". Nothing is invented here: the
+// names and the descriptions are the itinerary the visitor already reads on
+// the page.
+function extractItinerary(page) {
+    const sec = findSection(page, 'ItinerarySection');
+    if (!sec || !Array.isArray(sec.days)) return null;
+
+    const items = [];
+    sec.days.forEach((day, i) => {
+        const title = stripMarkdown(day?.title || '');
+        const dayLabel = (day?.day !== undefined && day?.day !== null)
+            ? String(day.day).trim()
+            : '';
+
+        const parts = [];
+        const slots = Array.isArray(day?.schedule) ? day.schedule : [];
+        slots.forEach(slot => {
+            const period = stripMarkdown(slot?.period || '');
+            const activities = (Array.isArray(slot?.activities) ? slot.activities : [])
+                .map(a => stripMarkdown(String(a)))
+                .filter(Boolean)
+                .join(' ');
+            if (period && activities) parts.push(`${period}: ${activities}`);
+            else if (activities) parts.push(activities);
+            else if (period) parts.push(period);
+        });
+        const description = parts.join(' ');
+
+        if (!title && !description) return;
+
+        // A numbered day is a step in the journey ("Day 3: Shibaoshan ...");
+        // a half-day or one-day label is a duration, not a step, so the day's
+        // own title is the name of the stop.
+        let name = title;
+        if (dayLabel && /^\d+$/.test(dayLabel)) {
+            name = title ? `Day ${dayLabel}: ${title}` : `Day ${dayLabel}`;
+        } else if (!name) {
+            name = dayLabel || `Stop ${i + 1}`;
+        }
+
+        const stop = { '@type': 'TouristAttraction', name };
+        if (description) stop.description = description;
+
+        items.push({
+            '@type': 'ListItem',
+            position: i + 1,
+            item: stop
+        });
+    });
+
+    if (!items.length) return null;
+    return {
+        '@type': 'ItemList',
+        itemListElement: items
+    };
+}
+
 // Extract lowest price + currency from SimplifiedPricingSection
 function extractPricing(page) {
     const sec = findSection(page, 'SimplifiedPricingSection');
@@ -566,10 +653,15 @@ function tourSchema(page) {
         image,
         inLanguage: 'en',
         keywords: SITE_KEYWORDS.join(', '),
-        touristType: ['Nature tourists', 'Cultural tourists', 'Adventure tourists', 'Bird watchers'],
+        touristType: touristTypesFor(page),
         isAccessibleForFree: false,
         provider: { '@id': ORG_ID }
     };
+    // The day-by-day plan, machine-readable. Emitted only when the page
+    // really carries an ItinerarySection, so the markup and the page agree.
+    const itinerary = extractItinerary(page);
+    if (itinerary) node.itinerary = itinerary;
+
     if (location) {
         node.address = {
             '@type': 'PostalAddress',
