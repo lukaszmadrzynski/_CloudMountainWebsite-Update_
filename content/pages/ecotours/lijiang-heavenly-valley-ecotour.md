@@ -312,7 +312,7 @@ sections:
       - type: FeaturedItem
         title: Nanyao Naxi Village
         tagline: Tea-Horse Heritage
-        subtitle: Nanyao Village
+        subtitle: Nanyao Naxi Village
         text: 'Conclude your day with a visit to Nanyao Naxi minority village and enjoy a traditional dinner of Huotang – a mix of hotpot and teppanyaki. Experience the Naxi hospitality and join a bonfire dance with the locals.'
         image:
           type: ImageBlock
