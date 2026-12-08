@@ -503,7 +503,7 @@ sections:
       color: text-primary
     subtitle: "Price on request"
     included:
-      text: "**A 2-day wilderness programme through the Laojun Mountains — Laojun forest reserve, the First Bend of the Yangtze, and Naxi, Bai, Pumi and Lisu villages.** English-Speaking Coordinator/Guide, Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Comfortable Accommodation in Lisu minority Guesthouse, Private Transportation, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
+      text: "**A 2-day wilderness programme through the Laojun Mountains — Laojun forest reserve, the First Bend of the Yangtze, and Naxi, Bai, Pumi and Lisu villages.** English-Speaking Coordinator/Guide, Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Comfortable Accommodation in Lisu minority Guesthouse, Private Transportation, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Coordinators/Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Wild+Heart+of+Laojun
@@ -535,6 +535,9 @@ sections:
           textAlign: center
     subtitle: Click on a question to reveal the answer
     items:
+      - type: AccordionItem
+        question: Will we be joined with other travellers?
+        answer: No. Your booking is your own party — you will never be joined with strangers. The guide, the group and the pace are yours alone, from pickup to drop-off.
       - type: AccordionItem
         question: What should I bring?
         answer: We recommend comfortable hiking shoes, layers for changing temperatures, raincoat or umbrella for rainy days, sun protection, a water bottle, and your camera. A flashlight or a phone light will be useful for the night forest walk.

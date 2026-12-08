@@ -520,7 +520,7 @@ sections:
       color: text-primary
     price: "$72 to $98"
     priceLabel: "per person"
-    priceNote: "Per person: $98 for 2 people, $85 for 3–4, $72 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Per person: $98 for 2 people, $85 for 3–4, $72 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. E-Bike and Helmet, Gongfu Tea Ceremony, Green Bean Ice Creams. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
@@ -554,6 +554,9 @@ sections:
           textAlign: center
     subtitle: Click on a question to reveal the answer
     items:
+      - type: AccordionItem
+        question: Will we be joined with other travellers?
+        answer: No. Your booking is your own party — you will never be joined with strangers. The guide, the group and the pace are yours alone, from pickup to drop-off.
       - type: AccordionItem
         question: What are the age requirements to ride an e-bike?
         answer: You must be at least 16 years old to ride electric bikes in China. Younger guests can ride as a passenger — please let us know in advance so we can make arrangements.

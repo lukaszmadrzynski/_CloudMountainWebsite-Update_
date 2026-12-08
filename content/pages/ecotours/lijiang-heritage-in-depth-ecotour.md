@@ -545,7 +545,7 @@ sections:
       color: text-primary
     price: "$128 to $186"
     priceLabel: "per person"
-    priceNote: "Per person: $186 for 2 people, $152 for 3–4, $128 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Per person: $186 for 2 people, $152 for 3–4, $128 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Dongba Heritage Experts, Entrance Fees (Heritage Museum, Black Dragon Pond Park, Mu Palace), Dongba Workshop Materials, Crossing-Bridge Noodles Lunch, Lijiang Specialty Dinner, Naxi Ancient Music Performance. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
@@ -579,6 +579,9 @@ sections:
           textAlign: center
     subtitle: Click on a question to reveal the answer
     items:
+      - type: AccordionItem
+        question: Will we be joined with other travellers?
+        answer: No. Your booking is your own party — you will never be joined with strangers. The guide, the group and the pace are yours alone, from pickup to drop-off.
       - type: AccordionItem
         question: What should I bring?
         answer: Comfortable walking shoes, layers for changing temperatures, raincoat or umbrella for cloudy days, sun protection, a water bottle, and your camera.

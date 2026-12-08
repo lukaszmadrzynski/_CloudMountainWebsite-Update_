@@ -515,7 +515,7 @@ sections:
       color: text-primary
     subtitle: "Price on request"
     included:
-      text: "**A 3-day high-altitude trek through the Yulong Snow Mountain range — Wenhai wetland, Jade Dragon alpine meadows and Runangu village.** English-Speaking Coordinator/Guide, Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Accommodation (2 Nights), Private Transportation, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
+      text: "**A 3-day high-altitude trek through the Yulong Snow Mountain range — Wenhai wetland, Jade Dragon alpine meadows and Runangu village.** English-Speaking Coordinator/Guide, Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Accommodation (2 Nights), Private Transportation, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
       notIncluded: Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Coordinators/Guides
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /book?tour=Forever+Walk+Adventure
@@ -547,6 +547,9 @@ sections:
           textAlign: center
     subtitle: Click on a question to reveal the answer
     items:
+      - type: AccordionItem
+        question: Will we be joined with other travellers?
+        answer: No. Your booking is your own party — you will never be joined with strangers. The guide, the group and the pace are yours alone, from pickup to drop-off.
       - type: AccordionItem
         question: What should I bring?
         answer: We recommend comfortable hiking boots with good ankle support, moisture-wicking clothing layers, sun protection, a daypack, water bottle, and your camera.

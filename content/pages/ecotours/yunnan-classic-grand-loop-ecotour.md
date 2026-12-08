@@ -517,7 +517,7 @@ sections:
     color: text-primary
   subtitle: "Price on request"
   included:
-    text: "**A 7-day cultural loop through the Dian, Nanzhao, Mi and Tibetan cultures — Kunming, Dali, Lijiang and Shangri-La.** Lead Coordinator, Local Guides/Instructors, All Accommodation (3-4 star hotels and guesthouses), All Meals (B/L/D), All Activity/Workshop Fees, Private Transportation + High-Speed Train Tickets, All Entrance Fees, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
+    text: "**A 7-day cultural loop through the Dian, Nanzhao, Mi and Tibetan cultures — Kunming, Dali, Lijiang and Shangri-La.** Lead Coordinator, Local Guides/Instructors, All Accommodation (3-4 star hotels and guesthouses), All Meals (B/L/D), All Activity/Workshop Fees, Private Transportation + High-Speed Train Tickets, All Entrance Fees, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
     notIncluded: Flights to/from Kunming, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup at Kunming Changshui Airport, Train Station or Hotel | Return: Send-off to Kunming Airport, Train Station or any other location within Kunming.'
   bookingUrl: /book?tour=Yunnan+Four+Kingdoms
@@ -549,6 +549,9 @@ sections:
         textAlign: center
   subtitle: Click on a question to reveal the answer
   items:
+  - type: AccordionItem
+    question: Will we be joined with other travellers?
+    answer: No. Your booking is your own party — you will never be joined with strangers. The guide, the group and the pace are yours alone, from pickup to drop-off.
   - type: AccordionItem
     question: How is the accommodation?
     answer: "During the journey you stay in comfortable rooms with private bathrooms in 3-4 star hotels and traditional guesthouses. Room types (one large bed, two beds or family rooms) depend on group size and composition, and are confirmed before you pay."

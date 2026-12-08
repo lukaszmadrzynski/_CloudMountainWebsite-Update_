@@ -603,7 +603,7 @@ sections:
     color: text-primary
   subtitle: "Price on request"
   included:
-    text: "**An 8-day expedition from Lijiang into the north-west Yunnan highlands — Meili Snow Mountain, Kawagebo sunrise, Tiger Leaping Gorge and the Weixi snub-nosed monkey habitat.** Lead Coordinator, Local Guides, All Accommodation (3-4 star hotels and traditional guesthouses), All Meals (B/L/D), Private Transportation, All Entrance Fees, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. **Request a full quotation.**"
+    text: "**An 8-day expedition from Lijiang into the north-west Yunnan highlands — Meili Snow Mountain, Kawagebo sunrise, Tiger Leaping Gorge and the Weixi snub-nosed monkey habitat.** Lead Coordinator, Local Guides, All Accommodation (3-4 star hotels and traditional guesthouses), All Meals (B/L/D), Private Transportation, All Entrance Fees, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
     notIncluded: International Flights to/from Lijiang, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup: Lijiang Sanyi Airport (LJG), Train Station or anywhere else in Lijiang Valley | Return: 9 PM at Lijiang Sanyi Airport'
   bookingUrl: /book?tour=Yunnan+Himalaya+Foothills
@@ -635,6 +635,9 @@ sections:
         textAlign: center
   subtitle: Click on a question to reveal the answer
   items:
+  - type: AccordionItem
+    question: Will we be joined with other travellers?
+    answer: No. Your booking is your own party — you will never be joined with strangers. The guide, the group and the pace are yours alone, from pickup to drop-off.
   - type: AccordionItem
     question: Is the Kawagebo sunrise guaranteed?
     answer: Season & Weather-dependent - clear mornings are required. Best chances for the sunrise ‘Golden Mountain’ view are during dry season (November to May).

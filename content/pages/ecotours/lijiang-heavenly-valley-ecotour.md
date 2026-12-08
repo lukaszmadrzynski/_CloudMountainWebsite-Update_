@@ -413,7 +413,7 @@ sections:
       color: text-primary
     price: "$182 to $203"
     priceLabel: "per person"
-    priceNote: "Per person: $203 for 2 people, $196 for 3–4, $182 for 5–6. Solo travellers and groups of more than 6 are quoted on request."
+    priceNote: "Per person: $203 for 2 people, $196 for 3–4, $182 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Guide, Traditional Local Lunch and Dinner, Private Transportation, Entrance Tickets, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'
@@ -447,6 +447,9 @@ sections:
           textAlign: center
     subtitle: Click on a question to reveal the answer
     items:
+      - type: AccordionItem
+        question: Will we be joined with other travellers?
+        answer: No. Your booking is your own party — you will never be joined with strangers. The guide, the group and the pace are yours alone, from pickup to drop-off.
       - type: AccordionItem
         question: What should I bring?
         answer: We recommend comfortable hiking shoes, layers for changing temperatures, raincoat or umbrella for rainy days, sun protection, a water bottle and your camera.
