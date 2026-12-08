@@ -77,7 +77,7 @@ sections:
             - pt-0
             - pb-0
     subtitle: ''
-    text: Pick the partnership that fits you and tell us what you need — each button opens the inquiry form below with your type already selected.
+    text: ''
     items:
       - type: FeaturedItem
         title: For Travel Agencies
@@ -95,9 +95,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Travel Agency Partnership
-            altText: 'Travel agency partnership programme with Cloud Mountain'
-            url: '/partner/?type=travel-agencies#partner-form-section'
+            label: Inquire Now
+            altText: 'Inquire about the travel agency partnership programme'
+            url: '/partner/?type=travel-agencies#partnership-form'
             showIcon: false
             style: outline
             elementId: ''
@@ -127,9 +127,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Schools & Education
-            altText: 'School and education partnership programme with Cloud Mountain'
-            url: '/partner/?type=schools#partner-form-section'
+            label: Inquire Now
+            altText: 'Inquire about the schools and education partnership programme'
+            url: '/partner/?type=schools#partnership-form'
             showIcon: false
             style: outline
             elementId: ''
@@ -159,9 +159,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Corporate Groups
-            altText: 'Corporate team programme partnership with Cloud Mountain'
-            url: '/partner/?type=corporate#partner-form-section'
+            label: Inquire Now
+            altText: 'Inquire about the corporate groups partnership programme'
+            url: '/partner/?type=corporate#partnership-form'
             showIcon: false
             style: outline
             elementId: ''
@@ -191,9 +191,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Sustainability Consulting
-            altText: 'Sustainability consulting partnership with Cloud Mountain'
-            url: '/partner/?type=consulting#partner-form-section'
+            label: Inquire Now
+            altText: 'Inquire about the sustainability consulting partnership programme'
+            url: '/partner/?type=consulting#partnership-form'
             showIcon: false
             style: outline
             elementId: ''

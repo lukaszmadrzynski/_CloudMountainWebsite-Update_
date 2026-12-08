@@ -75,6 +75,13 @@ body {
         scroll-margin-top: 50px;
     }
 
+    /* An anchor that lands on a form must clear the fixed header too,
+       or the first field sits under it. The header is ~88px on mobile
+       and ~70px on desktop. */
+    form[id] {
+        scroll-margin-top: 90px;
+    }
+
     .sb-markdown {
         @apply leading-relaxed;
         a {
