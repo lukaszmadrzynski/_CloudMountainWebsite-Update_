@@ -46,7 +46,7 @@ bottomSections:
           - pb-16
     actions:
       - type: Button
-        label: Explore Our Ecotours
+        label: Explore Our EcoTours
         altText: View our ecotour offerings
         url: /ecotours
         showIcon: false
@@ -84,7 +84,7 @@ bottomSections:
     media:
       type: ImageBlock
       url: /images/pages/home/about-us-banner-opt.webp
-      altText: Cloud Mountain Ecotours and Nature Education
+      altText: Cloud Mountain EcoTours and Nature Education
     badge:
       type: Badge
       label: About Us

@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: Shangri-La Monkey Trip Ecotour
+title: Shangri-La Monkey Trip EcoTour
 touristType:
   - Wildlife lovers
   - Nature tourists
@@ -617,7 +617,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right

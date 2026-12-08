@@ -1,11 +1,11 @@
 ---
 type: PageLayout
-title: Cloud Mountain Ecotours
+title: Cloud Mountain EcoTours
 sections:
   - type: EcotoursHeroSection
     media:
       url: /images/pages/ecotours-listing/HERO-Ecotours.webp
-      altText: Explore the stunning landscapes of Yunnan with Cloud Mountain Ecotours. From alpine wetlands to ancient forests, authentic nature experiences await.
+      altText: Explore the stunning landscapes of Yunnan with Cloud Mountain EcoTours. From alpine wetlands to ancient forests, authentic nature experiences await.
   - type: GenericSection
     title:
       type: TitleBlock
@@ -103,7 +103,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/tours/lijiang-forgotten-forest/card.webp
-          altText: Lijiang's Forgotten Forest Ecotour
+          altText: Lijiang's Forgotten Forest EcoTour
           elementId: ''
           styles:
             self:
@@ -766,7 +766,7 @@ slug: /ecotours
 isDraft: false
 seo:
   type: Seo
-  metaTitle: Yunnan Eco Tours in Lijiang & Shangri-La
+  metaTitle: Yunnan EcoTours in Lijiang & Shangri-La
   metaDescription: >-
     Small-group Yunnan tours and ecotours with a local guide: cultural heritage, Meili mountain
     adventures and endemic birding. Half-day from $48 per person.

@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: Living Waters of Lashi Ecotour
+title: Living Waters of Lashi EcoTour
 touristType:
   - Bird watchers
   - Nature tourists
@@ -465,7 +465,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right
@@ -515,7 +515,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/tours/lijiang-forgotten-forest/card.webp
-          altText: "Lijiang's Forgotten Forest Ecotour"
+          altText: "Lijiang's Forgotten Forest EcoTour"
           elementId: ''
           styles:
             self:

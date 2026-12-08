@@ -12,12 +12,12 @@ const FILTERS = [
 ];
 
 const DURATION_GROUPS = [
-    { id: 'half-day', label: 'Half-Day Ecotours', filter: (tag: string) => tag.includes('half-day') },
-    { id: 'one-day', label: 'One-Day Ecotours', filter: (tag: string) => tag.includes('one day') },
-    { id: '2-3-days', label: '2-3 Day Ecotours', filter: (tag: string) =>
+    { id: 'half-day', label: 'Half-Day EcoTours', filter: (tag: string) => tag.includes('half-day') },
+    { id: 'one-day', label: 'One-Day EcoTours', filter: (tag: string) => tag.includes('one day') },
+    { id: '2-3-days', label: '2-3 Day EcoTours', filter: (tag: string) =>
         tag.includes('two day') || tag.includes('three day') || tag.includes('two-day') || tag.includes('three-day')
     },
-    { id: '7-days', label: '7-8 Day Ecotours', filter: (tag: string) =>
+    { id: '7-days', label: '7-8 Day EcoTours', filter: (tag: string) =>
         tag.includes('seven') || tag.includes('7 day') || tag.includes('7-day') || tag.includes('7-8') || tag.includes('eight') || tag.includes('8 day') || tag.includes('8-day')
     }
 ];

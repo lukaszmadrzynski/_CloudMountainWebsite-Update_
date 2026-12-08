@@ -61,7 +61,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/tours/lijiang-old-town/card.webp
-          altText: Naxi Heritage Walk Ecotour Lijiang - Cloud Mountain
+          altText: Naxi Heritage Walk EcoTour Lijiang - Cloud Mountain
           elementId: ''
           styles:
             self:
@@ -101,7 +101,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/tours/hidden-jade-dragon/card.webp
-          altText: Hidden Jade Dragon Ecotour Lijiang - Off the Beaten Path Adventure
+          altText: Hidden Jade Dragon EcoTour Lijiang - Off the Beaten Path Adventure
           elementId: ''
           styles:
             self:
@@ -227,7 +227,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/tours/natgeo-forever-walk/highlight-1.webp
-          altText: Yunnan Lijiang & Tibetan Shangri-La Ecotours Off the Beaten Path
+          altText: Yunnan Lijiang & Tibetan Shangri-La EcoTours Off the Beaten Path
           styles:
             self:
               borderRadius: x-large
@@ -255,7 +255,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/pages/home/sustainable-icon.webp
-          altText: Sustainable and Responsible Ecotours
+          altText: Sustainable and Responsible EcoTours
           styles:
             self:
               borderRadius: x-large
@@ -283,7 +283,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/pages/home/off-the-beaten-path.webp
-          altText: Safe and Trusted Ecotours Yunnan
+          altText: Safe and Trusted EcoTours Yunnan
           styles:
             self:
               borderRadius: x-large
@@ -418,7 +418,7 @@ sections:
     media:
       type: ImageBlock
       url: /images/pages/home/about-us-banner-opt.webp
-      altText: Cloud Mountain Ecotours and Nature Education
+      altText: Cloud Mountain EcoTours and Nature Education
       styles:
         self:
           borderRadius: x-large

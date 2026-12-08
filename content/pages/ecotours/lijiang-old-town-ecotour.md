@@ -524,7 +524,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right
@@ -691,7 +691,7 @@ seo:
     - type: MetaTag
       property: keywords
       content: >-
-        Lijiang Old Town, Lijiang Ecotour, Yunnan Ecotours, China Travel,
+        Lijiang Old Town, Lijiang EcoTour, Yunnan EcoTours, China Travel,
         UNESCO World Heritage Site, Naxi Culture, Cultural Tours China, Lijiang
         Tourism, Black Dragon Pool Park, Dayan Old Town, China Tours
 

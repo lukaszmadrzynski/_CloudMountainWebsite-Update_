@@ -1,16 +1,16 @@
 ---
 type: PageLayout
-title: "Lijiang's Forgotten Forest Ecotour"
+title: "Lijiang's Forgotten Forest EcoTour"
 touristType:
   - Nature tourists
   - Botanical garden visitors
   - Bird watchers
-  - Ecotourists
+  - EcoTourists
 sections:
   - type: HeroSection
     media:
       url: /images/tours/lijiang-forgotten-forest/banner.webp
-      altText: Lijiang Forgotten Forest Ecotour scenic view
+      altText: Lijiang Forgotten Forest EcoTour scenic view
     badge:
       label: Half-day EcoTour
       color: text-white
@@ -608,7 +608,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right

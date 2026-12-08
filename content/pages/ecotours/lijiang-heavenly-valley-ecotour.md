@@ -526,7 +526,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right

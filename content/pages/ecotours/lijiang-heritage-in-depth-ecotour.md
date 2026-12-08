@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: Lijiang Heritage In-Depth Ecotour
+title: Lijiang Heritage In-Depth EcoTour
 touristType:
   - Cultural tourists
   - History enthusiasts
@@ -661,7 +661,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right

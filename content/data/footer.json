@@ -11,7 +11,7 @@
         "links": [
             {
                 "label": "EcoTours",
-                "altText": "Ecotours page",
+                "altText": "EcoTours page",
                 "url": "/ecotours",
                 "icon": "arrowRight",
                 "iconPosition": "right",

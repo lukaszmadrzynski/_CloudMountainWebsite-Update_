@@ -77,7 +77,7 @@ topSections:
           - pb-16
     actions:
       - type: Button
-        label: Explore Our Ecotours
+        label: Explore Our EcoTours
         altText: View our ecotour offerings
         url: /ecotours
         showIcon: false
@@ -115,7 +115,7 @@ topSections:
     media:
       type: ImageBlock
       url: /images/pages/home/about-us-banner-opt.webp
-      altText: Cloud Mountain Ecotours and Nature Education
+      altText: Cloud Mountain EcoTours and Nature Education
     badge:
       type: Badge
       label: About Us
@@ -136,7 +136,7 @@ styles:
     textAlign: center
 
 seo:
-  metaTitle: Blog - Cloud Mountain Ecotours
+  metaTitle: Blog - Cloud Mountain EcoTours
   metaDescription: >-
     Read inspiring stories, travel insights, and eco-adventure experiences from
     the Yunnan highlands. Discover the beauty of sustainable travel.

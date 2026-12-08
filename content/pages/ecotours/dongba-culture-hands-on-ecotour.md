@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: Dongba Culture Hands-On Ecotour
+title: Dongba Culture Hands-On EcoTour
 touristType:
   - Cultural tourists
   - Art and craft enthusiasts
@@ -547,7 +547,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right

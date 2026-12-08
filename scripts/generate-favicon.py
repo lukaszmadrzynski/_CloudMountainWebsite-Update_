@@ -56,7 +56,7 @@ for size, name in [(192, "android-chrome-192x192.png"), (512, "android-chrome-51
 
 # PWA manifest
 manifest = {
-    "name": "Cloud Mountain Ecotours",
+    "name": "Cloud Mountain EcoTours",
     "short_name": "Cloud Mountain",
     "description": "Sustainable eco-tours in Lijiang and Shangri-La, Yunnan, China.",
     "start_url": "/",

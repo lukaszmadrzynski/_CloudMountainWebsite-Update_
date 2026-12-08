@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: Taste of Tea & Horse Road Ecotour
+title: Taste of Tea & Horse Road EcoTour
 touristType:
   - Food lovers
   - Cultural tourists
@@ -555,7 +555,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right

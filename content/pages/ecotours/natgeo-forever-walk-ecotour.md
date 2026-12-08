@@ -1,6 +1,6 @@
 ---
 type: PageLayout
-title: NatGeo's Forever Walk Ecotour
+title: NatGeo's Forever Walk EcoTour
 touristType:
   - Hikers
   - Nature tourists
@@ -629,7 +629,7 @@ sections:
         iconPosition: right
         style: primary
       - type: Button
-        label: Check Other Ecotours
+        label: Check Other EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right

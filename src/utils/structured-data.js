@@ -469,6 +469,10 @@ function breadcrumbNode(page) {
             label = page.breadcrumbLabel;
         }
 
+        // The brand word is "EcoTour" (capital T). The slugs are lower-case, so
+        // a slug-derived crumb needs the same correction the copy gets.
+        label = label.replace(/\bEcotour(s?)\b/g, 'EcoTour$1');
+
         items.push({
             '@type': 'ListItem',
             position: i + 2,
