@@ -653,7 +653,7 @@ sections:
       - type: Button
         label: All Partnership Options
         altText: See all Cloud Mountain partnership options
-        url: /partner-with-us
+        url: /partner
         style: secondary
         showIcon: false
         elementId: ''

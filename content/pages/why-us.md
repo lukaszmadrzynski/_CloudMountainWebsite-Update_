@@ -707,7 +707,7 @@ sections:
       - type: Button
         label: Partner with Us
         altText: ''
-        url: /partner-with-us
+        url: /partner
         showIcon: false
         icon: arrowRight
         iconPosition: right

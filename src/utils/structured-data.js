@@ -297,7 +297,7 @@ function businessNode(site, page) {
     // The count and the average are DERIVED from the review list the page
     // renders, so the markup can never drift from the visible content. Before
     // this, the rating claimed 19 reviews on 20 of 23 pages - including
-    // /book/, /contact-us/, /ecotours/, /partner-with-us/ and /why-us/, which
+    // /book/, /contact-us/, /ecotours/, /partner/ and /why-us/, which
     // show no reviews at all - while every page actually displayed the same 11
     // reviews. A rating on a page that displays none is exactly the kind of
     // thing that earns a structured-data manual action.
@@ -456,13 +456,12 @@ function breadcrumbNode(page) {
             .join(' ');
         let item = SITE_URL + acc + '/';
 
-        // The partner subpages live under /partner/<type>/, but /partner/ is
-        // not a page - it 404s. A breadcrumb that points at a 404 is a broken
-        // link in the markup, so the first segment is mapped onto the real
-        // hub page instead.
+        // The partner subpages live under /partner/<type>/ and the hub
+        // page itself is /partner/. The label is set by hand because the
+        // slug-derived "Partner" reads worse than the page title.
         if (i === 0 && seg === 'partner') {
             label = 'Partner With Us';
-            item = SITE_URL + '/partner-with-us/';
+            item = SITE_URL + '/partner/';
         }
         // A page may name its own last crumb ("Travel Agency Partnership"
         // reads better than the slug-derived "Travel Agencies").

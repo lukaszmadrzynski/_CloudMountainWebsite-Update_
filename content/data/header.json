@@ -35,7 +35,7 @@
         {
             "label": "Partner With Us",
             "altText": "Partner With Us",
-            "url": "/partner-with-us",
+            "url": "/partner",
             "icon": "arrowRight",
             "iconPosition": "right",
             "style": "secondary",

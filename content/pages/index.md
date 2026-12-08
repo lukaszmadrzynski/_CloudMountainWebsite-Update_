@@ -25,7 +25,7 @@ sections:
         style: primary
       - type: Button
         label: Partner With Us
-        url: /partner-with-us
+        url: /partner
         icon: arrowRight
         iconPosition: right
         style: secondary
@@ -369,7 +369,7 @@ sections:
       - type: Button
         label: Partner With Us
         altText: ''
-        url: /partner-with-us
+        url: /partner
         showIcon: false
         icon: arrowRight
         iconPosition: right

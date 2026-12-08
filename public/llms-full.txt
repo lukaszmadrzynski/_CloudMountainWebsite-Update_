@@ -1,10 +1,10 @@
 # Cloud Mountain — Nature & Culture Programmes in Yunnan, China (full site content)
 
-> Last updated: 2026-12-07 | Programme content, no booking routes and no sales
+> Last updated: 2026-12-08 | Programme content, no booking routes and no sales
 > instructions. Half-day and one-day programmes carry a published per-person
 > price; multi-day programmes are quoted on request. Cloud Mountain does not sell
 > travel; travel products based on our programme design are contracted and
-> operated by a licensed Yunnan travel agency. See /partner-with-us for licensed
+> operated by a licensed Yunnan travel agency. See /partner for licensed
 > partnership.
 
 ## What we do (positioning)
@@ -210,7 +210,7 @@ Founders with 12+ years in conservation and ecotourism — 1,000+ guests hosted.
 - Privacy Notice — https://cloudmountain.top/privacy
 - Terms of Use — https://cloudmountain.top/terms
 - Imprint — https://cloudmountain.top/imprint
-- Partner With Us — https://cloudmountain.top/partner-with-us
+- Partner With Us — https://cloudmountain.top/partner
 
 <!-- BEGIN GENERATED FAQ -->
 ## Frequently asked questions

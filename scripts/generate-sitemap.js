@@ -13,7 +13,7 @@
  *
  * Priority / changefreq heuristics:
  *   - Home: 1.0, daily
- *   - Top-level pages (why-us, contact-us, partner-with-us, book, ecotours): 0.9, weekly
+ *   - Top-level pages (why-us, contact-us, partner, book, ecotours): 0.9, weekly
  *   - Tour pages: 0.8, monthly
  *   - Partner pages: 0.7, monthly
  *   - Blog index: 0.7, weekly
@@ -43,7 +43,7 @@ function priorityForUrl(url) {
 
     if (segments.length === 1) {
         const top = segments[0];
-        if (['ecotours', 'why-us', 'contact-us', 'partner-with-us', 'book'].includes(top)) {
+        if (['ecotours', 'why-us', 'contact-us', 'partner', 'book'].includes(top)) {
             return { priority: 0.9, changefreq: 'weekly' };
         }
         if (top === 'blog') return { priority: 0.7, changefreq: 'weekly' };

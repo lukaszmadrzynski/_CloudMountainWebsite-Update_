@@ -684,7 +684,10 @@ sections:
           - pb-12
           - pl-3
           - pr-3
-slug: /partner-with-us
+# The file keeps its old name on purpose: the page URL is /partner/,
+# shortened from /partner-with-us/ on 2026-12-08. The old URL 301s
+# to the new one (see public/_redirects).
+slug: /partner
 isDraft: false
 partnerService:
   name: Yunnan Partnership Programmes

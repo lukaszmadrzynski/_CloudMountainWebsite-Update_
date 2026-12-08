@@ -56,7 +56,7 @@ bottomSections:
       - type: Button
         label: Partner With Us
         altText: Learn about partnership opportunities
-        url: /partner-with-us
+        url: /partner
         showIcon: false
         icon: arrowRight
         iconPosition: right
