@@ -246,6 +246,176 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+
+  - type: FeaturedItemsSection
+    title:
+      type: TitleBlock
+      text: Our Popular EcoTours
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+          padding:
+            - pt-6
+            - pb-6
+    subtitle: ''
+    items:
+      - type: EcotourCard
+        title: Naxi Heritage Walk
+        tagline: Half-Day | Cultural Heritage Walk
+        subtitle: from $48 per person
+        text: >-
+          Wander through a UNESCO World Heritage Site where ancient Naxi culture comes alive. Discover hidden courtyards, bustling markets, and panoramic mountain views on this immersive half-day journey.
+        image:
+          type: ImageBlock
+          url: /images/tours/lijiang-old-town/card.webp
+          altText: Naxi Heritage Walk EcoTour Lijiang - Cloud Mountain
+          elementId: ''
+          styles:
+            self:
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: Learn More
+            altText: ''
+            url: /lijiang-old-town-ecotour/
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        colors: bg-neutralAlt-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
+        title: 'Hidden Jade Dragon'
+        tagline: One Day | Off-the-beaten-path
+        subtitle: from $192 per person
+        text: >
+          Leave the tourist trails behind! Join a nature conservation patrol through sacred mountains, visit hidden villages, and share a traditional meal with local Yi minority family on this off-the-beaten-path adventure.
+
+        image:
+          type: ImageBlock
+          url: /images/tours/hidden-jade-dragon/card.webp
+          altText: Hidden Jade Dragon EcoTour Lijiang - Off the Beaten Path Adventure
+          elementId: ''
+          styles:
+            self:
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: Learn More
+            altText: ''
+            url: /hidden-jade-dragon-ecotour
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        colors: bg-neutralAlt-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+            margin:
+              - ml-1
+              - mr-1
+      - type: EcotourCard
+        title: Yunnan Himalaya Foothills
+        tagline: Eight Days | Deep North Expedition
+        subtitle: Price on request
+        text: >-
+          Climb deeper into the Himalayan Plateau. Follow the source waters of the mighty Mekong and Yangtze rivers past Naxi, Yi and Lisu villages and rare ecosystems to the sacred Tibetan Mount Kawagebo.
+        image:
+          type: ImageBlock
+          url: /images/tours/himalaya-foothills/card.webp
+          altText: Meili Snow Mountain, the snow-capped range at dawn
+          elementId: ''
+          styles:
+            self:
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: Learn More
+            altText: ''
+            url: /yunnan-himalaya-foothills-ecotour
+            showIcon: false
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            elementId: ''
+        colors: bg-neutralAlt-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            flexDirection: col
+            justifyContent: center
+            textAlign: left
+            margin:
+              - ml-1
+              - mr-1
+    actions:
+      - type: Button
+        label: View All EcoTours
+        altText: ''
+        url: /ecotours
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+        elementId: ''
+    elementId: ''
+    variant: three-col-grid
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pb-4
+          - pt-6
+          - pl-2
+          - pr-2
+        justifyContent: center
+        margin:
+          - mt-0
+      subtitle:
+        textAlign: center
+        fontWeight: 700
+
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
   - type: GenericSection
     title:
       type: TitleBlock
