@@ -15,7 +15,7 @@ sections:
         self:
           textAlign: center
     subtitle: ''
-    text: "<div style=\"text-align: center\">Tell us the dates, group size and interests you have in mind. We will reply within 24 hours with an itinerary built around how you travel, and connect you with the licensed travel agency that contracts, invoices and insures your trip. Prices and booking terms are set by that agency and confirmed in your travel contract.</div>\n\n"
+    text: "<div style=\"text-align: center\">Tell us the dates, group size and interests you have in mind. We will reply within 24 hours!</div>\n\n"
     actions: []
     media:
       type: ImageBlock
@@ -46,7 +46,7 @@ sections:
         self:
           textAlign: center
     subtitle: ''
-    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We collect your name, email address, phone number and the trip details you share with us, and we pass them to the licensed travel agency that contracts with you. We do not sell your data. Full details in our Privacy Notice.</span>'
+    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We collect your name, email address, phone number and the trip details you share with us, and where applicable, we pass them to our partnered licensed travel agency that contracts with you. We do not sell your data. Full details in our Privacy Notice.</span>'
     actions: []
     media:
       type: ImageBlock
