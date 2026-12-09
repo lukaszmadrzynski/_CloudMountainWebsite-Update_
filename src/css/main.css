@@ -205,12 +205,12 @@ body {
     .sb-component-link-secondary {
         @apply text-current hover:text-primary;
     }
-    /* The page you are on. The nav link keeps the green it shows on hover
-       and gains an underline, so the current page is obvious at a glance.
-       Two classes so this wins over .sb-component-link-secondary and the
-       .text-* utilities regardless of the order Tailwind emits them in. */
+    /* The page you are on. The nav link keeps the green it shows on hover,
+       so the current page is obvious at a glance. Two classes so this wins
+       over .sb-component-link-secondary and the .text-* utilities
+       regardless of the order Tailwind emits them in. */
     .sb-component-link.sb-component-link-active {
-        @apply text-primary underline;
+        @apply text-primary;
     }
 
     /* Form controls */
