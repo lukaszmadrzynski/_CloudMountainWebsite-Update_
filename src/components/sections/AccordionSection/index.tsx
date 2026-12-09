@@ -11,12 +11,13 @@ interface AccordionItem {
 
 export default function AccordionSection(props) {
     const { elementId, colors, backgroundImage, badge, title, subtitle, items = [], styles = {}, enableAnnotations, expandAll = false } = props;
-    // `expandAll: true` renders the questions and answers into the static HTML
-    // instead of hiding them behind the "Show all Questions" button. The
-    // programme pages keep the collapsed behaviour (the default); the partner
-    // pages turn it on because a crawler that does not run JavaScript would
-    // otherwise never see a single answer, while the FAQPage JSON-LD would
-    // still claim them.
+    // The questions and answers are ALWAYS rendered into the HTML - they are
+    // not behind the "Show all Questions" button - so the exported HTML
+    // carries the whole FAQ for crawlers, AI ingesters and readers without
+    // JavaScript. The container is collapsed visually until the visitor
+    // clicks, so the page looks the same as it always did.
+    // `expandAll: true` additionally opens every answer and drops the
+    // button; the programme pages keep the collapsed look.
     const [showQuestions, setShowQuestions] = React.useState(expandAll);
     // With `expandAll`, every answer is open too - the questions are on the page
     // as real, readable text, not a list of closed accordion headers.
@@ -70,7 +71,12 @@ export default function AccordionSection(props) {
                     </div>
                 )}
                 
-                {/* Questions List - hidden until Show All is clicked */}
+                {/* Questions List - the questions and the answers are always in
+                    the DOM, so the exported HTML carries the full FAQ for
+                    crawlers, AI ingesters and readers without JavaScript. The
+                    container stays collapsed (zero height, zero opacity) until
+                    the visitor clicks "Show all Questions", so the page looks
+                    exactly as it did before. */}
                 <div
                     className={classNames(
                         'space-y-3 transition-all duration-800 ease-in-out',
@@ -78,34 +84,30 @@ export default function AccordionSection(props) {
                     )}
                     style={{ transitionDuration: '800ms' }}
                 >
-                    {showQuestions && (
-                        <>
-                            {/* Collapse Button - not shown on an always-open FAQ */}
-                            {!expandAll && (
-                            <div className="mb-6 w-full flex justify-center">
-                                <button
-                                    onClick={() => {
-                                        setShowQuestions(false);
-                                        setExpandedItems(new Set());
-                                    }}
-                                    className="flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary text-primary hover:bg-primary/10 transition-all duration-300 font-medium"
-                                >
-                                    <span>Hide Questions</span>
-                                </button>
-                            </div>
-                            )}
-                            
-                            {items.map((item: AccordionItem, index: number) => (
-                                <AccordionItemComponent
-                                    key={index}
-                                    question={item.question}
-                                    answer={item.answer}
-                                    isExpanded={expandedItems.has(index)}
-                                    onToggle={() => toggleItem(index)}
-                                />
-                            ))}
-                        </>
+                    {/* Collapse Button - not shown on an always-open FAQ */}
+                    {!expandAll && showQuestions && (
+                        <div className="mb-6 w-full flex justify-center">
+                            <button
+                                onClick={() => {
+                                    setShowQuestions(false);
+                                    setExpandedItems(new Set());
+                                }}
+                                className="flex items-center gap-2 px-6 py-2 rounded-full border-2 border-primary text-primary hover:bg-primary/10 transition-all duration-300 font-medium"
+                            >
+                                <span>Hide Questions</span>
+                            </button>
+                        </div>
                     )}
+
+                    {items.map((item: AccordionItem, index: number) => (
+                        <AccordionItemComponent
+                            key={index}
+                            question={item.question}
+                            answer={item.answer}
+                            isExpanded={expandedItems.has(index)}
+                            onToggle={() => toggleItem(index)}
+                        />
+                    ))}
                 </div>
             </div>
         </Section>
