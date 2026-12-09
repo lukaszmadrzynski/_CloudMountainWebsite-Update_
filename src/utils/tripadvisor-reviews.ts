@@ -22,8 +22,11 @@
  * the attraction's review tab). 17 of them are published here verbatim,
  * newest first - ONE PER REVIEWER, so the same person never appears twice
  * (Rapheephan R wrote 3 reviews and Oguz wrote 2; the strongest of each is
- * kept). The page states the difference plainly: "Showing 17 of 20 reviews
- * on TripAdvisor".
+ * kept). Every one of the 20 is a 5-star review, so nothing less flattering
+ * is being held back: the page points at the other three with a link, "Read
+ * all 20 reviews on TripAdvisor". The structured data still states the
+ * difference plainly - reviewCount 17, "17 of 20 reviews shown on this
+ * page" - because Google requires the count to match the visible reviews.
  *
  * Adding a review: copy an entry, set `rating` (1-5), and add the avatar
  * image to public/images/shared/reviews/. The star bubbles are drawn from the

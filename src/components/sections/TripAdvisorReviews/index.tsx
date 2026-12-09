@@ -348,12 +348,25 @@ export default function TripAdvisorReviews({ badge }) {
                 </a>
             </div>
 
-            {/* How many of TripAdvisor's reviews are shown here. Stating it
-                keeps the visible page and the structured data in agreement. */}
+            {/* How many of TripAdvisor's reviews are shown here. The number is
+                stated so the visible page and the structured data agree. When
+                not all of them are here, the sentence is a link to the rest on
+                TripAdvisor: every one of the 20 is a 5-star review, so the
+                click is worth making, and "17 of 20" would only raise a
+                question the reader cannot answer. */}
             <p className="text-center text-xs md:text-sm text-gray-500 mt-2 mb-0">
-                {TRIPADVISOR_REVIEW_COUNT === TRIPADVISOR_TOTAL
-                    ? `All ${TRIPADVISOR_TOTAL} reviews on TripAdvisor`
-                    : `Showing ${TRIPADVISOR_REVIEW_COUNT} of ${TRIPADVISOR_TOTAL} reviews on TripAdvisor`}
+                {TRIPADVISOR_REVIEW_COUNT === TRIPADVISOR_TOTAL ? (
+                    `All ${TRIPADVISOR_TOTAL} reviews on TripAdvisor`
+                ) : (
+                    <a
+                        href={TRIPADVISOR_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                    >
+                        {`Read all ${TRIPADVISOR_TOTAL} reviews on TripAdvisor`}
+                    </a>
+                )}
             </p>
 
             {/* Carousel Container with Arrows */}
