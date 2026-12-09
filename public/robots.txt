@@ -74,5 +74,10 @@ Allow: /
 # Sitemap
 Sitemap: https://cloudmountain.top/sitemap.xml
 
-# AI discovery / markdown-for-agents hints (non-standard but increasingly parsed)
-# See https://llmstxt.org
+# AI discovery / markdown-for-agents hints
+# The llms.txt proposal (llmstxt.org) asks for the pointer in the page head:
+# every page carries <link rel="alternate" type="text/markdown"> and
+# <link rel="describedby"> to the two files below. This line is the extra
+# that some crawlers and plugins read instead. Google ignores directives it
+# does not know, so it costs nothing.
+Llms-txt: https://cloudmountain.top/llms.txt

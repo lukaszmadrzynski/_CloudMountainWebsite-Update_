@@ -4,6 +4,12 @@
 > one-day programmes carry a published per-person price; multi-day programmes are
 > quoted on request. See /partner for licensed partnership.
 
+## Machine-readable files
+
+- [llms-full.txt](https://cloudmountain.top/llms-full.txt): the whole site as markdown, including all 129 published programme FAQ answers.
+- [sitemap.xml](https://cloudmountain.top/sitemap.xml): every indexable page, with the sitemap priority.
+- [robots.txt](https://cloudmountain.top/robots.txt): the crawl rules, including which AI crawlers are welcome.
+
 ## Who we are
 
 Cloud Mountain is Lijiang Cloud Mountain Education Consulting Co., Ltd. (USCC

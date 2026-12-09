@@ -53,6 +53,11 @@ export default function DefaultBaseLayout(props) {
                         return <meta key={metaTag.property} name={metaTag.property} content={metaTag.content} />;
                     })}
                     <link rel="canonical" href={canonicalUrl} />
+                    {/* llms.txt discovery (llmstxt.org): "alternate" points at
+                        the markdown version of the site, "describedby" at the
+                        llms.txt file that covers this page. */}
+                    <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Cloud Mountain in Markdown - the whole site for AI assistants" />
+                    <link rel="describedby" href="/llms.txt" type="text/plain" title="llms.txt - the machine-readable index of this site" />
                     <meta name="viewport" content="width=device-width, initial-scale=1" />
                     {site.favicon && <link rel="icon" href={site.favicon} />}
                     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
