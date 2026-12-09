@@ -14,7 +14,7 @@ export default function Action(props) {
     const type = props.__metadata?.modelName;
     
     // Auto-detect booking buttons and use primary style
-    const isBookingButton = url && url.includes('/book');
+    const isBookingButton = url && url.includes('/plan');
     const effectiveStyle = isBookingButton ? 'primary' : style;
     const showCalendarIcon = isBookingButton && showIcon !== false;
     

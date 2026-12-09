@@ -79,7 +79,7 @@ export default function SimplifiedPricingSection(props: SimplifiedPricingSection
                     {plans.map((plan, index) => (
                         <a
                             key={index}
-                            href={plan.url || `/book?tour=Shangri-La+Monkey+Trip&group=${encodeURIComponent(plan.people)}`}
+                            href={plan.url || `/plan?tour=Shangri-La+Monkey+Trip&group=${encodeURIComponent(plan.people)}`}
                             className={classNames(
                                 'group',
                                 'bg-white rounded-2xl p-8',

@@ -31,7 +31,7 @@ sections:
   actions:
   - type: Button
     label: Plan This Trip
-    url: /book?tour=Yunnan+Himalaya+Foothills
+    url: /plan?tour=Yunnan+Himalaya+Foothills
     icon: arrowRight
     iconPosition: right
     style: primary
@@ -611,7 +611,7 @@ sections:
     text: "**An 8-day expedition from Lijiang into the north-west Yunnan highlands — Meili Snow Mountain, Kawagebo sunrise, Tiger Leaping Gorge and the Weixi snub-nosed monkey habitat.** Lead Coordinator, Local Guides, All Accommodation (3-4 star hotels and traditional guesthouses), All Meals (B/L/D), Private Transportation, All Entrance Fees, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
     notIncluded: International Flights to/from Lijiang, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup: Lijiang Sanyi Airport (LJG), Train Station or anywhere else in Lijiang Valley | Return: 9 PM at Lijiang Sanyi Airport'
-  bookingUrl: /book?tour=Yunnan+Himalaya+Foothills
+  bookingUrl: /plan?tour=Yunnan+Himalaya+Foothills
   colors: bg-neutral-fg-dark
   styles:
     self:
@@ -707,7 +707,7 @@ sections:
   actions:
   - type: Button
     label: Plan This Trip!
-    url: /book?tour=Yunnan+Himalaya+Foothills
+    url: /plan?tour=Yunnan+Himalaya+Foothills
     icon: arrowRight
     iconPosition: right
     style: primary

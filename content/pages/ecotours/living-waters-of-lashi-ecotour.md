@@ -29,7 +29,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Living+Waters+of+Lashi
+        url: /plan?tour=Living+Waters+of+Lashi
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -356,7 +356,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Entrance Fees to Lashi Wetland Park & Bird Museum, Binoculars and Bird Field Cards. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Living+Waters+of+Lashi
+    bookingUrl: /plan?tour=Living+Waters+of+Lashi
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -460,7 +460,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Living+Waters+of+Lashi
+        url: /plan?tour=Living+Waters+of+Lashi
         icon: arrowRight
         iconPosition: right
         style: primary

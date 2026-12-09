@@ -29,7 +29,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Lijiang+Heritage+In-Depth
+        url: /plan?tour=Lijiang+Heritage+In-Depth
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -555,7 +555,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Dongba Heritage Experts, Entrance Fees (Heritage Museum, Black Dragon Pond Park, Mu Palace), Dongba Workshop Materials, Crossing-Bridge Noodles Lunch, Lijiang Specialty Dinner, Naxi Ancient Music Performance. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 9:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Lijiang+Heritage+In-Depth
+    bookingUrl: /plan?tour=Lijiang+Heritage+In-Depth
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -656,7 +656,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Lijiang+Heritage+In-Depth
+        url: /plan?tour=Lijiang+Heritage+In-Depth
         icon: arrowRight
         iconPosition: right
         style: primary

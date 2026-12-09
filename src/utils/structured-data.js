@@ -297,7 +297,7 @@ function businessNode(site, page) {
     // The count and the average are DERIVED from the review list the page
     // renders, so the markup can never drift from the visible content. Before
     // this, the rating claimed 19 reviews on 20 of 23 pages - including
-    // /book/, /contact-us/, /ecotours/, /partner/ and /why-us/, which
+    // /plan/, /contact-us/, /ecotours/, /partner/ and /why-us/, which
     // show no reviews at all - while every page actually displayed the same 11
     // reviews. A rating on a page that displays none is exactly the kind of
     // thing that earns a structured-data manual action.
@@ -616,7 +616,7 @@ function extractPricing(page) {
     return {
         lowestPrice: Math.min(...prices),
         currency: 'USD',
-        bookingUrl: absoluteUrl(sec.bookingUrl || sec.plans[sec.plans.length - 1]?.url || '/book'),
+        bookingUrl: absoluteUrl(sec.bookingUrl || sec.plans[sec.plans.length - 1]?.url || '/plan'),
         plans: sec.plans.map(p => ({
             people: p.people,
             price: p.price,

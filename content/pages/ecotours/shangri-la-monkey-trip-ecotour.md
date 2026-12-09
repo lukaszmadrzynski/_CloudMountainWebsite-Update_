@@ -23,7 +23,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Shangri-La+Monkey+Trip
+        url: /plan?tour=Shangri-La+Monkey+Trip
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -511,7 +511,7 @@ sections:
       text: "**A 2-day programme from Lijiang into the Shangri-La highlands — the Lashi Wetlands, the Yangtze River villages, and Baima Snow Mountain Nature Reserve with its Yunnan snub-nosed monkeys.** English-Speaking Coordinator/Guide, Local Guides, Entrance Tickets to the National Park, Traditional Local Food (Breakfasts, Lunches, Dinners), Comfortable Accommodation, Private Transportation, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Coordinators/Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 9:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Shangri-La+Monkey+Trip
+    bookingUrl: /plan?tour=Shangri-La+Monkey+Trip
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -612,7 +612,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Shangri-La+Monkey+Trip
+        url: /plan?tour=Shangri-La+Monkey+Trip
         icon: arrowRight
         iconPosition: right
         style: primary

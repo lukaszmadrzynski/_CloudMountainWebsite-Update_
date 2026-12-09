@@ -22,3 +22,7 @@
 # 2026-12-08: the Partner hub URL was shortened to /partner/
 /partner-with-us /partner 301
 /partner-with-us/ /partner/ 301
+
+# 2026-12-09: the booking page URL changed from /book/ to /plan/
+/book /plan 301
+/book/ /plan/ 301

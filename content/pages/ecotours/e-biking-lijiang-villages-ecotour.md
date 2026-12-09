@@ -28,7 +28,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=E-Biking+Lijiang+Villages
+        url: /plan?tour=E-Biking+Lijiang+Villages
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -530,7 +530,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. E-Bike and Helmet, Gongfu Tea Ceremony, Green Bean Ice Creams. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=E-Biking+Lijiang+Villages
+    bookingUrl: /plan?tour=E-Biking+Lijiang+Villages
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -631,7 +631,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=E-Biking+Lijiang+Villages
+        url: /plan?tour=E-Biking+Lijiang+Villages
         icon: arrowRight
         iconPosition: right
         style: primary

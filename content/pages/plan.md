@@ -2,6 +2,10 @@
 type: PageLayout
 title: Plan your Yunnan programme
 sections:
+  - type: EcotoursHeroSection
+    media:
+      url: /images/pages/ecotours-listing/HERO-Ecotours.webp
+      altText: Explore the stunning landscapes of Yunnan with Cloud Mountain EcoTours. From alpine wetlands to ancient forests, authentic nature experiences await.
   - type: GenericSection
     title:
       type: TitleBlock
@@ -289,7 +293,7 @@ sections:
           - pb-12
           - pl-3
           - pr-3
-slug: /book
+slug: /plan
 isDraft: false
 seo:
   type: Seo

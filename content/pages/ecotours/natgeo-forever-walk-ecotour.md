@@ -23,7 +23,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Forever+Walk+Adventure
+        url: /plan?tour=Forever+Walk+Adventure
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -523,7 +523,7 @@ sections:
       text: "**A 3-day high-altitude trek through the Yulong Snow Mountain range — Wenhai wetland, Jade Dragon alpine meadows and Runangu village.** English-Speaking Coordinator/Guide, Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Accommodation (2 Nights), Private Transportation, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
       notIncluded: Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Coordinators/Guides
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Forever+Walk+Adventure
+    bookingUrl: /plan?tour=Forever+Walk+Adventure
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -624,7 +624,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Forever+Walk+Adventure
+        url: /plan?tour=Forever+Walk+Adventure
         icon: arrowRight
         iconPosition: right
         style: primary

@@ -23,7 +23,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Lijiang+Heavenly+Valley
+        url: /plan?tour=Lijiang+Heavenly+Valley
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -423,7 +423,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Guide, Traditional Local Lunch and Dinner, Private Transportation, Entrance Tickets, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Lijiang+Heavenly+Valley
+    bookingUrl: /plan?tour=Lijiang+Heavenly+Valley
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -521,7 +521,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Lijiang+Heavenly+Valley
+        url: /plan?tour=Lijiang+Heavenly+Valley
         icon: arrowRight
         iconPosition: right
         style: primary

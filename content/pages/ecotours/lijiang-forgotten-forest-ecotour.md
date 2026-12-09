@@ -27,7 +27,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Lijiang+Forgotten+Forest+Adventure
+        url: /plan?tour=Lijiang+Forgotten+Forest+Adventure
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -499,7 +499,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Transfer to the Park Entrance, Traditional Local Hiking Snacks, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide.'
       meetingPoint: 'Morning: 8:00 AM pickup | Afternoon: 2:00 PM pickup - Your Lijiang hotel or preferred location.'
-    bookingUrl: /book?tour=Lijiang+Forgotten+Forest+Adventure
+    bookingUrl: /plan?tour=Lijiang+Forgotten+Forest+Adventure
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -603,7 +603,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Lijiang+Forgotten+Forest+Adventure
+        url: /plan?tour=Lijiang+Forgotten+Forest+Adventure
         icon: arrowRight
         iconPosition: right
         style: primary

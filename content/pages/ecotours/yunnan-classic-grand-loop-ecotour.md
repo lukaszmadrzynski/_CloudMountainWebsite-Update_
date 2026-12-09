@@ -31,7 +31,7 @@ sections:
   actions:
   - type: Button
     label: Plan This Trip
-    url: /book?tour=Yunnan+Four+Kingdoms
+    url: /plan?tour=Yunnan+Four+Kingdoms
     icon: arrowRight
     iconPosition: right
     style: primary
@@ -525,7 +525,7 @@ sections:
     text: "**A 7-day cultural loop through the Dian, Nanzhao, Mi and Tibetan cultures — Kunming, Dali, Lijiang and Shangri-La.** Lead Coordinator, Local Guides/Instructors, All Accommodation (3-4 star hotels and guesthouses), All Meals (B/L/D), All Activity/Workshop Fees, Private Transportation + High-Speed Train Tickets, All Entrance Fees, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
     notIncluded: Flights to/from Kunming, Personal Expenses, Voluntary Gratuities
     meetingPoint: 'Pickup at Kunming Changshui Airport, Train Station or Hotel | Return: Send-off to Kunming Airport, Train Station or any other location within Kunming.'
-  bookingUrl: /book?tour=Yunnan+Four+Kingdoms
+  bookingUrl: /plan?tour=Yunnan+Four+Kingdoms
   colors: bg-neutral-fg-dark
   styles:
     self:
@@ -630,7 +630,7 @@ sections:
   actions:
   - type: Button
     label: Plan This Trip!
-    url: /book?tour=Yunnan+Four+Kingdoms
+    url: /plan?tour=Yunnan+Four+Kingdoms
     icon: arrowRight
     iconPosition: right
     style: primary

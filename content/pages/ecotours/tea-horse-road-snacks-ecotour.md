@@ -29,7 +29,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Tea+%26+Horse+Road+Snacks
+        url: /plan?tour=Tea+%26+Horse+Road+Snacks
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -446,7 +446,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Caravaneer Guide, Entrance Fees to Tea & Horse Road Museum, Traditional Roasted Tea Ceremony, Food Tastings. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Tea+%26+Horse+Road+Snacks
+    bookingUrl: /plan?tour=Tea+%26+Horse+Road+Snacks
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -550,7 +550,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Tea+%26+Horse+Road+Snacks
+        url: /plan?tour=Tea+%26+Horse+Road+Snacks
         icon: arrowRight
         iconPosition: right
         style: primary

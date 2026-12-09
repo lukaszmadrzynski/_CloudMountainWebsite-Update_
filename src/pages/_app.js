@@ -18,7 +18,7 @@ const roboto_slab = Roboto_Slab({
 // Cloudflare Turnstile note: the script is NOT loaded globally here. Each form
 // loads its own copy via per-form <Script onLoad> in FormBlock (see
 // src/components/blocks/FormBlock/index.tsx). This used to be a single global
-// loader, but it had a timing race where on some pages (e.g. /book) the form's
+// loader, but it had a timing race where on some pages (e.g. /plan) the form's
 // render() call fired before the global script finished loading. Per-form load
 // fires onLoad exactly when each form's widget is ready to render. The widget
 // only renders when NEXT_PUBLIC_TURNSTILE_SITE_KEY is set in the env.
@@ -48,7 +48,7 @@ export default function MyApp({ Component, pageProps }) {
       />
       {/* Cloudflare Turnstile - bot protection on the contact/booking forms.
           Loaded per-form by FormBlock (<Script onLoad>). Previously this was a
-          single global script here, but on some pages (e.g. /book) the global
+          single global script here, but on some pages (e.g. /plan) the global
           load had timing issues where FormBlock's render() raced with the
           script's injection. Per-form load with onLoad callback is more
           reliable because the widget renders immediately when its own form

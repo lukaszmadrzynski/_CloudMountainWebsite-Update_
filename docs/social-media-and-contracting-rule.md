@@ -77,7 +77,7 @@ moments, Xiaohongshu, and the group chats — and check:
       price on a post is still a price.
 - [ ] **No booking CTA**: "Book now", "How to book", "Ask for dates",
       "Available now", "DM me to book", "Limited spots", "Booking open".
-- [ ] **No booking link** — not `/book`, not a mail-to with a price request,
+- [ ] **No booking link** — not `/plan`, not a mail-to with a price request,
       not a WhatsApp "let me quote you" offer.
 - [ ] **No guide-service claim** that implies we dispatch guides. Say "our
       programme", "the local specialists we work with", "in cooperation with
@@ -142,7 +142,7 @@ Switch to **Variant B** and update in this order:
 3. The cancellation FAQ answer on every itinerary page: *"set by the licensed
    travel agency that contracts with you"* becomes the agency's own published
    terms, quoted from the contract.
-4. `/book/`: the intro paragraph and the privacy line name the agency.
+4. `/plan/`: the intro paragraph and the privacy line name the agency.
 5. JSON-LD: the business node becomes `["TravelAgency", "LocalBusiness",
    "TouristInformationCenter"]` with `travelAgencyPermit: "L-YN-XXXXXX"`, and
    the permit number is displayed on the homepage (art. 48).
@@ -164,7 +164,7 @@ Switch to **Variant B** and update in this order:
 
 Changed on **2026-11-15** — the company-scope statement now lives **only in
 `/terms/`**. The per-page "Travel arrangements in Yunnan, China" block was
-removed from all 15 itinerary pages and from `/book/`, and the "Who We Are"
+removed from all 15 itinerary pages and from `/plan/`, and the "Who We Are"
 block was removed from `/why-us/`. Do not restore them.
 
 - `/privacy/` — what we collect, who we share it with, retention, rights
@@ -179,7 +179,7 @@ block was removed from `/why-us/`. Do not restore them.
   registered address moved to `/imprint/` on 2026-11-19. **The footer is what
   makes a Terms-only disclosure reachable** — it must never be removed.
 - The **three** places that still name the agency on the pages themselves:
-  the cancellation FAQ answer, the `included.text` line, and the `/book/` intro
+  the cancellation FAQ answer, the `included.text` line, and the `/plan/` intro
   + privacy line.
 - Changed on **2026-11-19** — the pricing subtitle was reduced to *"Price on
   request"* on all 15 itinerary pages; the agency clause was removed from it.

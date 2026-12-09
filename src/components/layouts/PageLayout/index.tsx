@@ -39,7 +39,7 @@ export default function PageLayout(props) {
 
         stickyBookingBarData = {
             price: numbers.length > 0 ? `$${Math.min(...numbers)}` : 'Price on request',
-            bookingUrl: pricingSection.bookingUrl || '/book',
+            bookingUrl: pricingSection.bookingUrl || '/plan',
             tourTitle: (page.title || '').replace(/\s*Ecotour\s*/gi, '').trim()
         };
     }

@@ -27,7 +27,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Hidden+Jade+Dragon+Adventure
+        url: /plan?tour=Hidden+Jade+Dragon+Adventure
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -343,7 +343,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Conservation Guides from Naxi and Yi Villages, Home-Cooked Lunch in Yi Village, Restaurant Dinner in Baisha, Private Transportation, Traditional Hiking Snacks. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Hidden+Jade+Dragon+Adventure
+    bookingUrl: /plan?tour=Hidden+Jade+Dragon+Adventure
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -444,7 +444,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Hidden+Jade+Dragon+Adventure
+        url: /plan?tour=Hidden+Jade+Dragon+Adventure
         icon: arrowRight
         iconPosition: right
         style: primary

@@ -23,7 +23,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Wild+Heart+of+Laojun
+        url: /plan?tour=Wild+Heart+of+Laojun
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -511,7 +511,7 @@ sections:
       text: "**A 2-day wilderness programme through the Laojun Mountains — Laojun forest reserve, the First Bend of the Yangtze, and Naxi, Bai, Pumi and Lisu villages.** English-Speaking Coordinator/Guide, Local Guides, Traditional Local Food (Breakfasts, Lunches, Dinners), Comfortable Accommodation in Lisu minority Guesthouse, Private Transportation, Outdoor Insurance. Cloud Mountain designs and delivers the programme. For the full tour package, all payments and contracting go through our contracting travel agency, which issues your travel contract, invoice and travel insurance. Your booking is your own party — you will never be joined with strangers. **Request a full quotation.**"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Coordinators/Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
-    bookingUrl: /book?tour=Wild+Heart+of+Laojun
+    bookingUrl: /plan?tour=Wild+Heart+of+Laojun
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -612,7 +612,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Wild+Heart+of+Laojun
+        url: /plan?tour=Wild+Heart+of+Laojun
         icon: arrowRight
         iconPosition: right
         style: primary

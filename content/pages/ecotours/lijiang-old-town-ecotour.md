@@ -27,7 +27,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip
-        url: /book?tour=Naxi+Heritage+Walking+Tour
+        url: /plan?tour=Naxi+Heritage+Walking+Tour
         icon: arrowRight
         iconPosition: right
         style: primary
@@ -418,7 +418,7 @@ sections:
       text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Traditional Local Snacks. Travel insurance is arranged by the contracting travel agency."
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide.'
       meetingPoint: 'Morning: 9:00 AM pickup | Afternoon: 2:00 PM pickup - Your Lijiang hotel or preferred location'
-    bookingUrl: /book?tour=Naxi+Heritage+Walking+Tour
+    bookingUrl: /plan?tour=Naxi+Heritage+Walking+Tour
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -519,7 +519,7 @@ sections:
     actions:
       - type: Button
         label: Plan This Trip!
-        url: /book?tour=Naxi+Heritage+Walking+Tour
+        url: /plan?tour=Naxi+Heritage+Walking+Tour
         icon: arrowRight
         iconPosition: right
         style: primary

@@ -14,7 +14,7 @@ interface StickyBookingBarProps {
 export default function StickyBookingBar({
     price = 'Price on request',
     priceFrom = 'From',
-    bookingUrl = '/book',
+    bookingUrl = '/plan',
     buttonText = 'Plan This Trip',
     tourTitle = '',
     headerHeight = 0

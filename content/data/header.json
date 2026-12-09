@@ -55,7 +55,7 @@
         {
             "label": "Plan Your Trip",
             "altText": "Plan Your Trip - Plan Your EcoTour",
-            "url": "/book",
+            "url": "/plan",
             "style": "primary",
             "type": "Button"
         }

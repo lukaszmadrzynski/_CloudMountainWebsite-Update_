@@ -158,8 +158,8 @@ Then update:
 - `title:` — display name
 - `slug: /<tour-slug>-ecotour`
 - `media:` URLs → `/images/tours/<tour-slug>/banner.webp`
-- `actions[0].url:` → `/book?tour=<Tour+Name+With+Plusses>`
-- `SimplifiedPricingSection` `plans[].url:` → `/book?tour=<Tour+Name>&group=N`
+- `actions[0].url:` → `/plan?tour=<Tour+Name+With+Plusses>`
+- `SimplifiedPricingSection` `plans[].url:` → `/plan?tour=<Tour+Name>&group=N`
 - `seo.metaTitle` / `seo.metaDescription` / `seo.metaTags[].content`
 
 ### 4. Register the tour in the listing
@@ -179,7 +179,7 @@ Visit the tour page + the `/ecotours` listing. Verify:
 - Hero image loads
 - All highlights render with images
 - Itinerary renders correctly
-- "Book this Ecotour!" button goes to `/book?tour=...` with the right value
+- "Book this Ecotour!" button goes to `/plan?tour=...` with the right value
 - Listing card shows up under the right duration filter (try each filter)
 - StickyBookingBar shows the correct lowest price
 - The FAQ accordion expands
