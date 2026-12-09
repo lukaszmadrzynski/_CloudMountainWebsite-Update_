@@ -46,7 +46,7 @@ sections:
         self:
           textAlign: center
     subtitle: ''
-    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We collect your name, email address, phone number and the trip details you share with us, and where applicable, we pass them to our partnered licensed travel agency that contracts with you. We do not sell your data. Full details in our Privacy Notice.</span>'
+    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We collect your name, email address, phone number and the trip details you share with us, and where applicable, we pass them to our partnered licensed travel agency that contracts with you. We do not sell your data. Full details in our [Privacy Notice](/privacy/).</span>'
     actions: []
     media:
       type: ImageBlock
