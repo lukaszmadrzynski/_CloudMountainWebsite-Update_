@@ -57,7 +57,7 @@ function HeaderVariants(props) {
 }
 
 function HeaderLogoLeftPrimaryLeft(props) {
-    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations } = props;
+    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations, currentPath } = props;
     return (
         <div className="flex items-center relative">
             {(title || logo?.url) && (
@@ -67,12 +67,12 @@ function HeaderLogoLeftPrimaryLeft(props) {
             )}
             {primaryLinks.length > 0 && (
                 <ul className="hidden mr-10 gap-x-10 lg:flex lg:items-center" {...(enableAnnotations && { 'data-sb-field-path': 'primaryLinks' })}>
-                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {secondaryLinks.length > 0 && (
                 <ul className="hidden ml-auto gap-x-2.5 lg:flex lg:items-center" {...(enableAnnotations && { 'data-sb-field-path': 'secondaryLinks' })}>
-                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {(primaryLinks.length > 0 || secondaryLinks.length > 0) && <MobileMenu {...props} />}
@@ -81,7 +81,7 @@ function HeaderLogoLeftPrimaryLeft(props) {
 }
 
 function HeaderLogoLeftPrimaryCentered(props) {
-    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations } = props;
+    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations, currentPath } = props;
     return (
         <div className="flex items-center relative">
             {(title || logo?.url) && (
@@ -94,12 +94,12 @@ function HeaderLogoLeftPrimaryCentered(props) {
                     className="hidden lg:flex lg:items-center gap-x-10 absolute left-1/2 top-1/2 -translate-y-1/2 -translate-x-1/2 w-auto"
                     {...(enableAnnotations && { 'data-sb-field-path': 'primaryLinks' })}
                 >
-                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {secondaryLinks.length > 0 && (
                 <ul className="hidden lg:flex lg:items-center ml-auto gap-x-2.5" {...(enableAnnotations && { 'data-sb-field-path': 'secondaryLinks' })}>
-                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {(primaryLinks.length > 0 || secondaryLinks.length > 0) && <MobileMenu {...props} />}
@@ -108,7 +108,7 @@ function HeaderLogoLeftPrimaryCentered(props) {
 }
 
 function HeaderLogoLeftPrimaryRight(props) {
-    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations } = props;
+    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations, currentPath } = props;
     return (
         <div className="flex items-center relative">
             {(title || logo?.url) && (
@@ -118,7 +118,7 @@ function HeaderLogoLeftPrimaryRight(props) {
             )}
             {primaryLinks.length > 0 && (
                 <ul className="hidden lg:flex lg:items-center ml-auto gap-x-10" {...(enableAnnotations && { 'data-sb-field-path': 'primaryLinks' })}>
-                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {secondaryLinks.length > 0 && (
@@ -126,7 +126,7 @@ function HeaderLogoLeftPrimaryRight(props) {
                     className={classNames('hidden', 'lg:flex', 'lg:items-center', 'gap-x-2.5', primaryLinks.length > 0 ? 'ml-10' : 'ml-auto')}
                     {...(enableAnnotations && { 'data-sb-field-path': 'secondaryLinks' })}
                 >
-                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {(primaryLinks.length > 0 || secondaryLinks.length > 0) && <MobileMenu {...props} />}
@@ -135,7 +135,7 @@ function HeaderLogoLeftPrimaryRight(props) {
 }
 
 function HeaderLogoCenteredPrimaryLeft(props) {
-    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations } = props;
+    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations, currentPath } = props;
     return (
         <div className="flex items-center relative">
             {(title || logo?.url) && (
@@ -145,12 +145,12 @@ function HeaderLogoCenteredPrimaryLeft(props) {
             )}
             {primaryLinks.length > 0 && (
                 <ul className="hidden lg:flex lg:items-center gap-x-10" {...(enableAnnotations && { 'data-sb-field-path': 'primaryLinks' })}>
-                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {secondaryLinks.length > 0 && (
                 <ul className="hidden lg:flex lg:items-center ml-auto gap-x-2.5" {...(enableAnnotations && { 'data-sb-field-path': 'secondaryLinks' })}>
-                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
             {(primaryLinks.length > 0 || secondaryLinks.length > 0) && <MobileMenu {...props} />}
@@ -159,7 +159,7 @@ function HeaderLogoCenteredPrimaryLeft(props) {
 }
 
 function HeaderLogoCenteredPrimaryCentered(props) {
-    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations } = props;
+    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', enableAnnotations, currentPath } = props;
     return (
         <>
             <div className="flex items-center relative">
@@ -170,7 +170,7 @@ function HeaderLogoCenteredPrimaryCentered(props) {
                 )}
                 {secondaryLinks.length > 0 && (
                     <ul className="hidden lg:flex lg:items-center gap-x-2.5 ml-auto" {...(enableAnnotations && { 'data-sb-field-path': 'secondaryLinks' })}>
-                        <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} />
+                        <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                     </ul>
                 )}
                 {(primaryLinks.length > 0 || secondaryLinks.length > 0) && <MobileMenu {...props} />}
@@ -180,7 +180,7 @@ function HeaderLogoCenteredPrimaryCentered(props) {
                     className="hidden lg:flex lg:items-center lg:justify-center gap-x-10 mt-4"
                     {...(enableAnnotations && { 'data-sb-field-path': 'primaryLinks' })}
                 >
-                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} />
+                    <ListOfLinks links={primaryLinks} colors={colors} enableAnnotations={enableAnnotations} currentPath={currentPath} />
                 </ul>
             )}
         </>
@@ -188,7 +188,7 @@ function HeaderLogoCenteredPrimaryCentered(props) {
 }
 
 function MobileMenu(props) {
-    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', styles = {}, enableAnnotations } = props;
+    const { title, logo, primaryLinks = [], secondaryLinks = [], colors = 'bg-light-fg-dark', styles = {}, enableAnnotations, currentPath } = props;
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [headerHeight, setHeaderHeight] = useState(64);
     const [bookingBarHeight, setBookingBarHeight] = useState(0);
@@ -286,12 +286,12 @@ function MobileMenu(props) {
                 <div className="flex flex-col">
                     {primaryLinks.length > 0 && (
                         <ul className="px-4" {...(enableAnnotations && { 'data-sb-field-path': 'primaryLinks' })}>
-                            <ListOfLinks links={primaryLinks} enableAnnotations={enableAnnotations} inMobileMenu />
+                            <ListOfLinks links={primaryLinks} enableAnnotations={enableAnnotations} currentPath={currentPath} inMobileMenu />
                         </ul>
                     )}
                     {secondaryLinks.length > 0 && (
                         <ul className="px-4" {...(enableAnnotations && { 'data-sb-field-path': 'secondaryLinks' })}>
-                            <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} inMobileMenu />
+                            <ListOfLinks links={secondaryLinks} enableAnnotations={enableAnnotations} currentPath={currentPath} inMobileMenu />
                         </ul>
                     )}
                 </div>
@@ -327,7 +327,7 @@ function SiteLogoLink({ title, logo, enableAnnotations }) {
 }
 
 function ListOfLinks(props) {
-    const { links = [], colors, enableAnnotations, inMobileMenu = false } = props;
+    const { links = [], colors, enableAnnotations, inMobileMenu = false, currentPath } = props;
 
     return (
         <>
@@ -352,6 +352,7 @@ function ListOfLinks(props) {
                         >
                             <Action
                                 {...link}
+                                isActive={isCurrentPage(link.url, currentPath)}
                                 className={classNames('whitespace-nowrap', inMobileMenu ? 'w-full' : 'text-base', {
                                     'justify-start py-3': inMobileMenu && link.__metadata.modelName === 'Link'
                                 })}
@@ -363,6 +364,27 @@ function ListOfLinks(props) {
             })}
         </>
     );
+}
+
+// Which nav link points at the page being viewed? The page's own path is
+// passed down by the layout, so the marker is baked into the exported
+// HTML: it needs no JavaScript, and crawlers and script-less readers see
+// it too.
+function normalisePath(path?: string) {
+    if (!path) return '/';
+    const clean = String(path).split('?')[0].split('#')[0];
+    return clean.length > 1 ? clean.replace(/\/+$/, '') : clean;
+}
+
+function isCurrentPage(linkUrl?: string, currentPath?: string) {
+    const link = normalisePath(linkUrl);
+    const current = normalisePath(currentPath);
+    if (!link || link === '#' || link === '/') return false;
+    if (link === current) return true;
+    // A programme page belongs to the EcoTours section.
+    if (link === '/ecotours' && current.endsWith('-ecotour')) return true;
+    // A page below a section link marks that link too.
+    return current.startsWith(link + '/');
 }
 
 function LinkWithSubnav(props) {

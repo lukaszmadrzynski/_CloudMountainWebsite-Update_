@@ -68,7 +68,7 @@ export default function DefaultBaseLayout(props) {
                         dangerouslySetInnerHTML={{ __html: structuredDataJson }}
                     />
                 </Head>
-                {site.header && <Header {...site.header} enableAnnotations={enableAnnotations} />}
+                {site.header && <Header {...site.header} currentPath={urlPath} enableAnnotations={enableAnnotations} />}
                 {props.children}
                 {site.footer && <Footer {...site.footer} enableAnnotations={enableAnnotations} />}
             </div>
