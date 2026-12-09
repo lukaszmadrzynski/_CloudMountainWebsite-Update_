@@ -40,14 +40,14 @@
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "5bb6648dc1226501937c88b7f16b8382b48093e728f603fbb60b960286714aa2"
+      "sha256": "519364ecfc26cbbfebad9477ed31e5c948a92465d75ac4f113a103b7a3186c80"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "140bdce877453464d4d370e9133c2cdfb85752cb6e01aa3fc2e42fd707596662"
+      "sha256": "692a320ea5d181f8fdbbe2c004c630006ed1ddc4e58aab20ddd93fc0748f3f68"
     }
   ]
 }

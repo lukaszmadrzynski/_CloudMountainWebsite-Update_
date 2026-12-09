@@ -5,7 +5,9 @@ touristType:
   - Nature tourists
   - Cultural tourists
   - Bird watchers
-  - Conservation volunteers
+  - Conservation supporters
+  - First-time visitors
+  - Solo travellers
 sections:
   - type: HeroSection
     media:

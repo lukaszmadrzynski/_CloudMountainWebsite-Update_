@@ -3,9 +3,11 @@ type: PageLayout
 title: "Lijiang's Forgotten Forest EcoTour"
 touristType:
   - Nature tourists
-  - Botanical garden visitors
   - Bird watchers
-  - EcoTourists
+  - Orchid enthusiasts
+  - Hikers
+  - First-time visitors
+  - Solo travellers
 sections:
   - type: HeroSection
     media:

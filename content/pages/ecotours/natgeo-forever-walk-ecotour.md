@@ -5,7 +5,7 @@ touristType:
   - Hikers
   - Nature tourists
   - Adventure tourists
-  - Photography travellers
+  - Photographers
 sections:
   - type: HeroSection
     media:

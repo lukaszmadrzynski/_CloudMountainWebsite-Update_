@@ -4,8 +4,10 @@ title: Naxi Heritage Walking Tour
 touristType:
   - Cultural tourists
   - History enthusiasts
-  - Photography travellers
+  - Photographers
   - First-time visitors
+  - Families
+  - Solo travellers
 sections:
   - type: HeroSection
     media:

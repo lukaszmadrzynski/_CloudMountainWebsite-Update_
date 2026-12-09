@@ -4,8 +4,9 @@ title: Living Waters of Lashi EcoTour
 touristType:
   - Bird watchers
   - Nature tourists
-  - Conservation volunteers
+  - Conservation supporters
   - Solo travellers
+  - Families
 sections:
   - type: HeroSection
     media:

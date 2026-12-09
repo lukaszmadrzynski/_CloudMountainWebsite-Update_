@@ -6,6 +6,7 @@ touristType:
   - Art and craft enthusiasts
   - Families
   - History enthusiasts
+  - Solo travellers
 sections:
   - type: HeroSection
     media:

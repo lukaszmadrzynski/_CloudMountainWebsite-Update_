@@ -6,6 +6,8 @@ touristType:
   - Cultural tourists
   - History enthusiasts
   - First-time visitors
+  - Photographers
+  - Solo travellers
 sections:
   - type: HeroSection
     media:

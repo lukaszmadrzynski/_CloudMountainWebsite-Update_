@@ -4,7 +4,7 @@ title: Yunnan Four Kingdoms — Kunming, Dali, Lijiang & Shangri-La
 touristType:
   - Cultural tourists
   - Nature tourists
-  - Photography travellers
+  - Photographers
   - Adventure tourists
 slug: /yunnan-four-kingdoms-ecotour
 isDraft: false

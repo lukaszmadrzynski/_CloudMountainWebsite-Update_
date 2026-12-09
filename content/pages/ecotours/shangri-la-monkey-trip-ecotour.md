@@ -6,6 +6,7 @@ touristType:
   - Nature tourists
   - Families
   - Bird watchers
+  - Photographers
 sections:
   - type: HeroSection
     media:
