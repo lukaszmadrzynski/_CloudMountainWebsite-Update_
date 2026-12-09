@@ -36,7 +36,7 @@ const BubbleRating = ({ rating = 5 }) => (
     </svg>
 );
 
-function ReviewCard({ review }) {
+function ReviewCard({ review, isCopy = false }) {
     const [expanded, setExpanded] = React.useState(false);
     const textRef = React.useRef(null);
     const [isOverflowing, setIsOverflowing] = React.useState(false);
@@ -62,6 +62,7 @@ function ReviewCard({ review }) {
         // causing the carousel to reflow + push the footer down (CLS).
         <div 
             className="bg-white rounded-xl shadow-md border border-gray-200 p-4 md:p-5 flex-shrink-0 w-[min(85vw,320px)] md:w-[280px] mx-2 md:mx-4"
+            aria-hidden={isCopy || undefined}
         >
             <div className="flex items-center gap-3 mb-3">
                 <a 
@@ -69,6 +70,7 @@ function ReviewCard({ review }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 rounded-full bg-green-700 flex items-center justify-center text-white font-semibold text-sm flex-shrink-0 overflow-hidden hover:opacity-80 transition-opacity"
+                    tabIndex={isCopy ? -1 : undefined}
                     title="View on TripAdvisor"
                 >
                     {review.image ? (
@@ -82,6 +84,7 @@ function ReviewCard({ review }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="min-w-0 hover:opacity-80 transition-opacity"
+                    tabIndex={isCopy ? -1 : undefined}
                     title="View on TripAdvisor"
                 >
                     <p className="font-semibold text-gray-900 text-sm truncate">{review.name}</p>
@@ -94,6 +97,7 @@ function ReviewCard({ review }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block hover:opacity-80 transition-opacity mb-2"
+                tabIndex={isCopy ? -1 : undefined}
                 title="View on TripAdvisor"
             >
                 <BubbleRating rating={review.rating} />
@@ -153,154 +157,162 @@ export default function TripAdvisorReviews({ badge }) {
         return () => mq.removeListener(update);
     }, []);
 
-    // Card outer width (incl. margins) is CSS-driven: mobile uses
-    // min(85vw, 320px) + mx-2 (8px each side); desktop uses 280px + mx-4
-    // (16px). Use the same values here for scroll math so each click /
-    // auto-scroll tick advances exactly one card.
-    //   Mobile: 320 (max card width) + 16 (8px each side) = 336
-    //   Desktop: 280 + 32 (16px each side) = 312
-    // Note: on smaller mobile viewports the actual rendered card is
-    // narrower (e.g. 85vw on a 360px screen = 306px), so one click
-    // advances slightly less than a full card. Acceptable — the auto-
-    // scroll only runs on desktop anyway.
-    const scrollAmount = isMobile ? 336 : 312;
-    const isTransitioning = React.useRef(false);
+    // The scroll math is measured from the rendered cards instead of being
+    // hard-coded, so the track and the dots always agree with what is on
+    // screen:
+    //   pitch  = one card + its horizontal margins
+    //   clones = copies of the first reviews placed at the end of the
+    //            track, enough of them to fill the visible width
+    //
+    // The copies are what make the loop seamless: once the track reaches
+    // the copies it shows the same reviews as the beginning, so the
+    // position can be snapped back without anything moving on screen. They
+    // also let the LAST review reach the front of the track. Without them
+    // the last few reviews had no position of their own, all of them
+    // clamped to the end of the track, and the dot indicator had to skip
+    // them.
+    const pitchRef = React.useRef(312);
+    const startOffsetRef = React.useRef(0);
+    // The copied cards are added on the client only. The static HTML must
+    // carry each review once - a crawler must not read the same review
+    // text twice, and the page must not claim more reviews than it shows.
+    const [isMounted, setIsMounted] = React.useState(false);
+    const [cloneCount, setCloneCount] = React.useState(4);
+    const lastLoopResetRef = React.useRef(0);
 
-    // Auto-scroll effect - scrolls every 4 seconds, loops infinitely
     React.useEffect(() => {
-        if (isPaused || isMobile) return;
-        
-        const interval = setInterval(() => {
-            if (scrollRef.current && !isTransitioning.current) {
-                const { scrollLeft, scrollWidth, clientWidth } = scrollRef.current;
-                const maxScroll = scrollWidth - clientWidth;
-                const singleCardScroll = scrollAmount;
-                
-                // Calculate next position
-                let nextPosition = scrollLeft + singleCardScroll;
-                
-                // Stop at the last card (no loop without duplicates)
-                if (nextPosition >= maxScroll) {
-                    nextPosition = maxScroll;
-                }
-                
-                // Scroll to next position
-                scrollRef.current.scrollTo({
-                    left: nextPosition,
-                    behavior: 'smooth'
-                });
-            }
-        }, 4000); // Scroll every 4 seconds
-        
-        return () => clearInterval(interval);
-    }, [isPaused, isMobile, scrollAmount, totalCards]);
+        setIsMounted(true);
+    }, []);
 
-    // The scroll position that brings each review to the front of the
-    // track. Measured from the cards themselves, because the card width is
-    // CSS-driven and changes with the viewport. The last few positions are
-    // unreachable - there is not enough room to scroll them to the front -
-    // so they are clamped to the end of the track.
-    const dotTargetsRef = React.useRef<number[]>([]);
-
-    const measureDotTargets = React.useCallback(() => {
+    const measureLayout = React.useCallback(() => {
         const el = scrollRef.current;
         if (!el) return;
         const cards = Array.from(el.children) as HTMLElement[];
-        if (!cards.length) {
-            dotTargetsRef.current = [];
-            return;
-        }
-        const pitch = cards.length > 1
-            ? cards[1].offsetLeft - cards[0].offsetLeft
-            : 0;
-        const maxScroll = el.scrollWidth - el.clientWidth;
-        dotTargetsRef.current = cards.map((_, index) =>
-            Math.min(index * pitch, maxScroll)
-        );
+        if (cards.length < 2) return;
+        const pitch = cards[1].offsetLeft - cards[0].offsetLeft;
+        if (pitch <= 0) return;
+        pitchRef.current = pitch;
+        // The first card starts one margin in, so the real position of
+        // a card is offset + index * pitch. Getting this right is what
+        // makes the loop seamless: the copied card and the real one
+        // then sit in exactly the same place.
+        startOffsetRef.current = cards[0].offsetLeft - el.offsetLeft;
+        // Enough copies to fill the visible width, so the last review can
+        // reach the front of the track and the loop can wrap around.
+        const needed = Math.ceil(el.clientWidth / pitch) + 1;
+        setCloneCount((prev) => (prev === needed ? prev : needed));
     }, []);
 
-    // The dot that belongs to the current scroll position: the last one
-    // whose target the track has already reached.
+    // Which review is at the front of the track. The copies at the end wrap
+    // back to the first review, so every review has a dot of its own and
+    // the indicator never skips one.
     const currentDotFor = React.useCallback((scrollLeft: number) => {
-        const targets = dotTargetsRef.current;
-        let index = 0;
-        for (let i = 0; i < targets.length; i++) {
-            if (targets[i] <= scrollLeft + 1) index = i;
-            else break;
-        }
-        return index;
-    }, []);
+        const pitch = pitchRef.current;
+        if (pitch <= 0) return 0;
+        // The track can sit a little before the first card (the first card
+        // starts one margin in), so the position is clamped at zero -
+        // otherwise it goes negative, wraps around and reports the last
+        // dot, and the first auto-scroll tick jumps to the end.
+        const pos = Math.max(0, scrollLeft - startOffsetRef.current);
+        const raw = Math.floor((pos + 1) / pitch);
+        return ((raw % totalCards) + totalCards) % totalCards;
+    }, [totalCards]);
+
+    // Where the copies start. Everything from here on shows the same
+    // reviews as the start of the track.
+    const loopStartAt = React.useCallback(
+        () => startOffsetRef.current + totalCards * pitchRef.current,
+        [totalCards]
+    );
+
+    // Auto-scroll - one review to the right every 4 seconds, endlessly.
+    React.useEffect(() => {
+        if (isPaused || isMobile) return;
+
+        const interval = setInterval(() => {
+            const el = scrollRef.current;
+            if (!el) return;
+            const pitch = pitchRef.current;
+            const next = (currentDotFor(el.scrollLeft) + 1) % totalCards;
+            // Wrapping: scroll onto the copies first. They show the same
+            // reviews as the start, so the snap back is invisible.
+            const target = next === 0 ? loopStartAt() : startOffsetRef.current + next * pitch;
+            el.scrollTo({ left: target, behavior: 'smooth' });
+        }, 4000); // Scroll every 4 seconds
+
+        return () => clearInterval(interval);
+    }, [isPaused, isMobile, currentDotFor, loopStartAt, totalCards]);
 
     // Re-measure when the track is laid out or the viewport changes.
     React.useEffect(() => {
-        measureDotTargets();
-        window.addEventListener('resize', measureDotTargets);
-        return () => window.removeEventListener('resize', measureDotTargets);
-    }, [measureDotTargets, totalCards]);
+        measureLayout();
+        window.addEventListener('resize', measureLayout);
+        return () => window.removeEventListener('resize', measureLayout);
+    }, [measureLayout, totalCards]);
 
-    // Update dot indicator
+    // Update the dot indicator, and snap the track back when it reaches the
+    // copied cards.
     React.useEffect(() => {
-        if (!scrollRef.current) return;
+        const scrollContainer = scrollRef.current;
+        if (!scrollContainer) return;
 
         const handleScroll = () => {
-            if (scrollRef.current) {
-                setCurrentIndex(currentDotFor(scrollRef.current.scrollLeft));
+            const loopStart = loopStartAt();
+            // The copied cards show the same reviews as the start of the
+            // track, so moving back to the matching position changes
+            // nothing on screen - it only makes the loop endless.
+            if (scrollContainer.scrollLeft >= loopStart - 1) {
+                const now = Date.now();
+                if (now - lastLoopResetRef.current > 250) {
+                    lastLoopResetRef.current = now;
+                    scrollContainer.scrollTo({
+                        left: scrollContainer.scrollLeft - totalCards * pitchRef.current,
+                        behavior: 'instant'
+                    });
+                    return;
+                }
             }
+            setCurrentIndex(currentDotFor(scrollContainer.scrollLeft));
         };
 
-        const scrollContainer = scrollRef.current;
         scrollContainer.addEventListener('scroll', handleScroll, { passive: true });
 
         return () => scrollContainer.removeEventListener('scroll', handleScroll);
-    }, [currentDotFor]);
+    }, [currentDotFor, loopStartAt]);
 
-    const handleDotClick = (index) => {
+    // Every review has a position of its own, because the copied cards make
+    // the end of the track reachable.
+    const scrollToReview = (index: number) => {
         if (scrollRef.current) {
-            const target = dotTargetsRef.current[index] ?? 0;
             scrollRef.current.scrollTo({
-                left: target,
+                left: startOffsetRef.current + index * pitchRef.current,
                 behavior: 'smooth'
             });
-            setCurrentIndex(index);
         }
+    };
+
+    const handleDotClick = (index: number) => {
+        scrollToReview(index);
     };
 
     const handleScrollLeft = () => {
         if (scrollRef.current) {
-            const { scrollLeft } = scrollRef.current;
-            let newPosition;
-            
-            // NO loop - just stop at first card
-            if (scrollLeft <= scrollAmount) {
-                newPosition = 0;
-            } else {
-                newPosition = scrollLeft - scrollAmount;
-            }
-            
-            scrollRef.current.scrollTo({
-                left: newPosition,
-                behavior: 'smooth'
-            });
+            const dot = currentDotFor(scrollRef.current.scrollLeft);
+            scrollToReview((dot - 1 + totalCards) % totalCards);
         }
     };
 
     const handleScrollRight = () => {
-        if (scrollRef.current) {
-            const { scrollLeft } = scrollRef.current;
-            const maxScroll = scrollRef.current.scrollWidth - scrollRef.current.clientWidth;
-            let newPosition;
-            
-            // NO loop - just stop at last card
-            if (scrollLeft >= maxScroll - scrollAmount) {
-                newPosition = maxScroll;
-            } else {
-                newPosition = scrollLeft + scrollAmount;
-            }
-            
-            scrollRef.current.scrollTo({
-                left: newPosition,
-                behavior: 'smooth'
-            });
+        const el = scrollRef.current;
+        if (!el) return;
+        const dot = currentDotFor(el.scrollLeft);
+        const next = (dot + 1) % totalCards;
+        if (next === 0) {
+            // Wrapping: scroll onto the copies, then the scroll handler
+            // snaps back to the start - both show the same reviews.
+            el.scrollTo({ left: loopStartAt(), behavior: 'smooth' });
+        } else {
+            scrollToReview(next);
         }
     };
 
@@ -370,18 +382,26 @@ export default function TripAdvisorReviews({ badge }) {
                     onMouseEnter={() => setIsPaused(true)}
                     onMouseLeave={() => setIsPaused(false)}
                     style={{ 
-                        scrollBehavior: 'smooth',
                         scrollbarWidth: 'none', 
-                        msOverflowStyle: 'none',
-                        transitionDuration: '2500ms',
-                        transitionTimingFunction: 'cubic-bezier(0.4, 0, 0.2, 1)'
+                        msOverflowStyle: 'none'
                     }}
                 >
-                    {/* Reviews - no duplicates */}
+                    {/* The reviews, then copies of the first ones. The copies
+                        are what let the last review reach the front of the
+                        track and make the loop seamless. They are hidden
+                        from screen readers so the reviews are not read
+                        twice. */}
                     {reviews.map((review, index) => (
                         <ReviewCard 
                             key={`review-${index}`} 
                             review={review} 
+                        />
+                    ))}
+                    {isMounted && reviews.slice(0, Math.min(cloneCount, totalCards)).map((review, index) => (
+                        <ReviewCard
+                            key={`review-copy-${index}`}
+                            review={review}
+                            isCopy
                         />
                     ))}
                 </div>

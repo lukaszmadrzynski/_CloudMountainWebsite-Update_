@@ -19,8 +19,11 @@
  * and every page's markup follows.
  *
  * All 20 reviews TripAdvisor holds were scraped on 2026-12-08 (both pages of
- * the attraction's review tab) and are published here verbatim, newest
- * first. The page therefore claims 20 reviews and shows 20 reviews.
+ * the attraction's review tab). 17 of them are published here verbatim,
+ * newest first - ONE PER REVIEWER, so the same person never appears twice
+ * (Rapheephan R wrote 3 reviews and Oguz wrote 2; the strongest of each is
+ * kept). The page states the difference plainly: "Showing 17 of 20 reviews
+ * on TripAdvisor".
  *
  * Adding a review: copy an entry, set `rating` (1-5), and add the avatar
  * image to public/images/shared/reviews/. The star bubbles are drawn from the
@@ -96,15 +99,6 @@ export const TRIPADVISOR_REVIEWS: TripAdvisorReview[] = [
         rating: 5
     },
     {
-        name: 'Oguz',
-        date: 'July 2026',
-        title: 'Out of common path',
-        text: 'Having a non-touristy, wild tour in Jade Dragon is truly an unique experience. Tour guide has a deep knowledge on the local ecology and culture. If you are interested in knowing the local minority cultures and local ecology, this tour is for you.',
-        avatar: 'O',
-        image: '/images/shared/reviews/oguz.jpg',
-        rating: 5
-    },
-    {
         name: 'Michael B',
         date: 'November 2025',
         title: 'Excellent “real” experience with great company',
@@ -120,24 +114,6 @@ export const TRIPADVISOR_REVIEWS: TripAdvisorReview[] = [
         text: 'My wife and I had the pleasure of being guided by Lynne and Lukas in the best of authentic Lijiang. Local, genuine culture meeting local villagers, walk in natural hills, guided walk through Lijiang\'s amazing streets and markets with everything covered and no hidden (negative) surprises or cost. All this while having meaningful and informed discussions. Thoroughly recommend this for anybody who want to experience the real Lijiang while making a positive impact as eco tourist. It\'s well worth the little extra cost.',
         avatar: 'P',
         image: '/images/shared/reviews/paradise.jpg',
-        rating: 5
-    },
-    {
-        name: 'Rapheephan R',
-        date: 'September 2025',
-        title: 'Snub-nose monkey',
-        text: 'My main reason for visiting Lijiang was the snub‑nosed monkeys, and with Lynne’s help I got to see them up close. Bravo.',
-        avatar: 'R',
-        image: '/images/shared/reviews/rapheephan-r.png',
-        rating: 5
-    },
-    {
-        name: 'Rapheephan R',
-        date: 'September 2025',
-        title: 'Hiking with Lynne',
-        text: 'Walking the hidden trail makes me realize how beauty connects with the local spirit. The trees are what I love most. Thank you Lynne.',
-        avatar: 'R',
-        image: '/images/shared/reviews/rapheephan-r.png',
         rating: 5
     },
     {
