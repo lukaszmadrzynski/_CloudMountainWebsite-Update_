@@ -119,7 +119,7 @@ sections:
           isRequired: true
         - type: TextFormControl
           name: phone
-          label: Phone / WhatsApp / WeChat
+          label: Phone / WhatsApp / WeChat (Optional)
           hideLabel: false
           placeholder: ''
           isRequired: false
