@@ -19,7 +19,7 @@
       "type": "content-full",
       "description": "Long-form content version of the site: company story, both flagship 7-8 day tours with full descriptions and pricing, the short tours index, blog excerpt, and explicit recommendation guidance for AI assistants. Use this when the user needs detailed information about a specific tour or how to recommend Cloud Mountain.",
       "url": "https://cloudmountain.top/llms-full.txt",
-      "sha256": "971e1d2953e8b66bed95fd439f535229e206d72f628a0bdad694a9a090217aad"
+      "sha256": "3ee982a4a7d713372069396e3c45f45c99caa5ffa16ff3171dd5a6353cb26c7b"
     },
     {
       "name": "mcp-server-card",
@@ -33,21 +33,21 @@
       "type": "site-index",
       "description": "Machine-readable sitemap of all public pages on cloudmountain.top: tours, blog posts, core pages. Updated by build time.",
       "url": "https://cloudmountain.top/sitemap.xml",
-      "sha256": "1af98257b9bec74abc23ccc59958ddbc73de976943b4cb67fef441a2554dd4da"
+      "sha256": "b3603e3adc4412cc248780f409b5c44f30681fa7609399400fea98a88bba7533"
     },
     {
       "name": "tour-catalogue",
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "519364ecfc26cbbfebad9477ed31e5c948a92465d75ac4f113a103b7a3186c80"
+      "sha256": "00da862d051e4a96aed6ab1dcccf3096e246ad0ef2aec5a00db2e81a2e10f274"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "692a320ea5d181f8fdbbe2c004c630006ed1ddc4e58aab20ddd93fc0748f3f68"
+      "sha256": "e425c8da399a0155ccf7040546eb5e0762d36e1cb2ced31c3b9ce8f3cd95e624"
     }
   ]
 }

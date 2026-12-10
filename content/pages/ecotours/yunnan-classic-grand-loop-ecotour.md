@@ -44,7 +44,7 @@ sections:
   hideOnDesktop: true
 - type: KeyDetailsSection
   title:
-    text: Tour Overview
+    text: EcoTour Overview
     color: text-dark
     styles:
       self:
@@ -89,7 +89,7 @@ sections:
       - pr-4
 - type: HighlightsSection
   title:
-    text: Tour Highlights
+    text: EcoTour Highlights
     color: text-dark
     styles:
       self:
@@ -434,7 +434,7 @@ sections:
       - pr-4
 - type: ItinerarySection
   title:
-    text: Tour Itinerary
+    text: EcoTour Itinerary
     color: text-dark
     styles:
       self:

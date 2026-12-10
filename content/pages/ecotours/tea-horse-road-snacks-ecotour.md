@@ -399,7 +399,7 @@ sections:
           textAlign: center
     timelineLayout: true
     days:
-      - day: Half-Day
+      - day: Half Day
         title: A Tasting Trail Through Lijiang
         schedule:
           - period: Morning or Afternoon

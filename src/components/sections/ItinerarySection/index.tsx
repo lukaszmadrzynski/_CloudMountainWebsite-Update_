@@ -48,6 +48,16 @@ const TimeIconPaths = {
     evening: '/images/shared/itinerary/evening.png',
 };
 
+// A numbered day is a step in the journey ("Day 3"), so it gets the "Day "
+// prefix. A duration label ("Half Day", "One Day") is not a step and reads
+// as it stands - "Day Half-Day" was the old, wrong output.
+function formatDayLabel(dayValue: number | string): string {
+    const s = String(dayValue).trim();
+    if (s.startsWith('Day ')) return s;
+    if (/^\d+$/.test(s)) return `Day ${s}`;
+    return s;
+}
+
 export default function ItinerarySection(props: ItinerarySectionProps) {
     const {
         elementId,
@@ -293,12 +303,8 @@ function TimelineDayCard({ day, index, isFirst, getPeriodConfig, primaryColor, s
         }
     };
 
-    // Helper function to format day label - always returns "Day N" format
-    const formatDayLabel = (dayValue: number | string) => {
-        const s = String(dayValue);
-        if (s.startsWith('Day ')) return s;
-        return `Day ${s}`;
-    };
+    // Helper function to format day label - "Day N" for a numbered day,
+    // the label as it stands for a duration like "Half Day" or "One Day"
     const getTimeGroups = () => {
         const groups: { period: string; config: any; activities: string[] }[] = [];
 
@@ -524,7 +530,7 @@ function DayAccordion({ day, defaultOpen = false, combinedSchedule = false }: { 
                         : { backgroundColor: PRIMARY, color: 'white' }
                     }
                 >
-                    Day {day.day}
+                    {formatDayLabel(day.day)}
                 </span>
                 <div className="flex-1">
                     <h3 className="font-bold text-lg text-dark">{day.title}</h3>

@@ -481,7 +481,7 @@ sections:
           textAlign: center
     timelineLayout: true
     days:
-      - day: Half-Day
+      - day: Half Day
         title: An E-Bike Loop Through Naxi Villages
         schedule:
           - period: Morning or Afternoon
