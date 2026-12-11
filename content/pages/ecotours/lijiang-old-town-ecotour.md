@@ -417,7 +417,7 @@ sections:
     priceLabel: "per person"
     priceNote: "Per person: $68 for 2 people, $58 for 3–4, $48 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
-      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Traditional Local Snacks. Travel insurance is arranged by the contracting travel agency."
+      text: "Programme delivered in English by our team, in cooperation with our local partners. Traditional Local Snacks. Outdoor Insurance"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide.'
       meetingPoint: 'Morning: 9:00 AM pickup | Afternoon: 2:00 PM pickup - Your Lijiang hotel or preferred location'
     bookingUrl: /plan?tour=Naxi+Heritage+Walking+Tour

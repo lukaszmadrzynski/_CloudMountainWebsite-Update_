@@ -137,8 +137,8 @@ Switch to **Variant B** and update in this order:
    statement lives** — see section 8.
 2. The pricing block on the nine day programmes: the published per-person
    price becomes the agency's own rate wording, and the agency's name and
-   permit number are added to the block. The six multi-day programmes keep
-   *"Price on request"*.
+   permit number are added to the block. The five published multi-day
+   programmes keep *"Price on request"*.
 3. The cancellation FAQ answer on every itinerary page: *"set by the licensed
    travel agency that contracts with you"* becomes the agency's own published
    terms, quoted from the contract.
@@ -178,9 +178,9 @@ block was removed from `/why-us/`. Do not restore them.
   Privacy / Terms / Imprint / Partner With Us on every page. The USCC and the
   registered address moved to `/imprint/` on 2026-11-19. **The footer is what
   makes a Terms-only disclosure reachable** — it must never be removed.
-- The **three** places that still name the agency on the pages themselves:
-  the cancellation FAQ answer, the `included.text` line, and the `/plan/` intro
-  + privacy line.
+- The places that still name the agency on the pages themselves: the
+  cancellation FAQ answer, the `/plan/` intro + privacy line, and — on the
+  multi-day pages only — the `included.text` line.
 - Changed on **2026-11-19** — the pricing subtitle was reduced to *"Price on
   request"* on all 15 itinerary pages; the agency clause was removed from it.
   Every itinerary page still names the agency, so nothing lost its attribution.
@@ -188,13 +188,18 @@ block was removed from `/why-us/`. Do not restore them.
   published per-person price in the pricing block (`price` / `priceLabel` /
   `priceNote` in `content/pages/ecotours/*.md`): the range as the headline, the
   group ladder in the note, and "quoted on request" for solo travellers and
-  groups of more than six. The six multi-day programmes keep *"Price on
-  request"*. The home and catalogue cards carry the same figure as
+  groups of more than six. The five published multi-day programmes keep
+  *"Price on request"*. The home and catalogue cards carry the same figure as
   *"from $X per person"*. The agency attribution did not move: it is still the
-  `included.text` line, the cancellation FAQ answer and `/terms/`.
+  cancellation FAQ answer and `/terms/`, and on the multi-day pages the
+  `included.text` line.
 - The `included.text` wording differs by tour length and is fixed:
-  - **Short / day tours** — the itemised inclusions, ending *"Travel insurance
-    is arranged by the contracting travel agency."*
+  - **Short / day tours** — the itemised inclusions, opening *"Programme
+    delivered in English by our team, in cooperation with our local partners."*
+    and ending *"Outdoor Insurance"*. Changed 2026-11-30: "Lijiang-based" was
+    dropped and the insurance item became the plain label *"Outdoor Insurance"*,
+    so the day-page inclusions no longer name the agency — the cancellation FAQ
+    answer carries it instead.
   - **Multi-day tours (2–8 days)** — the programme blurb, then *"Cloud Mountain
     designs and delivers the programme. For the full tour package, all payments
     and contracting go through our contracting travel agency, which issues your

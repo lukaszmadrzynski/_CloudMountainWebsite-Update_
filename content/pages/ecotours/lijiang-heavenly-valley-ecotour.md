@@ -422,7 +422,7 @@ sections:
     priceLabel: "per person"
     priceNote: "Per person: $203 for 2 people, $196 for 3–4, $182 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
-      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Guide, Traditional Local Lunch and Dinner, Private Transportation, Entrance Tickets, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
+      text: "Programme delivered in English by our team, in cooperation with our local partners. Local Guide, Traditional Local Lunch and Dinner, Private Transportation, Entrance Tickets, Binoculars for Birdwatching. Outdoor Insurance"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /plan?tour=Lijiang+Heavenly+Valley

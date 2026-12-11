@@ -445,7 +445,7 @@ sections:
     priceLabel: "per person"
     priceNote: "Per person: $98 for 2 people, $86 for 3–4, $72 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
-      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Caravaneer Guide, Entrance Fees to Tea & Horse Road Museum, Traditional Roasted Tea Ceremony, Food Tastings. Travel insurance is arranged by the contracting travel agency."
+      text: "Programme delivered in English by our team, in cooperation with our local partners. Local Caravaneer Guide, Entrance Fees to Tea & Horse Road Museum, Traditional Roasted Tea Ceremony, Food Tastings. Outdoor Insurance"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel'
     bookingUrl: /plan?tour=Tea+%26+Horse+Road+Snacks

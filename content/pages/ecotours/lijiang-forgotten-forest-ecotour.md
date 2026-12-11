@@ -498,7 +498,7 @@ sections:
     priceLabel: "per person"
     priceNote: "Per person: $66 for 2 people, $58 for 3–4, $46 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
-      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Transfer to the Park Entrance, Traditional Local Hiking Snacks, Binoculars for Birdwatching. Travel insurance is arranged by the contracting travel agency."
+      text: "Programme delivered in English by our team, in cooperation with our local partners. Transfer to the Park Entrance, Traditional Local Hiking Snacks, Binoculars for Birdwatching. Outdoor Insurance"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guide.'
       meetingPoint: 'Morning: 8:00 AM pickup | Afternoon: 2:00 PM pickup - Your Lijiang hotel or preferred location.'
     bookingUrl: /plan?tour=Lijiang+Forgotten+Forest+Adventure

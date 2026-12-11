@@ -439,7 +439,7 @@ sections:
     priceLabel: "per person"
     priceNote: "Per person: $91 for 2 people, $79 for 3–4, $68 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
-      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Naxi Heritage Experts, Workshop Materials (Brush, Ink, Handmade Dongba Paper), Workshop Fees. Travel insurance is arranged by the contracting travel agency."
+      text: "Programme delivered in English by our team, in cooperation with our local partners. Local Naxi Heritage Experts, Workshop Materials (Brush, Ink, Handmade Dongba Paper), Workshop Fees. Outdoor Insurance"
       notIncluded: 'Personal Expenses (souvenirs, etc.), Voluntary Gratuities for the Guide.'
       meetingPoint: 'Pickup: 9:00 AM (morning tour) or 2:00 PM (afternoon tour) at your Lijiang hotel | Return: Approximately 1:00 PM or 6:00 PM to your Lijiang hotel.'
     bookingUrl: /plan?tour=Dongba+Culture+Hands-On

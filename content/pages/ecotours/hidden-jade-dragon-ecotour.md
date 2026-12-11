@@ -342,7 +342,7 @@ sections:
     priceLabel: "per person"
     priceNote: "Per person: $242 for 2 people, $217 for 3–4, $192 for 5–6. Solo travellers and groups of more than 6 are quoted on request. Your booking is your own party — you will never be joined with strangers."
     included:
-      text: "Programme delivered in English by our Lijiang-based team, in cooperation with our local partners. Local Conservation Guides from Naxi and Yi Villages, Home-Cooked Lunch in Yi Village, Restaurant Dinner in Baisha, Private Transportation, Traditional Hiking Snacks. Travel insurance is arranged by the contracting travel agency."
+      text: "Programme delivered in English by our team, in cooperation with our local partners. Local Conservation Guides from Naxi and Yi Villages, Home-Cooked Lunch in Yi Village, Restaurant Dinner in Baisha, Private Transportation, Traditional Hiking Snacks. Outdoor Insurance"
       notIncluded: 'Personal Expenses (Souvenirs, etc.), Voluntary Gratuities for the Guides'
       meetingPoint: 'Pickup: 9:00 AM at your Lijiang hotel | Return: Approximately 8:00 PM to your Lijiang hotel'
     bookingUrl: /plan?tour=Hidden+Jade+Dragon+Adventure

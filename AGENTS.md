@@ -136,12 +136,16 @@ counts, not prices, and keep their en dashes.
   `npm run verify:prices` before any deploy** — it fails if any copy drifts from
   the tour page YAML, if a card does not resolve to its programme page, or if a
   quote-on-request programme carries a price.
-- The agency attribution did not move: the `included.text` line ("Travel insurance
-  is arranged by the contracting travel agency." on day pages, the full contracting
-  sentence on multi-day pages), the cancellation FAQ answer, and `/terms/` §3.
+- The agency attribution did not move. On **day** pages it is the cancellation
+  FAQ answer ("set by the licensed travel agency that contracts with you … the
+  contracting agency's name, licence number and full terms") and `/terms/` §3;
+  on **multi-day** pages it is also the `included.text` line. Changed 2026-11-30:
+  the day-page `included.text` is a plain inclusion list and no longer names
+  the agency — it opens *"Programme delivered in English by our team, in
+  cooperation with our local partners."* and ends *"Outdoor Insurance"*.
 
 ### Files:
-- `content/pages/ecotours/*.md` — the 15 programme pages (9 priced, 6 on request)
+- `content/pages/ecotours/*.md` — the 15 programme pages (9 priced, 5 on request, 1 draft)
 - `scripts/verify-prices.js` — price consistency check (`npm run verify:prices`)
 - `src/components/sections/SimplifiedPricingSection/index.tsx` — renders the price block
 - `src/components/layouts/PageLayout/index.tsx` — sticky-bar from-price
