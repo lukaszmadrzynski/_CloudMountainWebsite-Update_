@@ -18,14 +18,14 @@ sections:
     text: 'Expert guides. Deep encounters. Lasting impact.'
     actions:
       - type: Button
-        label: Explore EcoTours
+        label: View EcoTours
         url: /ecotours
         icon: arrowRight
         iconPosition: right
         style: primary
       - type: Button
-        label: Partner With Us
-        url: /partner
+        label: Plan Your Trip
+        url: /plan
         icon: arrowRight
         iconPosition: right
         style: secondary
