@@ -146,8 +146,20 @@ className={classNames(
                                     {isPracticalInfo ? (
                                         <div className="space-y-3">
                                             {text.split('\n').filter(line => line.trim()).map((line, index) => {
-                                                const cleanLine = line.replace(/^[-•*]\s*/, '').trim();
+                                                // Strip a leading bullet marker: '-', '•' or '*'.
+                                                // A bare '*' only counts as a bullet when a space
+                                                // follows it, so a bold lead-in like
+                                                // '**Destinations.**' keeps both asterisks and
+                                                // still renders as bold.
+                                                const cleanLine = line.replace(/^(?:[-•]\s*|\*\s+)/, '').trim();
                                                 const isBold = cleanLine.match(/^\*\*(.+?)\*\*/);
+                                                // The rest of the line after the bold lead-in.
+                                                // Kept apart from the lead-in so a space can
+                                                // be put back between them - '**Destinations.**'
+                                                // must not run into the next word.
+                                                const boldRest = isBold
+                                                    ? cleanLine.replace(/^\*\*(.+?)\*\*:?\s*/, '').trim()
+                                                    : '';
                                                 return (
                                                     <div key={index} className="flex items-start text-left">
                                                         <span className="inline-block w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
@@ -155,7 +167,7 @@ className={classNames(
                                                             {isBold ? (
                                                                 <>
                                                                     <strong className="font-semibold">{isBold[1]}</strong>
-                                                                    {cleanLine.replace(/^\*\*(.+?)\*\*:?\s*/, '')}
+                                                                    {boldRest ? ' ' + boldRest : ''}
                                                                 </>
                                                             ) : cleanLine}
                                                         </span>
