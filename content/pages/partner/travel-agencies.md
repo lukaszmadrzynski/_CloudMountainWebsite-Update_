@@ -277,13 +277,6 @@ sections:
             altText: Ask about the Yunnan Endemic Birding programme
             url: /contact-us
             style: secondary
-    actions:
-      - type: Button
-        label: Add the Gateway City and Extra Days
-        altText: See how a flagship programme can be extended
-        url: '#gateway-city-days'
-        style: primary
-        showIcon: false
     variant: three-col-grid
     colors: bg-neutral-fg-dark
     styles:
@@ -296,149 +289,39 @@ sections:
         justifyContent: center
       subtitle:
         textAlign: center
-  - type: FeaturedItemsSection
-    elementId: gateway-city-days
+  - type: GenericSection
+    elementId: add-destinations-and-activities
     title:
       type: TitleBlock
-      text: "Add the Gateway City: Arrival, Departure and Sightseeing"
+      text: Add Destinations and Activities
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      Your clients land in a Tier-1 city long before Yunnan begins. We arrange
-      those days in full - airport meet and greet, a local guide and a private
-      vehicle - so the trip starts on the day they land and ends without a
-      last-morning scramble.
-    items:
-      - type: FeaturedItem
-        title: Shanghai
-        tagline: Pudong and Hongqiao
-        subtitle: ''
-        text: >
-          An arrival evening and a departure day: the Bund and Yu Garden on one
-          half-day, Zhujiajiao water town on the other. Both airports are
-          twenty to thirty minutes from the centre.
-      - type: FeaturedItem
-        title: Beijing
-        tagline: Capital and Daxing
-        subtitle: ''
-        text: >
-          The Forbidden City and the Temple of Heaven, or a full day at
-          Mutianyu on the Great Wall with the motorway drive each way. Two hours
-          from the city by high-speed rail.
-      - type: FeaturedItem
-        title: Guangzhou
-        tagline: Baiyun
-        subtitle: ''
-        text: >
-          Shamian Island and the old river front, Canton Tower across the Pearl
-          River, and the markets around the Sacred Heart Cathedral. A short hop
-          from Hong Kong as well.
-      - type: FeaturedItem
-        title: Shenzhen
-        tagline: Bao'an
-        subtitle: ''
-        text: >
-          The Window of the World, Shenzhen Bay and the Overseas Chinese Town -
-          an hour from Hong Kong by road or by rail, and easy to pair with a
-          Hong Kong leg.
-      - type: FeaturedItem
-        title: Chengdu
-        tagline: Tianfu and Shuangliu
-        subtitle: ''
-        text: >
-          The giant panda research base at morning opening, the old teahouse
-          streets, and a Sichuan kitchen worth staying an extra night for.
-      - type: FeaturedItem
-        title: Xi'an
-        tagline: Xianyang
-        subtitle: ''
-        text: >
-          The Terracotta Army, the Muslim Quarter and the Ming city wall - the
-          easiest single day to sell as a side trip out of a larger China
-          itinerary.
-    actions:
-      - type: Button
-        label: Add Programme Days Inside the Route
-        altText: See the programmes that can be added to a flagship itinerary
-        url: '#add-a-day'
-        style: primary
-        showIcon: false
-    variant: three-col-grid
+      A flagship route is the core. Everything else is added around it.
+    text: |
+      **Destinations.** Your clients usually land in a Tier-1 gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and the sightseeing in between in full: airport meet and greet, a local guide and a private vehicle.
+
+      **Activities.** Any of our half-day, one-day, two-day and three-day programmes can be inserted into a flagship itinerary - the Naxi Heritage Walking Tour, Dongba Culture Hands-On, Taste of Tea & Horse Road, Living Waters of Lashi, E-Biking Lijiang Villages, Lijiang's Forgotten Forest, Hidden Jade Dragon, Lijiang Heavenly Valley, Lijiang Heritage In-Depth, the Shangri-La Monkey Trip, Laojun's Wild Heart and NatGeo's Forever Walk.
+
+      **One quote.** Tell us which ones fit your dates and we price the route, the city days and the added activities together - so your client sees one figure and one contract.
+    actions: []
+    sectionStyle: practical-info
     colors: bg-neutral-fg-dark
     styles:
       self:
+        alignItems: center
+        justifyContent: center
         padding:
           - pt-8
-          - pl-8
+          - pl-3
           - pb-8
-          - pr-8
-        justifyContent: center
+          - pr-3
       subtitle:
         textAlign: center
-  - type: FeaturedItemsSection
-    elementId: add-a-day
-    title:
-      type: TitleBlock
-      text: "Add a Day: the Programmes That Plug Into Any of Them"
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    subtitle: >
-      The same day and multi-day programmes we sell direct, usable as modules
-      inside a flagship itinerary. Tell us which ones fit your dates and we will
-      price them together with the main programme.
-    items:
-      - type: FeaturedItem
-        title: Half-day
-        tagline: Six of them
-        subtitle: ''
-        text: >
-          Naxi Heritage Walking Tour in the UNESCO Old Town, Dongba Culture
-          Hands-On, Taste of Tea & Horse Road, Living Waters of Lashi, E-Biking
-          Lijiang Villages and Lijiang's Forgotten Forest.
-      - type: FeaturedItem
-        title: One day
-        tagline: Three of them
-        subtitle: ''
-        text: >
-          Hidden Jade Dragon - Wenhai wetland and a conservation patrol - Lijiang
-          Heavenly Valley, and Lijiang Heritage In-Depth.
-      - type: FeaturedItem
-        title: Two days
-        tagline: Two of them
-        subtitle: ''
-        text: >
-          Shangri-La Monkey Trip, in the Baima Snow Mountain forest, and
-          Laojun's Wild Heart on the high ridge above Lijiang.
-      - type: FeaturedItem
-        title: Three days
-        tagline: One of them
-        subtitle: ''
-        text: >
-          NatGeo's Forever Walk - the long walk through the high passes, and the
-          most complete of the day programmes when there is time for it.
-    actions:
-      - type: Button
-        label: See the Full Programme List
-        altText: View all Yunnan ecotour programmes
-        url: /ecotours
-        style: primary
-        showIcon: false
-    variant: three-col-grid
-    colors: bg-neutral-fg-dark
-    styles:
-      self:
-        padding:
-          - pt-8
-          - pl-8
-          - pb-8
-          - pr-8
-        justifyContent: center
-      subtitle:
-        textAlign: center
+      text:
+        textAlign: left
   - type: DividerSection
     title: Divider
     elementId: ''
@@ -450,7 +333,7 @@ sections:
           - pl-4
           - pb-4
           - pr-4
-  - type: GenericSection
+  - type: KeyDetailsSection
     title:
       type: TitleBlock
       text: How a Partnership Works
@@ -460,37 +343,42 @@ sections:
           textAlign: center
     subtitle: >
       Four steps from your first email to the end of the trip.
-    text: |
-      **1. Send your enquiry.** Tell us your market, your dates and the kind of traveller you are selling to. One business day, one reply.
-
-      **2. Get the programme brief and partner rates.** We send the itinerary, the inclusions, the group size limit and the partner rate for your dates.
-
-      **3. Contract with our licensed agency.** The travel contract, the invoice and the travel insurance are issued by the licensed Yunnan travel agency that contracts with you. Cloud Mountain designs and delivers the programme; the agency handles the travel paperwork.
-
-      **4. We run it, you keep the client.** Our team delivers the programme in English with our local partners, and sends you a short report afterwards.
-    actions: []
-    media:
-      type: ImageBlock
-      altText: ''
-    badge:
-      type: Badge
-      label: ''
-      color: text-primary
-    colors: bg-light-fg-dark
-    sectionStyle: practical-info
+    items:
+      - icon: /images/shared/partnership-steps/step-1-enquiry.png
+        title: Send your enquiry
+        subtitle: Step one
+        highlight: >
+          Tell us your market, your dates and the kind of traveller you are
+          selling to. One business day, one reply.
+      - icon: /images/shared/partnership-steps/step-2-brief.png
+        title: Get the programme brief and partner rates
+        subtitle: Step two
+        highlight: >
+          We send the itinerary, the inclusions, the group size limit and the
+          partner rate for your dates.
+      - icon: /images/shared/partnership-steps/step-3-contract.png
+        title: Contract with our licensed agency
+        subtitle: Step three
+        highlight: >
+          The travel contract, the invoice and the travel insurance are issued
+          by the licensed Yunnan travel agency that contracts with you. Cloud
+          Mountain designs and delivers the programme; the agency handles the
+          travel paperwork.
+      - icon: /images/shared/partnership-steps/step-4-delivery.png
+        title: We run it, you keep the client
+        subtitle: Step four
+        highlight: >
+          Our team delivers the programme in English with our local partners,
+          and sends you a short report afterwards.
+    colors: bg-neutral-fg-dark
     styles:
       self:
-        alignItems: center
-        justifyContent: center
         padding:
           - pt-8
           - pl-3
           - pr-3
           - pb-8
-      subtitle:
-        textAlign: center
-      text:
-        textAlign: left
+        justifyContent: center
   - type: DividerSection
     title: Divider
     elementId: ''
@@ -508,8 +396,8 @@ sections:
       text: Travel Agency Partnership FAQs
       color: text-dark
     subtitle: >
-      The questions every agency asks us first.
-    expandAll: true
+      The questions every agency asks us first. Click on a question to reveal
+      the answer.
     items:
       - type: AccordionItem
         question: >-
@@ -655,6 +543,7 @@ sections:
       self:
         alignItems: center
         justifyContent: center
+        flexDirection: col
         padding:
           - pt-10
           - pb-4
@@ -671,7 +560,9 @@ sections:
         self:
           textAlign: center
     subtitle: ''
-    text: '<span style="font-size: 0.9em; font-style: italic; font-weight: bold; text-align: center; display: block;">We value your privacy. Your details go only to the agency that contracts with you and the local partners needed to deliver your programme. We never sell your data.</span>'
+    text: We value your privacy. Your details go only to the agency that
+      contracts with you and the local partners needed to deliver your programme.
+      We never sell your data.
     actions: []
     media:
       type: ImageBlock
@@ -684,6 +575,11 @@ sections:
         padding:
           - pt-0
           - pb-0
+      text:
+        textAlign: center
+        fontStyle: italic
+        fontWeight: 600
+        fontSize: small
   - type: DividerSection
     title: Divider
     elementId: ''
@@ -814,13 +710,6 @@ sections:
         label: For Sustainability Consulting
         altText: Sustainability consulting for destinations and DMC partners
         url: /partner/consulting
-        style: secondary
-        showIcon: false
-        elementId: ''
-      - type: Button
-        label: All Partnership Options
-        altText: See all Cloud Mountain partnership options
-        url: /partner
         style: secondary
         showIcon: false
         elementId: ''
