@@ -4,7 +4,7 @@
     "scripts": {
         "dev": "next dev",
         "build": "next build",
-        "postbuild": "node scripts/copy-platform-files.js",
+        "postbuild": "node scripts/copy-platform-files.js && node scripts/refresh-agent-skills-hashes.js",
         "prebuild": "node scripts/generate-sitemap.js && node scripts/generate-image-dims.js && node scripts/generate-llms-faq.js",
         "sitemap": "node scripts/generate-sitemap.js",
         "dims": "node scripts/generate-image-dims.js",

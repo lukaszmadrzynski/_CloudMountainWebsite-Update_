@@ -9,15 +9,23 @@
 # Same-host redirects (e.g. /old-page -> /new-page) use relative paths only:
 #     /old-page /new-page 301
 # (No scheme/hostname in the source or destination.)
+#
+# Both forms are needed. Cloudflare Pages matches a source without a trailing
+# slash only against that exact path, so /old-page and /old-page/ are two
+# different rules - a link written with the slash would otherwise 404.
 
 # 2026-07-02: Grand Loop renamed to "Yunnan Four Kingdoms"
 /yunnan-classic-grand-loop-ecotour /yunnan-four-kingdoms-ecotour 301
+/yunnan-classic-grand-loop-ecotour/ /yunnan-four-kingdoms-ecotour/ 301
 
 # 2026-07-30: Birding tour slug shortened
+# (the programme itself is still a draft, so the target is not published yet)
 /birding-tour-yunnan-three-ecosystems-ecotour /yunnan-endemic-birding-ecotour 301
+/birding-tour-yunnan-three-ecosystems-ecotour/ /yunnan-endemic-birding-ecotour/ 301
 
 # 2026-08-19: Himalaya Foothills renamed from "Lijiang Meili Deep Dive"
 /lijiang-meili-deep-dive-ecotour /yunnan-himalaya-foothills-ecotour 301
+/lijiang-meili-deep-dive-ecotour/ /yunnan-himalaya-foothills-ecotour/ 301
 
 # 2026-12-08: the Partner hub URL was shortened to /partner/
 /partner-with-us /partner 301
