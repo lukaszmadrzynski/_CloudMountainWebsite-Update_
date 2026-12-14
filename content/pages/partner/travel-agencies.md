@@ -37,8 +37,8 @@ sections:
           textAlign: center
     subtitle: >
       Net partner rates, original photography, itineraries written by the
-      people who guide them - and a programme your clients cannot book
-      anywhere else.
+      people who guide them - and flagship multi-day routes your clients
+      cannot book anywhere else.
     text: ''
     actions:
       - type: Button
@@ -50,8 +50,8 @@ sections:
         elementId: ''
       - type: Button
         label: Browse the Programmes
-        altText: Browse all Yunnan ecotour programmes
-        url: /ecotours
+        altText: See the flagship multi-day programmes
+        url: '#flagship-programmes'
         style: secondary
         showIcon: false
         elementId: ''
@@ -159,8 +159,9 @@ sections:
         subtitle: ''
         text: >
           Partner-only itineraries and add-on modules that are not offered on
-          the public site, so your clients get something your competitors
-          cannot copy.
+          the public site: a flagship route rebuilt around your client's arrival
+          city, with the gateway-city days and the extra programme days
+          arranged for them.
       - type: FeaturedItem
         title: Itineraries Written by the Guides
         tagline: ''
@@ -202,70 +203,226 @@ sections:
           - pb-4
           - pr-4
   - type: FeaturedItemsSection
+    elementId: flagship-programmes
     title:
       type: TitleBlock
-      text: Three Programmes Your Clients Will Love
+      text: Three Flagship Programmes for Your Clients
       color: text-dark
       styles:
         self:
           textAlign: center
     subtitle: >
-      The three we send most often to agency clients.
+      The multi-day routes we run most often for agencies. Each one is sold as a
+      complete itinerary in English, and each one can be rebuilt around your
+      client's arrival city, their dates and the days they want to fill.
     items:
       - type: EcotourCard
-        title: Naxi Heritage Walking Tour
-        tagline: Half-day | Cultural heritage
+        title: Yunnan Four Kingdoms
+        tagline: Seven days | Kunming, Dali, Lijiang & Shangri-La
         subtitle: Partner rate on request
         text: >
-          A half-day walk through the UNESCO Old Town with the heritage
-          practices that still run the lanes.
+          The classic Yunnan loop: the Stone Forest and the Red Land, Dali on
+          the lake, the Old Town and the monastery road up to Shangri-La. It
+          ends where your client can fly home from Kunming or from Diqing. Add
+          gateway-city days in Shanghai, Beijing or Guangzhou on either side,
+          and fill the loose days with any of our half-day to three-day
+          programmes.
         image:
           type: ImageBlock
-          url: /images/tours/lijiang-old-town/card.webp
-          altText: Naxi Heritage Walking Tour in Lijiang Old Town
+          url: /images/tours/four-kingdoms/card.webp
+          altText: Yunnan Four Kingdoms - Kunming, Dali, Lijiang and Shangri-La
         actions:
           - type: Button
             label: Learn More
-            altText: View the Naxi Heritage Walking Tour programme
-            url: /lijiang-old-town-ecotour
+            altText: View the Yunnan Four Kingdoms programme
+            url: /yunnan-four-kingdoms-ecotour
             style: secondary
       - type: EcotourCard
-        title: Hidden Jade Dragon
-        tagline: One day | Wetlands and conservation
+        title: Yunnan Himalaya Foothills
+        tagline: Eight days | Deqin, Meili Snow Mountain & Kawagebo
         subtitle: Partner rate on request
         text: >
-          Wenhai wetland, a conservation patrol and a day most travellers never
-          see.
+          The deep Tibetan north: the Tea Horse Road town of Deqin, the snow
+          peaks of Meili and the walk to Kawagebo, with the snub-nosed monkeys
+          on the way up. The longest of the three, and the one clients remember.
+          Extend it with gateway-city days, or run the Shangri-La Monkey Trip
+          as a separate two-day block on the way back.
         image:
           type: ImageBlock
-          url: /images/tours/hidden-jade-dragon/card.webp
-          altText: Hidden Jade Dragon ecotour at Wenhai wetland
+          url: /images/tours/himalaya-foothills/card.webp
+          altText: Yunnan Himalaya Foothills - Meili Snow Mountain and Kawagebo
         actions:
           - type: Button
             label: Learn More
-            altText: View the Hidden Jade Dragon programme
-            url: /hidden-jade-dragon-ecotour
+            altText: View the Yunnan Himalaya Foothills programme
+            url: /yunnan-himalaya-foothills-ecotour
             style: secondary
       - type: EcotourCard
-        title: Shangri-La Monkey Trip
-        tagline: Two days | Wildlife and Tibetan culture
-        subtitle: Partner rate on request
+        title: Yunnan Endemic Birding
+        tagline: Seven days | Lashi, Laojun Mountain & Baihualing
+        subtitle: Coming Soon - Contact us for details
         text: >
-          Snub-nosed monkeys in Baima Snow Mountain and a night in a monastery
-          above the clouds.
+          Three ecosystems in one loop: the Lashi highland wetland, the
+          oak-rhododendron forest on Laojun Mountain and the sub-tropical
+          valleys of Baihualing, built around the Biet's Laughingthrush. The
+          programme brief is not published yet - ask us for it and we will send
+          the itinerary and the rates with your other quotes.
         image:
           type: ImageBlock
-          url: /images/tours/shangri-la-monkey/card.webp
-          altText: Snub-nosed monkeys in the Baima Snow Mountain area
+          url: /images/tours/endemic-birding/card.webp
+          altText: Yunnan Endemic Birding - Lashi, Laojun Mountain and Baihualing
         actions:
           - type: Button
-            label: Learn More
-            altText: View the Shangri-La Monkey Trip programme
-            url: /shangri-la-monkey-trip-ecotour
+            label: Ask for the Brief
+            altText: Ask about the Yunnan Endemic Birding programme
+            url: /contact-us
             style: secondary
     actions:
       - type: Button
-        label: View All Programmes
+        label: Add the Gateway City and Extra Days
+        altText: See how a flagship programme can be extended
+        url: '#gateway-city-days'
+        style: primary
+        showIcon: false
+    variant: three-col-grid
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-8
+          - pb-8
+          - pr-8
+        justifyContent: center
+      subtitle:
+        textAlign: center
+  - type: FeaturedItemsSection
+    elementId: gateway-city-days
+    title:
+      type: TitleBlock
+      text: "Add the Gateway City: Arrival, Departure and Sightseeing"
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      Your clients land in a Tier-1 city long before Yunnan begins. We arrange
+      those days in full - airport meet and greet, a local guide and a private
+      vehicle - so the trip starts on the day they land and ends without a
+      last-morning scramble.
+    items:
+      - type: FeaturedItem
+        title: Shanghai
+        tagline: Pudong and Hongqiao
+        subtitle: ''
+        text: >
+          An arrival evening and a departure day: the Bund and Yu Garden on one
+          half-day, Zhujiajiao water town on the other. Both airports are
+          twenty to thirty minutes from the centre.
+      - type: FeaturedItem
+        title: Beijing
+        tagline: Capital and Daxing
+        subtitle: ''
+        text: >
+          The Forbidden City and the Temple of Heaven, or a full day at
+          Mutianyu on the Great Wall with the motorway drive each way. Two hours
+          from the city by high-speed rail.
+      - type: FeaturedItem
+        title: Guangzhou
+        tagline: Baiyun
+        subtitle: ''
+        text: >
+          Shamian Island and the old river front, Canton Tower across the Pearl
+          River, and the markets around the Sacred Heart Cathedral. A short hop
+          from Hong Kong as well.
+      - type: FeaturedItem
+        title: Shenzhen
+        tagline: Bao'an
+        subtitle: ''
+        text: >
+          The Window of the World, Shenzhen Bay and the Overseas Chinese Town -
+          an hour from Hong Kong by road or by rail, and easy to pair with a
+          Hong Kong leg.
+      - type: FeaturedItem
+        title: Chengdu
+        tagline: Tianfu and Shuangliu
+        subtitle: ''
+        text: >
+          The giant panda research base at morning opening, the old teahouse
+          streets, and a Sichuan kitchen worth staying an extra night for.
+      - type: FeaturedItem
+        title: Xi'an
+        tagline: Xianyang
+        subtitle: ''
+        text: >
+          The Terracotta Army, the Muslim Quarter and the Ming city wall - the
+          easiest single day to sell as a side trip out of a larger China
+          itinerary.
+    actions:
+      - type: Button
+        label: Add Programme Days Inside the Route
+        altText: See the programmes that can be added to a flagship itinerary
+        url: '#add-a-day'
+        style: primary
+        showIcon: false
+    variant: three-col-grid
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-8
+          - pb-8
+          - pr-8
+        justifyContent: center
+      subtitle:
+        textAlign: center
+  - type: FeaturedItemsSection
+    elementId: add-a-day
+    title:
+      type: TitleBlock
+      text: "Add a Day: the Programmes That Plug Into Any of Them"
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      The same day and multi-day programmes we sell direct, usable as modules
+      inside a flagship itinerary. Tell us which ones fit your dates and we will
+      price them together with the main programme.
+    items:
+      - type: FeaturedItem
+        title: Half-day
+        tagline: Six of them
+        subtitle: ''
+        text: >
+          Naxi Heritage Walking Tour in the UNESCO Old Town, Dongba Culture
+          Hands-On, Taste of Tea & Horse Road, Living Waters of Lashi, E-Biking
+          Lijiang Villages and Lijiang's Forgotten Forest.
+      - type: FeaturedItem
+        title: One day
+        tagline: Three of them
+        subtitle: ''
+        text: >
+          Hidden Jade Dragon - Wenhai wetland and a conservation patrol - Lijiang
+          Heavenly Valley, and Lijiang Heritage In-Depth.
+      - type: FeaturedItem
+        title: Two days
+        tagline: Two of them
+        subtitle: ''
+        text: >
+          Shangri-La Monkey Trip, in the Baima Snow Mountain forest, and
+          Laojun's Wild Heart on the high ridge above Lijiang.
+      - type: FeaturedItem
+        title: Three days
+        tagline: One of them
+        subtitle: ''
+        text: >
+          NatGeo's Forever Walk - the long walk through the high passes, and the
+          most complete of the day programmes when there is time for it.
+    actions:
+      - type: Button
+        label: See the Full Programme List
         altText: View all Yunnan ecotour programmes
         url: /ecotours
         style: primary
@@ -379,6 +536,16 @@ sections:
           Do you run programmes outside Lijiang?
         answer: >-
           Yes. Our programmes cover Lijiang, Wenhai and the Lashi Lake wetlands, the Jade Dragon Snow Mountain area, Dali, Shangri-La and the Meili and Kawagebo region in far north-west Yunnan, including multi-day treks.
+      - type: AccordionItem
+        question: >-
+          Can you build the trip around the city our clients fly into?
+        answer: >-
+          Yes, and it is the part we do most often. We arrange the arrival day, the departure day and the sightseeing in between in full: airport meet and greet, a local guide and a private vehicle. Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu and Xi'an are the gateways we work with most, and those days are quoted together with the Yunnan programme rather than separately.
+      - type: AccordionItem
+        question: >-
+          Can we add the shorter programmes to a multi-day itinerary?
+        answer: >-
+          Yes. Any of the half-day, one-day, two-day and three-day programmes can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day, the Shangri-La Monkey Trip as a separate two-day block. We price the whole thing together, so your client sees one figure and one contract.
       - type: AccordionItem
         question: >-
           What language are the programmes delivered in?
