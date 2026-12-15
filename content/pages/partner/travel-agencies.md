@@ -43,8 +43,8 @@ sections:
           textAlign: center
     subtitle: >
       Net partner rates, original photography, itineraries written by the
-      people who guide them - and flagship multi-day routes your clients
-      cannot book anywhere else.
+      people who guide them - and flagship multi-day routes rebuilt around
+      your client's arrival city and dates.
     text: ''
     actions:
       - type: Button
@@ -144,12 +144,12 @@ sections:
         tagline: Seven days | Kunming, Dali, Lijiang & Shangri-La
         subtitle: Partner rate on request
         text: >
-          The classic Yunnan loop: the Stone Forest and the Red Land, Dali on
-          the lake, the Old Town and the monastery road up to Shangri-La. It
-          ends where your client can fly home from Kunming or from Diqing. Add
-          gateway-city days in Shanghai, Beijing or Guangzhou on either side,
-          and fill the loose days with any of our half-day to three-day
-          programmes.
+          The classic Yunnan loop: Dali on the lake, the Lashi wetland and
+          Tiger Leaping Gorge, the Old Town and the monastery road up to
+          Shangri-La, then back to Kunming by high-speed train for the flight
+          home. Add gateway-city days in Shanghai, Beijing or Guangzhou on
+          either side, and fill the loose days with any of our half-day to
+          three-day programmes.
         image:
           type: ImageBlock
           url: /images/tours/four-kingdoms/card.webp
@@ -163,12 +163,12 @@ sections:
             style: secondary
       - type: EcotourCard
         title: Yunnan Himalaya Foothills
-        tagline: Eight days | Deqin, Meili Snow Mountain & Kawagebo
+        tagline: Eight days | Dêqên, Meili Snow Mountain & Kawagebo
         subtitle: Partner rate on request
         text: >
-          The deep Tibetan north: the Tea Horse Road town of Deqin, the snow
-          peaks of Meili and the walk to Kawagebo, with the snub-nosed monkeys
-          on the way up. The longest of the three, and the one clients remember.
+          The deep Tibetan north: the town of Dêqên under the snow peaks, the
+          pre-dawn hike for the Kawagebo sunrise and the snub-nosed monkeys on
+          the way back. The longest of the three, and the one clients remember.
           Extend it with gateway-city days, or run the Shangri-La Monkey Trip
           as a separate two-day block on the way back.
         image:
@@ -230,11 +230,11 @@ sections:
     subtitle: >
       A flagship route is the core. Everything else is added around it.
     text: |
-      **Destinations.** Your clients usually land in a Tier-1 gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and the sightseeing in between in full: airport meet and greet, a local guide and a private vehicle.
+      **Destinations.** Your clients land in a major gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and the sightseeing in between: airport meet and greet, a local guide and a private vehicle.
 
-      **Activities.** Any of our half-day to three-day programmes can be inserted into a flagship itinerary. See all programmes [here](/ecotours/ "target=_blank").
+      **Activities.** Any of our half-day to three-day programmes can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day. See all programmes [here](/ecotours/ "target=_blank").
 
-      **One quote.** Tell us which ones fit your dates and we price the route, the city days and the added activities together - so your client sees one figure and one contract.
+      **One quote.** Tell us which ones fit your dates and we price the route, the city days and the added activities together - so your client sees one figure and one contract, and you can quote it straight to them.
     actions: []
     sectionStyle: practical-info
     colors: bg-neutral-fg-dark
@@ -279,8 +279,9 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          Partner rates on all nine published day programmes, and a quoted rate
-          for every multi-day programme, for the dates your clients travel.
+          Partner rates on all nine published half-day and one-day programmes,
+          and a quoted rate for every multi-day route, for the dates your
+          clients travel.
       - type: FeaturedItem
         title: A Named Programme Contact
         icon: /images/shared/partner-benefits/named-contact.png
@@ -300,17 +301,16 @@ sections:
           stock and no watermarks - usable in your brochure, your site and
           your social channels.
       - type: FeaturedItem
-        title: Programmes Only Partners Can Sell
+        title: Routes Only Agencies Can Sell
         icon: /images/shared/partner-benefits/exclusive-programmes.png
         tagline: ''
         subtitle: ''
         text: >
-          Partner-only itineraries and add-on modules that are not offered on
-          the public site: a flagship route rebuilt around your client's arrival
-          city, with the gateway-city days and the extra programme days
-          arranged for them.
+          The flagship route rebuilt around your client's arrival city and
+          dates - a version that is not on the public site, quoted as one
+          package.
       - type: FeaturedItem
-        title: Itineraries Written by the Guides
+        title: Itineraries By Our Guides
         icon: /images/shared/partner-benefits/guide-itineraries.png
         tagline: ''
         subtitle: ''
@@ -363,13 +363,13 @@ sections:
       Four steps from your first email to the end of the trip.
     items:
       - icon: /images/shared/partnership-steps/step-1-enquiry.png
-        title: Send your enquiry
+        title: Send us your enquiry
         subtitle: Step one
         highlight: >
           Tell us your market, your dates and the kind of traveller you are
           selling to. One business day, one reply.
       - icon: /images/shared/partnership-steps/step-2-brief.png
-        title: Get the programme brief and partner rates
+        title: Get the programme brief and rates
         subtitle: Step two
         highlight: >
           We send the itinerary, the inclusions, the group size limit and the
@@ -378,10 +378,8 @@ sections:
         title: Contract with our licensed agency
         subtitle: Step three
         highlight: >
-          The travel contract, the invoice and the travel insurance are issued
-          by the licensed Yunnan travel agency that contracts with you. Cloud
-          Mountain designs and delivers the programme; the agency handles the
-          travel paperwork.
+          The licensed Yunnan agency issues the travel contract, the invoice
+          and the travel insurance. We deliver the programme.
       - icon: /images/shared/partnership-steps/step-4-delivery.png
         title: We run it, you keep the client
         subtitle: Step four
@@ -426,17 +424,17 @@ sections:
         question: >-
           How do the commercial terms work?
         answer: >-
-          Partner rates are quoted per programme and per departure date - net, so you set your own selling price. The nine published day programmes carry a per-person price on their own pages; multi-day programmes are quoted on request because the route, the guide allocation and the group size change the cost. Commission rates are set in the partner agreement, and we send the full rate sheet before you commit to anything.
+          Partner rates are quoted per programme and per departure date - net, so you set your own selling price. Nine published half-day and one-day programmes carry a per-person price on their own pages; the multi-day routes are quoted on request because the route, the guide allocation and the group size change the cost. Commission rates are set in the partner agreement, and we send the full rate sheet before you commit to anything.
       - type: AccordionItem
         question: >-
           Can my clients book these programmes directly with you?
         answer: >-
-          Yes, and they do. The programmes listed on this site are also sold direct to travellers, which is why the partner-exclusive itineraries and add-on modules we offer agencies are worth having - they are not on the public site and cannot be replicated from it.
+          Yes, and they do. The programmes listed on this site are also sold direct to travellers, which is why the route we rebuild for an agency is worth having: the same flagship itinerary shaped around your client's arrival city and dates, quoted as one package. That version is not on the public site - it is a partner offer.
       - type: AccordionItem
         question: >-
           How many people can be in a group?
         answer: >-
-          Two to six. That cap is deliberate: it is what allows a single local specialist to deliver a genuinely deep day rather than a cattle drive, and it is the reason the reviews on our TripAdvisor page mention guides who actually know the villages.
+          Two to six. That cap is deliberate: it is what allows a single local specialist to deliver a genuinely deep day rather than a cattle drive, and it is why our TripAdvisor reviews keep mentioning guides who actually know the villages.
       - type: AccordionItem
         question: >-
           Do you run programmes outside Lijiang?
@@ -618,7 +616,7 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      Two founders, one inbox, no account manager in between.
+      Two founders, no account manager in between.
     items:
       - type: FeaturedItem
         title: Lynne Lyu
@@ -756,7 +754,8 @@ partnerService:
   audience: Travel agencies, tour operators and DMC partners
   description: >
     A partnership programme for travel agencies selling Yunnan: net partner
-    rates on nine published day programmes and quoted multi-day routes,
+    rates on nine published half-day and one-day programmes and quoted
+    multi-day routes,
     original photography, programme briefs and itineraries, and delivery in
     English by Cloud Mountain's own team and local partners in Lijiang,
     Wenhai, Shangri-La, Dali and the Meili region. The travel contract,
@@ -767,8 +766,9 @@ seo:
   type: Seo
   metaTitle: Travel Agency Partnership in Yunnan
   metaDescription: >
-    Sell Yunnan with Cloud Mountain: net partner rates on 9 day programmes,
-    original photography, itineraries and delivery in English by our own team.
+    Sell Yunnan with Cloud Mountain: net partner rates on 9 half-day and
+    one-day programmes, original photography and delivery in English by our
+    own team.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
