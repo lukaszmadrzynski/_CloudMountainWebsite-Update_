@@ -132,6 +132,7 @@ sections:
     items:
       - type: FeaturedItem
         title: Net Partner Rates
+        icon: /images/shared/partner-benefits/net-rates.png
         tagline: ''
         subtitle: ''
         text: >
@@ -139,6 +140,7 @@ sections:
           for every multi-day programme, for the dates your clients travel.
       - type: FeaturedItem
         title: A Named Programme Contact
+        icon: /images/shared/partner-benefits/named-contact.png
         tagline: ''
         subtitle: ''
         text: >
@@ -147,6 +149,7 @@ sections:
           post-trip report.
       - type: FeaturedItem
         title: Original Photography
+        icon: /images/shared/partner-benefits/photography.png
         tagline: ''
         subtitle: ''
         text: >
@@ -155,6 +158,7 @@ sections:
           your social channels.
       - type: FeaturedItem
         title: Programmes Only Partners Can Sell
+        icon: /images/shared/partner-benefits/exclusive-programmes.png
         tagline: ''
         subtitle: ''
         text: >
@@ -164,6 +168,7 @@ sections:
           arranged for them.
       - type: FeaturedItem
         title: Itineraries Written by the Guides
+        icon: /images/shared/partner-benefits/guide-itineraries.png
         tagline: ''
         subtitle: ''
         text: >
@@ -172,6 +177,7 @@ sections:
           the walking time.
       - type: FeaturedItem
         title: Marketing Support
+        icon: /images/shared/partner-benefits/marketing-support.png
         tagline: ''
         subtitle: ''
         text: >

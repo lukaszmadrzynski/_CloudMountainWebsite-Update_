@@ -5,9 +5,10 @@ import Markdown from 'markdown-to-jsx';
 import { mapStylesToClassNames as mapStyles } from '../../../../utils/map-styles-to-class-names';
 import { imageDims } from '../../../../utils/image-dims';
 import Action from '../../../atoms/Action';
+import IconDisplay from '../../../atoms/IconDisplay';
 
 export default function FeaturedItem(props) {
-    const { elementId, title, tagline, subtitle, text, image, actions = [], colors = 'bg-light-fg-dark', styles = {}, hasSectionTitle } = props;
+    const { elementId, title, tagline, subtitle, text, image, icon, actions = [], colors = 'bg-light-fg-dark', styles = {}, hasSectionTitle } = props;
     const fieldPath = props['data-sb-field-path'];
     const TitleTag = hasSectionTitle ? 'h3' : 'h2';
     
@@ -62,6 +63,11 @@ export default function FeaturedItem(props) {
 
             {/* Text content below */}
             <div className="flex flex-col flex-1 relative z-10">
+                {icon && (
+                    <div className="mb-3 flex-shrink-0">
+                        <IconDisplay icon={icon} className="w-10 h-10" />
+                    </div>
+                )}
                 {tagline && !isTestimonial && (
                     <p className="text-xs text-primary font-medium" {...(fieldPath && { 'data-sb-field-path': '.tagline' })}>
                         {tagline}
