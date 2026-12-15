@@ -70,6 +70,7 @@ export default function FeaturedItemsSection(props) {
                     hasTopMargin={!!(badge?.label || title?.text || subtitle)}
                     hasSectionTitle={!!title?.text}
                     hasAnnotations={enableAnnotations}
+                    gridMargin={styles?.grid?.margin ? mapStyles({ margin: styles.grid.margin }) : undefined}
                 />
                 
                 {actions.length > 0 && (
@@ -113,7 +114,7 @@ function FeaturedItemVariants(props) {
 }
 
 function FeaturedItemsThreeColGrid(props) {
-    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations } = props;
+    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations, gridMargin } = props;
     if (items.length === 0) {
         return null;
     }
@@ -121,7 +122,7 @@ function FeaturedItemsThreeColGrid(props) {
     const EcotourCard = getComponent('EcotourCard');
     return (
         <div
-            className={classNames('w-full', 'grid', 'gap-10', 'sm:grid-cols-2', 'lg:grid-cols-3', { 'mt-2': hasTopMargin })}
+            className={classNames('w-full', 'grid', 'gap-10', 'sm:grid-cols-2', 'lg:grid-cols-3', gridMargin || (hasTopMargin ? 'mt-2' : ''))}
             {...(hasAnnotations && { 'data-sb-field-path': '.items' })}
         >
             {items.map((item, index) => {
@@ -135,7 +136,7 @@ function FeaturedItemsThreeColGrid(props) {
 }
 
 function FeaturedItemsTwoColGrid(props) {
-    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations } = props;
+    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations, gridMargin } = props;
     if (items.length === 0) {
         return null;
     }
@@ -143,7 +144,7 @@ function FeaturedItemsTwoColGrid(props) {
     const EcotourCard = getComponent('EcotourCard');
     return (
         <div
-            className={classNames('w-full', 'grid', 'gap-6', 'sm:grid-cols-2', { 'mt-2': hasTopMargin })}
+            className={classNames('w-full', 'grid', 'gap-6', 'sm:grid-cols-2', gridMargin || (hasTopMargin ? 'mt-2' : ''))}
             {...(hasAnnotations && { 'data-sb-field-path': '.items' })}
         >
             {items.map((item, index) => {
@@ -157,7 +158,7 @@ function FeaturedItemsTwoColGrid(props) {
 }
 
 function FeaturedItemsFourColGrid(props) {
-    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations } = props;
+    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations, gridMargin } = props;
     if (items.length === 0) {
         return null;
     }
@@ -165,7 +166,7 @@ function FeaturedItemsFourColGrid(props) {
     const EcotourCard = getComponent('EcotourCard');
     return (
         <div
-            className={classNames('w-full', 'grid', 'gap-6', 'sm:grid-cols-2', 'lg:grid-cols-4', { 'mt-2': hasTopMargin })}
+            className={classNames('w-full', 'grid', 'gap-6', 'sm:grid-cols-2', 'lg:grid-cols-4', gridMargin || (hasTopMargin ? 'mt-2' : ''))}
             {...(hasAnnotations && { 'data-sb-field-path': '.items' })}
         >
             {items.map((item, index) => {
@@ -179,7 +180,7 @@ function FeaturedItemsFourColGrid(props) {
 }
 
 function FeaturedItemsFiveColGrid(props) {
-    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations } = props;
+    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations, gridMargin } = props;
     if (items.length === 0) {
         return null;
     }
@@ -187,7 +188,7 @@ function FeaturedItemsFiveColGrid(props) {
     const EcotourCard = getComponent('EcotourCard');
     return (
         <div
-            className={classNames('w-full', 'grid', 'gap-4', 'sm:grid-cols-2', 'md:grid-cols-3', 'lg:grid-cols-5', { 'mt-2': hasTopMargin })}
+            className={classNames('w-full', 'grid', 'gap-4', 'sm:grid-cols-2', 'md:grid-cols-3', 'lg:grid-cols-5', gridMargin || (hasTopMargin ? 'mt-2' : ''))}
             {...(hasAnnotations && { 'data-sb-field-path': '.items' })}
         >
             {items.map((item, index) => {
@@ -201,7 +202,7 @@ function FeaturedItemsFiveColGrid(props) {
 }
 
 function FeaturedItemsSmallList(props) {
-    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations } = props;
+    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations, gridMargin } = props;
     if (items.length === 0) {
         return null;
     }
@@ -209,7 +210,7 @@ function FeaturedItemsSmallList(props) {
     const EcotourCard = getComponent('EcotourCard');
     return (
         <div
-            className={classNames('w-full', 'max-w-3xl', 'grid', 'gap-10', { 'mt-2': hasTopMargin })}
+            className={classNames('w-full', 'max-w-3xl', 'grid', 'gap-10', gridMargin || (hasTopMargin ? 'mt-2' : ''))}
             {...(hasAnnotations && { 'data-sb-field-path': '.items' })}
         >
             {items.map((item, index) => {
@@ -223,14 +224,14 @@ function FeaturedItemsSmallList(props) {
 }
 
 function FeaturedItemsBigList(props) {
-    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations } = props;
+    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations, gridMargin } = props;
     if (items.length === 0) {
         return null;
     }
     const FeaturedItem = getComponent('FeaturedItem');
     const EcotourCard = getComponent('EcotourCard');
     return (
-        <div className={classNames('w-full', 'grid', 'gap-10', { 'mt-2': hasTopMargin })} {...(hasAnnotations && { 'data-sb-field-path': '.items' })}>
+        <div className={classNames('w-full', 'grid', 'gap-10', gridMargin || (hasTopMargin ? 'mt-2' : ''))} {...(hasAnnotations && { 'data-sb-field-path': '.items' })}>
             {items.map((item, index) => {
                 const CardComponent = item.type === 'EcotourCard' ? EcotourCard : FeaturedItem;
                 return (
@@ -242,14 +243,14 @@ function FeaturedItemsBigList(props) {
 }
 
 function FeaturedItemsToggleList(props) {
-    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations } = props;
+    const { items = [], hasTopMargin, hasSectionTitle, hasAnnotations, gridMargin } = props;
     if (items.length === 0) {
         return null;
     }
     const FeaturedItemToggle = getComponent('FeaturedItemToggle');
     return (
         <div
-            className={classNames('w-full', 'max-w-3xl', 'grid', 'gap-6', { 'mt-2': hasTopMargin })}
+            className={classNames('w-full', 'max-w-3xl', 'grid', 'gap-6', gridMargin || (hasTopMargin ? 'mt-2' : ''))}
             {...(hasAnnotations && { 'data-sb-field-path': '.items' })}
         >
             {items.map((item, index) => (

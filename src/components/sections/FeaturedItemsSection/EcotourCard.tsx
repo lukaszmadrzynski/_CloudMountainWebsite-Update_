@@ -23,6 +23,11 @@ export default function EcotourCard(props) {
 
     // Get the first action URL for card linking
     const firstActionUrl = actions?.[0]?.url;
+    // A card action can ask for a new tab ('target: _blank' in the
+    // content). The overlay below covers the whole card, so it has to
+    // carry the target too - otherwise the card opens in the same tab
+    // while the button underneath says otherwise.
+    const firstActionTarget = actions?.[0]?.target;
 
     // Card classes - Ecotour styling with primary color outline and hover effects
     const cardClasses = classNames(
@@ -57,6 +62,8 @@ export default function EcotourCard(props) {
                 <a 
                     href={firstActionUrl} 
                     className="absolute inset-0 z-20" 
+                    target={firstActionTarget}
+                    rel={firstActionTarget === '_blank' ? 'noopener noreferrer' : undefined}
                     aria-label={title || 'View details'}
                 />
             )}

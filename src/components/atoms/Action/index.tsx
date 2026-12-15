@@ -5,7 +5,7 @@ import Link from '../Link';
 import Calendar from '../../svgs/calendar';
 
 export default function Action(props) {
-    const { elementId, className, label, altText, url, showIcon, icon, iconPosition = 'right', style = 'secondary', isActive = false } = props;
+    const { elementId, className, label, altText, url, showIcon, icon, iconPosition = 'right', style = 'secondary', isActive = false, target } = props;
     const IconComponent = icon ? iconMap[icon] : null;
     const fieldPath = props['data-sb-field-path'];
     const annotations = fieldPath
@@ -28,6 +28,7 @@ export default function Action(props) {
     return (
         <Link
             href={url}
+            target={target}
             aria-label={altText}
             id={elementId}
             aria-current={isActive ? 'page' : undefined}

@@ -8,9 +8,10 @@ export default function Link(props: {
     children: React.ReactNode; 
     href?: string; 
     onClick?: (e: React.MouseEvent<HTMLAnchorElement>) => void; 
+    target?: string; 
     [key: string]: any 
 }) {
-    const { children, href, onClick, ...other } = props;
+    const { children, href, onClick, target, ...other } = props;
     // Handle anchor links (e.g., #partner-form-section)
     const isAnchor = href?.startsWith('#');
     
@@ -31,6 +32,23 @@ export default function Link(props: {
             <a 
                 href={href} 
                 onClick={handleAnchorClick}
+                {...other}
+            >
+                {children}
+            </a>
+        );
+    }
+
+    // An explicit target wins over the default behaviour: the link opens
+    // in the window the content asked for - a new tab for the flagship
+    // programme cards - instead of being routed by Next.js.
+    const explicitTarget = target && target !== '_self';
+    if (explicitTarget) {
+        return (
+            <a
+                href={href}
+                target={target}
+                rel={target === '_blank' ? 'noopener noreferrer' : undefined}
                 {...other}
             >
                 {children}

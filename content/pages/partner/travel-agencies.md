@@ -242,6 +242,7 @@ sections:
             label: Learn More
             altText: View the Yunnan Four Kingdoms programme
             url: /yunnan-four-kingdoms-ecotour
+            target: _blank
             style: secondary
       - type: EcotourCard
         title: Yunnan Himalaya Foothills
@@ -262,6 +263,7 @@ sections:
             label: Learn More
             altText: View the Yunnan Himalaya Foothills programme
             url: /yunnan-himalaya-foothills-ecotour
+            target: _blank
             style: secondary
       - type: EcotourCard
         title: Yunnan Endemic Birding
@@ -282,6 +284,7 @@ sections:
             label: Ask for the Brief
             altText: Ask about the Yunnan Endemic Birding programme
             url: /contact-us
+            target: _blank
             style: secondary
     variant: three-col-grid
     colors: bg-neutral-fg-dark
@@ -295,6 +298,9 @@ sections:
         justifyContent: center
       subtitle:
         textAlign: center
+      grid:
+        margin:
+          top: 40
   - type: GenericSection
     elementId: add-destinations-and-activities
     title:
@@ -309,7 +315,7 @@ sections:
     text: |
       **Destinations.** Your clients usually land in a Tier-1 gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and the sightseeing in between in full: airport meet and greet, a local guide and a private vehicle.
 
-      **Activities.** Any of our half-day, one-day, two-day and three-day programmes can be inserted into a flagship itinerary - the Naxi Heritage Walking Tour, Dongba Culture Hands-On, Taste of Tea & Horse Road, Living Waters of Lashi, E-Biking Lijiang Villages, Lijiang's Forgotten Forest, Hidden Jade Dragon, Lijiang Heavenly Valley, Lijiang Heritage In-Depth, the Shangri-La Monkey Trip, Laojun's Wild Heart and NatGeo's Forever Walk.
+      **Activities.** Any of our half-day to three-day programmes can be inserted into a flagship itinerary. See all programmes [here](/ecotours/ "target=_blank").
 
       **One quote.** Tell us which ones fit your dates and we price the route, the city days and the added activities together - so your client sees one figure and one contract.
     actions: []

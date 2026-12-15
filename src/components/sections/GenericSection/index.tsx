@@ -9,6 +9,28 @@ import Section from '../Section';
 import TitleBlock from '../../blocks/TitleBlock';
 import { Action, Badge } from '../../atoms';
 
+// Inline markdown for the practical-info block. Bold lead-ins render as
+// bold, and a link carries its target in the markdown title -
+// [here](/ecotours/ "target=_blank") - so a link can send the reader to
+// another page in a new tab without losing this one.
+const PRACTICAL_INFO_MARKDOWN = {
+    strong: { props: { className: 'font-semibold' } },
+    a: (props: any) => {
+        const { href, title, children } = props;
+        const target = (title || '').replace(/^target=/, '').trim();
+        const isNewTab = target === '_blank';
+        return (
+            <a
+                href={href}
+                target={isNewTab ? '_blank' : undefined}
+                rel={isNewTab ? 'noopener noreferrer' : undefined}
+            >
+                {children}
+            </a>
+        );
+    }
+};
+
 export default function GenericSection(props) {
     const { elementId, colors, backgroundImage, badge, title, subtitle, text, actions = [], media, styles = {}, enableAnnotations, collapsible = false, sectionStyle } = props;
     const [isExpanded, setIsExpanded] = React.useState(false);
@@ -152,24 +174,26 @@ className={classNames(
                                                 // '**Destinations.**' keeps both asterisks and
                                                 // still renders as bold.
                                                 const cleanLine = line.replace(/^(?:[-•]\s*|\*\s+)/, '').trim();
-                                                const isBold = cleanLine.match(/^\*\*(.+?)\*\*/);
-                                                // The rest of the line after the bold lead-in.
-                                                // Kept apart from the lead-in so a space can
-                                                // be put back between them - '**Destinations.**'
-                                                // must not run into the next word.
-                                                const boldRest = isBold
-                                                    ? cleanLine.replace(/^\*\*(.+?)\*\*:?\s*/, '').trim()
-                                                    : '';
                                                 return (
                                                     <div key={index} className="flex items-start text-left">
-                                                        <span className="inline-block w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-                                                        <span className="text-gray-700 text-base leading-relaxed">
-                                                            {isBold ? (
-                                                                <>
-                                                                    <strong className="font-semibold">{isBold[1]}</strong>
-                                                                    {boldRest ? ' ' + boldRest : ''}
-                                                                </>
-                                                            ) : cleanLine}
+                                                        {/* The dot has to sit on the first line of the
+                                                            text, not above it. The text carries a
+                                                            24px top indent (!mt-6, the same 1.5em
+                                                            the markdown spacing rule gave it), and
+                                                            the first line's x-height centre is
+                                                            15.5px below the text top - so the dot
+                                                            needs 24 + 12 = 36px (mt-9) for its
+                                                            centre to land on the text. */}
+                                                        <span className="inline-block w-2 h-2 rounded-full bg-primary mt-9 mr-3 flex-shrink-0"></span>
+                                                        <span className="text-gray-700 text-base leading-relaxed !mt-6">
+                                                            <Markdown
+                                                                options={{
+                                                                    forceInline: true,
+                                                                    overrides: PRACTICAL_INFO_MARKDOWN
+                                                                }}
+                                                            >
+                                                                {cleanLine}
+                                                            </Markdown>
                                                         </span>
                                                     </div>
                                                 );
