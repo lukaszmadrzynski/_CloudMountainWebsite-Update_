@@ -13,7 +13,11 @@ sections:
     media:
       type: ImageBlock
       url: /images/pages/partner-with-us/partnership-corporate-groups.webp
-      altText: A team in matching rain jackets splashing water at each other in a field after a Yunnan programme
+      altText: A team working together in a flooded rice field during a community programme in Yunnan
+      # This file is a 500x300 crop of the full-resolution photo. When the
+      # original arrives it needs a NEW file name - /images/* is served
+      # immutable for a year, so the old picture would stay in the browser
+      # cache. Then add useSrcSet and sizes, like the travel-agency hero.
     badge:
       type: Badge
       label: ''
@@ -30,7 +34,7 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: Team Building Nobody Has Done Before
+      text: Team Days That Are Not Conference Days
       color: text-dark
       styles:
         self:
@@ -91,7 +95,7 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      A team day in Yunnan is not a conference day with better catering.
+      A team day in Yunnan is not a meeting room with better catering.
     text: >
       Cloud Mountain runs small-group nature and culture programmes for
       companies with sustainability goals, leadership development needs or a
@@ -131,7 +135,7 @@ sections:
     items:
       - type: FeaturedItem
         title: Team Building Adventures
-        tagline: One day | Half-day and one-day programmes
+        tagline: Half-day or one day | Published day programmes
         subtitle: ''
         text: >
           Village e-bike routes, bird surveys and heritage walks that build
@@ -160,8 +164,8 @@ sections:
           nothing scheduled.
         image:
           type: ImageBlock
-          url: /images/tours/lijiang-heavenly-valley/card.webp
-          altText: Heavenly Valley near Lijiang
+          url: /images/tours/himalaya-foothills/card.webp
+          altText: Yunnan Himalaya Foothills - Meili Snow Mountain and Kawagebo
         colors: bg-dark-fg-light
         styles:
           self:
@@ -174,7 +178,7 @@ sections:
             flexDirection: row
       - type: FeaturedItem
         title: Conservation and CSR Days
-        tagline: One day | Half-day and one-day programmes
+        tagline: Half-day or one day | Published day programmes
         subtitle: ''
         text: >
           A working day with the reserve and the local conservation teams -
@@ -273,9 +277,8 @@ sections:
         subtitle: ''
         text: >
           Cloud Mountain is an official partner of the IUCN Task Force on
-          Nature Education and a member of the global #NatureForAll initiative,
-          so the sustainability claim behind your programme has a name behind
-          it.
+          Nature Education and a member of the global #NatureForAll
+          initiative - so your sustainability claim has a name behind it.
     actions: []
     variant: three-col-grid
     colors: bg-neutral-fg-dark
@@ -344,13 +347,13 @@ sections:
     subtitle: >
       Four steps from the first email to the report.
     text: |
-      **1. Tell us about the team.** Team size, dates, budget range and what the programme has to achieve - bonding, leadership, ESG reporting, or all three.
+      **Tell us about the team.** Team size, dates, budget range and what the programme has to achieve - bonding, leadership, ESG reporting, or all three.
 
-      **2. Get a programme proposal.** We come back within one business day with the route, the schedule, the inclusions and the price for your group.
+      **Get a programme proposal.** We come back within one business day with the route, the schedule, the inclusions and the price for your group.
 
-      **3. Contract with our licensed agency.** The travel contract, the invoice and the travel insurance are issued by the licensed Yunnan travel agency that contracts with you. Cloud Mountain designs and delivers the programme.
+      **Contract with our licensed agency.** The contract, the invoice and the travel insurance are issued by the licensed Yunnan agency that contracts with you.
 
-      **4. We run it and report back.** Your team is picked up, guided, fed and looked after. Afterwards you get a short written impact summary with photographs.
+      **We run it and report back.** Your team is picked up, guided, fed and looked after. Afterwards you get a short written impact summary with photographs.
     actions: []
     media:
       type: ImageBlock
@@ -401,7 +404,7 @@ sections:
           Our published programmes are built for two to six guests, so a corporate group runs as several small groups, each with its own guide. For a larger team we design a custom programme - a three-day or longer expedition works better than a big group on a half-day route. Tell us the headcount and we will be straight about what is workable.
       - type: AccordionItem
         question: >-
-          What is the difference between a team building day and a multi-day retreat?
+          Team building day or multi-day retreat?
         answer: >-
           A team building day is one of our published half-day or one-day programmes, adapted for a group, with the social part built into the route. A multi-day retreat adds the meals, the accommodation and the unstructured time - the reflection sessions and the evenings that make a leadership programme work.
       - type: AccordionItem
@@ -577,7 +580,7 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      One of the founders answers every corporate enquiry.
+      Two founders, no account manager in between.
     items:
       - type: FeaturedItem
         title: Lynne Lyu

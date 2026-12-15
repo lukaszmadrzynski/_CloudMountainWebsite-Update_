@@ -14,6 +14,10 @@ sections:
       type: ImageBlock
       url: /images/pages/partner-with-us/partnership-sustainability-consulting.webp
       altText: A facilitator working over a map with a local partner team around the table during a sustainability workshop
+      # This file is a 500x300 crop of the full-resolution photo. When the
+      # original arrives it needs a NEW file name - /images/* is served
+      # immutable for a year, so the old picture would stay in the browser
+      # cache. Then add useSrcSet and sizes, like the travel-agency hero.
     badge:
       type: Badge
       label: ''
@@ -95,11 +99,11 @@ sections:
     text: |
       **Field experience.** More than 12 years of running programmes in diverse environments in Yunnan, with the local authorities, the reserves and the village teams who hold the knowledge.
 
-      **IUCN credentials.** Cloud Mountain is an official partner of the IUCN Task Force on Nature Education and a member of the global #NatureForAll initiative.
+      **IUCN credentials.** Cloud Mountain is an official partner of the IUCN Task Force on Nature Education and a member of the global #NatureForAll initiative, so the claim has a name behind it.
 
       **Local and regional knowledge.** Deep working knowledge of Yunnan and of the national policy and certification frameworks your clients and your regulator sit inside.
 
-      **Measurable impact.** A monitoring framework with numbers in it, not a sustainability statement with adjectives in it.
+      **Measurable impact.** A monitoring framework with numbers in it, not a sustainability statement with adjectives in it - so the claim holds up when someone asks.
     actions: []
     media:
       type: ImageBlock
@@ -213,8 +217,8 @@ sections:
           url: /images/tours/lijiang-old-town/card.webp
           altText: Lijiang Old Town street with red lanterns and the Jade Dragon Snow Mountain behind
       - type: FeaturedItem
-        title: Wenhai and the Lashi Lake Wetlands
-        tagline: Nature reserve and wetland
+        title: Wenhai and the Lashi Wetlands
+        tagline: Two wetland reserves
         subtitle: ''
         text: >
           Wetland conservation, bird survey protocols and the tourism income
@@ -267,15 +271,16 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      A structured approach to sustainable transformation.
+      A four-stage approach, from the first site visit to the numbers at the
+      end of the season.
     text: |
-      **1. Assessment.** We evaluate your current practice on the ground - the site, the operations, the community relationships - and identify what is already working and what is not.
+      **Assessment.** We evaluate your practice on the ground - the site, the operations, the community relationships - and identify what works and what does not.
 
-      **2. Strategy.** We turn the assessment into a roadmap with clear milestones, named owners and the indicators that will show whether it worked.
+      **Strategy.** We turn the assessment into a roadmap with clear milestones, named owners and the indicators that will show whether it worked, and what each step costs.
 
-      **3. Implementation.** We work alongside your team to make the changes, with the training and the supplier conversations that have to happen for them to hold.
+      **Implementation.** We work alongside your team to make the changes, with the training and the supplier conversations that have to happen for them to hold.
 
-      **4. Monitoring.** We stay with it, track the indicators, and revise the plan as the site and the season change.
+      **Monitoring.** We stay with it, track the indicators against the plan, and revise the plan as the site and the season change through the year.
     actions: []
     media:
       type: ImageBlock
@@ -496,7 +501,7 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      The people who would do the work answer the enquiry.
+      Two founders, no account manager in between.
     items:
       - type: FeaturedItem
         title: Lynne Lyu

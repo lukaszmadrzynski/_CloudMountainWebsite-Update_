@@ -230,11 +230,11 @@ sections:
     subtitle: >
       A flagship route is the core. Everything else is added around it.
     text: |
-      **Destinations.** Your clients land in a major gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and the sightseeing in between: airport meet and greet, a local guide and a private vehicle.
+      **Destinations.** Your clients land in a gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and the sightseeing: airport meet and greet, a local guide and a private vehicle.
 
       **Activities.** Any of our half-day to three-day programmes can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day. See all programmes [here](/ecotours/ "target=_blank").
 
-      **One quote.** Tell us which ones fit your dates and we price the route, the city days and the added activities together - so your client sees one figure and one contract, and you can quote it straight to them.
+      **One quote.** Tell us which ones fit your dates and we price the route, the city days and the added activities together - so your client sees one figure and one contract, and you set your own selling price.
     actions: []
     sectionStyle: practical-info
     colors: bg-neutral-fg-dark

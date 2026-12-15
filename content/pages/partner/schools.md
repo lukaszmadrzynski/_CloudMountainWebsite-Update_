@@ -14,6 +14,10 @@ sections:
       type: ImageBlock
       url: /images/pages/partner-with-us/partnership-schools.webp
       altText: A group of students holding an IUCN flag on the riverbank during a sustainability camp in Yunnan
+      # This file is a 500x300 crop of the full-resolution photo. When the
+      # original arrives it needs a NEW file name - /images/* is served
+      # immutable for a year, so the old picture would stay in the browser
+      # cache. Then add useSrcSet and sizes, like the travel-agency hero.
     badge:
       type: Badge
       label: ''
@@ -134,9 +138,9 @@ sections:
         tagline: Middle and high school | Multi-day
         subtitle: ''
         text: >
-          Immersive multi-day camps for student groups, built around
-          conservation fieldwork, leadership and teamwork, with a daily
-          reflection that turns the day into learning.
+          Immersive multi-day camps for student groups: conservation
+          fieldwork, leadership and teamwork, with a daily reflection that
+          turns the day into learning.
         image:
           type: ImageBlock
           url: /images/partner/schools/ledership-hero-icon2.webp
@@ -179,7 +183,8 @@ sections:
         subtitle: ''
         text: >
           A single day of wetland bird survey, biodiversity sampling or
-          heritage interpretation, delivered on our published day programmes.
+          heritage interpretation, delivered on our published day programmes
+          and run by our own team.
         image:
           type: ImageBlock
           url: /images/tours/living-waters-of-lashi/card.webp
@@ -200,7 +205,8 @@ sections:
         subtitle: ''
         text: >
           The same field programmes delivered as a family camp, for schools
-          that run a family engagement week alongside the student trip.
+          that run a family engagement week alongside the student trip and
+          want both audiences outside.
         image:
           type: ImageBlock
           url: /images/partner/schools/family-camp-hero-icon.webp
@@ -272,15 +278,16 @@ sections:
         subtitle: ''
         text: >
           Programmes mapped against the UN Sustainable Development Goals, with
-          students contributing to real conservation and community work
-          rather than only observing it.
+          students contributing to real conservation and community work, not
+          only observing it.
       - type: FeaturedItem
         title: Service Learning
         tagline: ''
         subtitle: ''
         text: >
-          Community service integrated with structured reflection, so the hours
-          count and the learning is visible to the school.
+          Community service integrated with structured reflection, so the
+          hours count, the learning is visible to the school and the
+          reflection can be written up.
     actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
@@ -347,15 +354,15 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      From first email to the parent evening.
+      From first email to the final report.
     text: |
-      **1. Tell us about the group.** Age range, group size, dates, your curriculum framework and any access needs. We come back with a programme outline and a proposal within one business day.
+      **Tell us about the group.** Age range, group size, dates, your curriculum framework and any access needs. We come back with a programme outline and a proposal within one business day.
 
-      **2. We design the programme with you.** A draft itinerary, the learning outcomes mapped to your framework, the risk assessment and the cost. We revise it with you until it fits your calendar.
+      **We design the programme with you.** A draft itinerary, the learning outcomes mapped to your framework, the risk assessment and the cost. We revise it with you until it fits your calendar.
 
-      **3. Contract and logistics.** The travel contract, the invoice and the travel insurance are issued by the licensed Yunnan travel agency that contracts with your school. Cloud Mountain designs and delivers the programme and supplies the supervision.
+      **Contract and logistics.** The travel contract, the invoice and the travel insurance are issued by the licensed Yunnan agency that contracts with your school. We deliver the programme.
 
-      **4. The programme runs, then we report.** Daily briefings and a final written report with photographs, the fieldwork records and the learning outcomes achieved.
+      **The programme runs, then we report.** Daily briefings for your staff, a final written report with photographs, the fieldwork records and the learning outcomes achieved.
     actions: []
     media:
       type: ImageBlock
@@ -582,7 +589,7 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      One of the founders answers every school enquiry.
+      Two founders, no account manager in between.
     items:
       - type: FeaturedItem
         title: Lynne Lyu
