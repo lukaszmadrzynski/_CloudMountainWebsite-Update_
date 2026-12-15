@@ -12,8 +12,14 @@ sections:
     actions: []
     media:
       type: ImageBlock
-      url: /images/pages/partner-with-us/partnership-travel-agencies.webp
+      url: /images/pages/partner-with-us/partnership-travel-agencies-hero.webp
       altText: A group of travellers in winter jackets standing in front of prayer flags and the snow peaks of the Tibetan plateau
+      # The photo is shown at the width of the text column below it.
+      # 'max-w-sectionBody' caps it there on a wide screen, and the
+      # source set lets the browser pick the file that fits the screen.
+      className: w-full max-w-sectionBody
+      useSrcSet: true
+      sizes: "(max-width: 846px) 100vw, 846px"
     badge:
       type: Badge
       label: ''
@@ -119,95 +125,6 @@ sections:
           - pb-8
       subtitle:
         textAlign: center
-  - type: FeaturedItemsSection
-    title:
-      type: TitleBlock
-      text: What Every Partner Gets
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    subtitle: >
-      The same six things, whichever market you sell to.
-    items:
-      - type: FeaturedItem
-        title: Net Partner Rates
-        icon: /images/shared/partner-benefits/net-rates.png
-        tagline: ''
-        subtitle: ''
-        text: >
-          Partner rates on all nine published day programmes, and a quoted rate
-          for every multi-day programme, for the dates your clients travel.
-      - type: FeaturedItem
-        title: A Named Programme Contact
-        icon: /images/shared/partner-benefits/named-contact.png
-        tagline: ''
-        subtitle: ''
-        text: >
-          One person who knows your file, answers in English within one
-          business day and stays with you from the first enquiry to the
-          post-trip report.
-      - type: FeaturedItem
-        title: Original Photography
-        icon: /images/shared/partner-benefits/photography.png
-        tagline: ''
-        subtitle: ''
-        text: >
-          Our own photography, shot on our own routes, with no third-party
-          stock and no watermarks - usable in your brochure, your site and
-          your social channels.
-      - type: FeaturedItem
-        title: Programmes Only Partners Can Sell
-        icon: /images/shared/partner-benefits/exclusive-programmes.png
-        tagline: ''
-        subtitle: ''
-        text: >
-          Partner-only itineraries and add-on modules that are not offered on
-          the public site: a flagship route rebuilt around your client's arrival
-          city, with the gateway-city days and the extra programme days
-          arranged for them.
-      - type: FeaturedItem
-        title: Itineraries Written by the Guides
-        icon: /images/shared/partner-benefits/guide-itineraries.png
-        tagline: ''
-        subtitle: ''
-        text: >
-          Every programme is designed by the people who run it. The itinerary
-          you sell is the itinerary we deliver, down to the meeting point and
-          the walking time.
-      - type: FeaturedItem
-        title: Marketing Support
-        icon: /images/shared/partner-benefits/marketing-support.png
-        tagline: ''
-        subtitle: ''
-        text: >
-          Programme briefs, trip fact sheets, images and copy for your
-          brochure and your website - written for agents, not for a brochure
-          filler.
-    actions: []
-    variant: three-col-grid
-    colors: bg-neutral-fg-dark
-    styles:
-      self:
-        padding:
-          - pt-8
-          - pl-8
-          - pb-8
-          - pr-8
-        justifyContent: center
-      subtitle:
-        textAlign: center
-  - type: DividerSection
-    title: Divider
-    elementId: ''
-    colors: bg-neutral-fg-dark
-    styles:
-      self:
-        padding:
-          - pt-4
-          - pl-4
-          - pb-4
-          - pr-4
   - type: FeaturedItemsSection
     elementId: flagship-programmes
     title:
@@ -334,6 +251,95 @@ sections:
         textAlign: center
       text:
         textAlign: left
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: FeaturedItemsSection
+    title:
+      type: TitleBlock
+      text: What Every Partner Gets
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      The same six things, whichever market you sell to.
+    items:
+      - type: FeaturedItem
+        title: Net Partner Rates
+        icon: /images/shared/partner-benefits/net-rates.png
+        tagline: ''
+        subtitle: ''
+        text: >
+          Partner rates on all nine published day programmes, and a quoted rate
+          for every multi-day programme, for the dates your clients travel.
+      - type: FeaturedItem
+        title: A Named Programme Contact
+        icon: /images/shared/partner-benefits/named-contact.png
+        tagline: ''
+        subtitle: ''
+        text: >
+          One person who knows your file, answers in English within one
+          business day and stays with you from the first enquiry to the
+          post-trip report.
+      - type: FeaturedItem
+        title: Original Photography
+        icon: /images/shared/partner-benefits/photography.png
+        tagline: ''
+        subtitle: ''
+        text: >
+          Our own photography, shot on our own routes, with no third-party
+          stock and no watermarks - usable in your brochure, your site and
+          your social channels.
+      - type: FeaturedItem
+        title: Programmes Only Partners Can Sell
+        icon: /images/shared/partner-benefits/exclusive-programmes.png
+        tagline: ''
+        subtitle: ''
+        text: >
+          Partner-only itineraries and add-on modules that are not offered on
+          the public site: a flagship route rebuilt around your client's arrival
+          city, with the gateway-city days and the extra programme days
+          arranged for them.
+      - type: FeaturedItem
+        title: Itineraries Written by the Guides
+        icon: /images/shared/partner-benefits/guide-itineraries.png
+        tagline: ''
+        subtitle: ''
+        text: >
+          Every programme is designed by the people who run it. The itinerary
+          you sell is the itinerary we deliver, down to the meeting point and
+          the walking time.
+      - type: FeaturedItem
+        title: Marketing Support
+        icon: /images/shared/partner-benefits/marketing-support.png
+        tagline: ''
+        subtitle: ''
+        text: >
+          Programme briefs, trip fact sheets, images and copy for your
+          brochure and your website - written for agents, not for a brochure
+          filler.
+    actions: []
+    variant: three-col-grid
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-8
+          - pb-8
+          - pr-8
+        justifyContent: center
+      subtitle:
+        textAlign: center
   - type: DividerSection
     title: Divider
     elementId: ''

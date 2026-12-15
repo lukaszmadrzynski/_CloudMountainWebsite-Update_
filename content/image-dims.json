@@ -143,9 +143,25 @@
     "w": 500,
     "h": 300
   },
-  "/pages/partner-with-us/partnership-travel-agencies.webp": {
-    "w": 500,
-    "h": 300
+  "/pages/partner-with-us/partnership-travel-agencies-hero-lg.webp": {
+    "w": 1280,
+    "h": 768
+  },
+  "/pages/partner-with-us/partnership-travel-agencies-hero-md.webp": {
+    "w": 1024,
+    "h": 614
+  },
+  "/pages/partner-with-us/partnership-travel-agencies-hero-sm.webp": {
+    "w": 640,
+    "h": 384
+  },
+  "/pages/partner-with-us/partnership-travel-agencies-hero-xl.webp": {
+    "w": 1600,
+    "h": 960
+  },
+  "/pages/partner-with-us/partnership-travel-agencies-hero.webp": {
+    "w": 1692,
+    "h": 1015
   },
   "/pages/why-us/Collaboration.webp": {
     "w": 1366,

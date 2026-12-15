@@ -2,10 +2,10 @@ import * as React from 'react';
 import classNames from 'classnames';
 
 import { mapStylesToClassNames as mapStyles } from '../../../utils/map-styles-to-class-names';
-import { imageDims } from '../../../utils/image-dims';
+import { imageDims, srcSetFor } from '../../../utils/image-dims';
 
 export default function ImageBlock(props) {
-    const { elementId, className, imageClassName, url, altText = '', width, height, aspectRatio, styles = {} } = props;
+    const { elementId, className, imageClassName, url, altText = '', width, height, aspectRatio, styles = {}, useSrcSet = false, sizes } = props;
     if (!url) {
         return null;
     }
@@ -28,6 +28,13 @@ export default function ImageBlock(props) {
     // images (e.g. ecotours-listing/expeditions-banner.webp is 1.59:1)
     // and the wrapper's mismatch with the image's natural ratio would
     // cause subtle reflows when the image streamed in.
+    // A responsive source set is opt-in: only the caller knows how wide
+    // the image is rendered, and only the caller can say so through the
+    // 'sizes' attribute. srcSetFor() only returns a ladder when the
+    // -sm/-md/-lg/-xl variants exist in the build, so it can never
+    // point the browser at a file that is not there.
+    const srcset = useSrcSet ? srcSetFor(url) : undefined;
+
     const manifestDims = imageDims(url);
     const effectiveWidth = width ?? manifestDims.width;
     const effectiveHeight = height ?? manifestDims.height;
@@ -66,6 +73,8 @@ export default function ImageBlock(props) {
                     styles?.self?.borderRadius ? mapStyles({ borderRadius: styles?.self?.borderRadius }) : undefined
                 )}
                 src={url}
+                srcSet={srcset}
+                sizes={srcset ? (sizes || '100vw') : undefined}
                 alt={altText}
                 width={effectiveWidth}
                 height={effectiveHeight}

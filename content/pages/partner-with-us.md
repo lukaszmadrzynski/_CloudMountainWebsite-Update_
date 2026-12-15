@@ -88,7 +88,7 @@ sections:
           astonishing Yunnan to your customers. Access competitive rates and marketing support.
         image:
           type: ImageBlock
-          url: /images/pages/partner-with-us/partnership-travel-agencies.webp
+          url: /images/pages/partner-with-us/partnership-travel-agencies-hero-sm.webp
           altText: Travel Agencies Partnership
           styles:
             self:
