@@ -63,9 +63,13 @@ export default function FeaturedItem(props) {
 
             {/* Text content below */}
             <div className="flex flex-col flex-1 relative z-10">
+                {/* The icon sits flush with the card's text column and
+                    directly above the title. The artwork fills 85% of the
+                    canvas, so a 56px box leaves a 48px mark with an even
+                    8px gap to the title. */}
                 {icon && (
-                    <div className="mb-3 flex-shrink-0">
-                        <IconDisplay icon={icon} className="w-10 h-10" />
+                    <div className="mb-2 flex-shrink-0">
+                        <IconDisplay icon={icon} className="w-14 h-14" />
                     </div>
                 )}
                 {tagline && !isTestimonial && (
