@@ -8,9 +8,14 @@ import Action from '../../../atoms/Action';
 import IconDisplay from '../../../atoms/IconDisplay';
 
 export default function FeaturedItem(props) {
-    const { elementId, title, tagline, subtitle, text, image, icon, actions = [], colors = 'bg-light-fg-dark', styles = {}, hasSectionTitle } = props;
+    const { elementId, title, tagline, subtitle, text, image, icon, actions = [], colors = 'bg-light-fg-dark', styles = {}, hasSectionTitle, align = 'left' } = props;
     const fieldPath = props['data-sb-field-path'];
     const TitleTag = hasSectionTitle ? 'h3' : 'h2';
+
+    // "center" centres the icon, the title and the body over each other.
+    // It is opt-in, so the cards that are left-aligned across the rest of
+    // the site keep their alignment.
+    const isCentered = align === 'center';
     
     const hasImage = !!(image?.url || image?.altText);
 
@@ -64,16 +69,20 @@ export default function FeaturedItem(props) {
             {/* Text content below */}
             <div className="flex flex-col flex-1 relative z-10">
                 {/* The icon sits flush with the card's text column and
-                    directly above the title. The artwork fills 85% of the
-                    canvas, so a 56px box leaves a 48px mark with an even
+                    directly above the title - or centred over the card
+                    when the card asks for it. The artwork fills 96% of the
+                    canvas, so a 56px box leaves a 54px mark with an even
                     8px gap to the title. */}
                 {icon && (
-                    <div className="mb-2 flex-shrink-0">
+                    <div className={classNames('mb-2 flex-shrink-0', isCentered && 'flex justify-center')}>
                         <IconDisplay icon={icon} className="w-14 h-14" />
                     </div>
                 )}
                 {tagline && !isTestimonial && (
-                    <p className="text-xs text-primary font-medium" {...(fieldPath && { 'data-sb-field-path': '.tagline' })}>
+                    <p
+                        className={classNames('text-xs text-primary font-medium', isCentered && 'text-center')}
+                        {...(fieldPath && { 'data-sb-field-path': '.tagline' })}
+                    >
                         {tagline}
                     </p>
                 )}
@@ -81,7 +90,7 @@ export default function FeaturedItem(props) {
                     <TitleTag
                         className={classNames('text-xl font-semibold', {
                             'mt-1': tagline
-                        })}
+                        }, isCentered && 'text-center')}
                         {...(fieldPath && { 'data-sb-field-path': '.title' })}
                     >
                         {title}
@@ -91,7 +100,7 @@ export default function FeaturedItem(props) {
                     <div
                         className={classNames('text-base mt-3', colors?.includes('bg-dark-fg-light') ? 'text-white' : 'text-dark', {
                             'mt-3': tagline || title || subtitle
-                        })}
+                        }, isCentered && 'text-center')}
                         {...(fieldPath && { 'data-sb-field-path': '.text' })}
                     >
                         <Markdown className={colors?.includes('bg-dark-fg-light') ? 'text-white' : 'text-dark'}>{text}</Markdown>

@@ -273,6 +273,7 @@ sections:
       The same six things, whichever market you sell to.
     items:
       - type: FeaturedItem
+        align: center
         title: Net Partner Rates
         icon: /images/shared/partner-benefits/net-rates.png
         tagline: ''
@@ -282,6 +283,7 @@ sections:
           and a quoted rate for every multi-day route, for the dates your
           clients travel.
       - type: FeaturedItem
+        align: center
         title: A Named Programme Contact
         icon: /images/shared/partner-benefits/named-contact.png
         tagline: ''
@@ -291,6 +293,7 @@ sections:
           business day and stays with you from the first enquiry to the
           post-trip report.
       - type: FeaturedItem
+        align: center
         title: Original Photography
         icon: /images/shared/partner-benefits/photography.png
         tagline: ''
@@ -300,6 +303,7 @@ sections:
           stock and no watermarks - usable in your brochure, your site and
           your social channels.
       - type: FeaturedItem
+        align: center
         title: Routes Only Agencies Can Sell
         icon: /images/shared/partner-benefits/exclusive-programmes.png
         tagline: ''
@@ -309,6 +313,7 @@ sections:
           dates - a version that is not on the public site, quoted as one
           package.
       - type: FeaturedItem
+        align: center
         title: Itineraries By Our Guides
         icon: /images/shared/partner-benefits/guide-itineraries.png
         tagline: ''
@@ -318,6 +323,7 @@ sections:
           you sell is the itinerary we deliver, down to the meeting point and
           the walking time.
       - type: FeaturedItem
+        align: center
         title: Marketing Support
         icon: /images/shared/partner-benefits/marketing-support.png
         tagline: ''
