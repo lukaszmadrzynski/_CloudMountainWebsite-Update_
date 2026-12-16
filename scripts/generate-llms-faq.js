@@ -31,6 +31,7 @@ const fm = require('front-matter');
 const REPO = path.join(__dirname, '..');
 const ECOTOURS = path.join(REPO, 'content', 'pages', 'ecotours');
 const PARTNERS = path.join(REPO, 'content', 'pages', 'partner');
+const HUB = path.join(REPO, 'content', 'pages', 'partner-with-us.md');
 const TARGET = path.join(REPO, 'public', 'llms-full.txt');
 
 const BEGIN = '<!-- BEGIN GENERATED FAQ -->';
@@ -195,6 +196,43 @@ function collectPartners() {
     return { partners, questions, newest };
 }
 
+/**
+ * The partnership hub (/partner/) carries its own FAQ - the questions every
+ * kind of business partner asks before it signs anything. It is published, so
+ * its answers belong in the AI file exactly as the published sub-page answers
+ * do.
+ */
+function collectHub() {
+    const empty = { partners: [], questions: 0, newest: 0 };
+    if (!fs.existsSync(HUB)) return empty;
+
+    const stat = fs.statSync(HUB);
+    const doc = fm(fs.readFileSync(HUB, 'utf8'));
+    const page = doc.attributes || {};
+    if (page.isDraft) return empty;
+
+    const items = faqOf(page);
+    if (!items.length) return empty;
+
+    const lines = [];
+    lines.push(`### ${page.title || 'Partner With Us'} - FAQs`);
+    lines.push('');
+    lines.push(`URL: ${SITE}/partner/`);
+    lines.push('');
+    for (const it of items) {
+        lines.push(`**${it.q}**`);
+        lines.push('');
+        lines.push(it.a);
+        lines.push('');
+    }
+
+    return {
+        partners: [lines.join('\n').replace(/\n+$/, '')],
+        questions: items.length,
+        newest: stat.mtimeMs
+    };
+}
+
 function buildBlock(programmes, questions) {
     const head = [
         BEGIN,
@@ -297,22 +335,27 @@ function main() {
     }
 
     // The partnership FAQs follow the programme FAQs, in their own marked
-    // block. They are generated from the published partner pages, so a
+    // block. They are generated from the published partnership pages, so a
     // partner page cannot be published without its answers reaching the AI
     // file - and a partner page that goes back to draft must take its
-    // answers out of the file with it. The four partner programme pages are
-    // drafts as of 2026-12-08 (Lukas: not ready to be online), so the
-    // block is removed until they come back.
+    // answers out of the file with it. The partnership hub (/partner/) is
+    // published and carries its own FAQ, so it is collected here too. The
+    // travel-agency sub-page is published (2026-12-16); the schools,
+    // corporate and consulting sub-pages are still drafts and stay out of
+    // the file until they are published.
     const partner = collectPartners();
-    if (partner.partners.length) {
+    const hub = collectHub();
+    const partnerPages = hub.partners.concat(partner.partners);
+    const partnerQuestions = hub.questions + partner.questions;
+    if (partnerPages.length) {
         next = replaceBlock(
             next,
             BEGIN_PARTNER,
             END_PARTNER,
-            buildPartnerBlock(partner.partners, partner.questions),
+            buildPartnerBlock(partnerPages, partnerQuestions),
             END
         );
-        newest = Math.max(newest, partner.newest);
+        newest = Math.max(newest, hub.newest, partner.newest);
     } else {
         next = removeBlock(next, BEGIN_PARTNER, END_PARTNER);
     }
@@ -329,8 +372,8 @@ function main() {
 
     fs.writeFileSync(TARGET, next, 'utf8');
     console.log(`[generate-llms-faq] published ${questions} questions across ${programmes.length} programmes -> ${path.relative(REPO, TARGET)}`);
-    if (partner.partners.length) {
-        console.log(`[generate-llms-faq] published ${partner.questions} partnership questions across ${partner.partners.length} partnership pages`);
+    if (partnerPages.length) {
+        console.log(`[generate-llms-faq] published ${partnerQuestions} partnership questions across ${partnerPages.length} partnership pages`);
     }
 }
 

@@ -55,6 +55,20 @@
           },
           "required": ["tour_slug"]
         }
+      },
+      {
+        "name": "get_partnership_programmes",
+        "description": "List Cloud Mountain's four business-to-business partnership programmes (travel agencies, schools and education, corporate groups, sustainability consulting) with what each one includes and how to enquire.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "programme_type": {
+              "type": "string",
+              "enum": ["travel-agencies", "schools", "corporate", "consulting"],
+              "description": "Optional filter by partnership programme."
+            }
+          }
+        }
       }
     ],
     "resources": [
@@ -74,6 +88,12 @@
         "uri": "blog://all",
         "name": "All blog posts",
         "description": "Blog post index with titles, dates, authors, and URLs.",
+        "mimeType": "application/json"
+      },
+      {
+        "uri": "partnership://programmes",
+        "name": "Partnership programmes",
+        "description": "The four B2B partnership programmes, what a partner gets, the commercial model and the enquiry route.",
         "mimeType": "application/json"
       }
     ],
@@ -95,6 +115,8 @@
     "seeAlso": [
       "https://cloudmountain.top/llms.txt",
       "https://cloudmountain.top/llms-full.txt",
+      "https://cloudmountain.top/llms-partner.txt",
+      "https://cloudmountain.top/partner/travel-agencies/",
       "https://cloudmountain.top/.well-known/agent-skills/index.json"
     ]
   }

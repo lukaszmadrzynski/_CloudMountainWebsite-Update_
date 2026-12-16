@@ -34,7 +34,7 @@
   #   - rel="ai-content-full"                -> llms-full.txt (full AI content)
   #   - rel="mcp-server-card"                -> MCP server card (SEP-1649)
   #   - rel="agent-skills"                   -> Agent Skills Discovery index
-  Link: </llms.txt>; rel="alternate"; type="text/markdown"; title="Cloud Mountain - AI content summary", </llms-full.txt>; rel="alternate"; type="text/markdown"; title="Cloud Mountain - full AI content", </llms.txt>; rel="ai-content", </llms-full.txt>; rel="ai-content-full", </contact-us/>; rel="help", </why-us/>; rel="author", </site.webmanifest>; rel="manifest", </favicon.ico>; rel="icon", </.well-known/mcp/server-card.json>; rel="mcp-server-card", </.well-known/agent-skills/index.json>; rel="agent-skills", </sitemap.xml>; rel="sitemap"
+  Link: </llms.txt>; rel="alternate"; type="text/markdown"; title="Cloud Mountain - AI content summary", </llms-full.txt>; rel="alternate"; type="text/markdown"; title="Cloud Mountain - full AI content", </llms-partner.txt>; rel="alternate"; type="text/markdown"; title="Cloud Mountain - partner brief", </llms.txt>; rel="ai-content", </llms-full.txt>; rel="ai-content-full", </contact-us/>; rel="help", </why-us/>; rel="author", </site.webmanifest>; rel="manifest", </favicon.ico>; rel="icon", </.well-known/mcp/server-card.json>; rel="mcp-server-card", </.well-known/agent-skills/index.json>; rel="agent-skills", </sitemap.xml>; rel="sitemap"
   # Content Security Policy
   # - default-src 'self': only same-origin by default
   # - script-src: 'unsafe-inline' required for the Google Analytics inline init in _app.js and Next.js hydration

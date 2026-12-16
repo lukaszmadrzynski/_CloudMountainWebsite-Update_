@@ -8,6 +8,17 @@
 # prevent accidental future over-blocking in the Cloudflare AI Crawl Control
 # dashboard from silently re-disallowing them.
 #
+# Three kinds of AI crawler are listed below, and they are not the same thing:
+#   - SEARCH crawlers fetch pages to put them in an answer engine's index.
+#     OAI-SearchBot (ChatGPT search), Claude-SearchBot (Claude search),
+#     PerplexityBot, Applebot, Google-Extended and DuckAssistBot decide
+#     whether Cloud Mountain shows up in an AI answer. All are allowed.
+#   - TRAINING crawlers fetch pages to train a model. GPTBot, ClaudeBot,
+#     CCBot, Bytespider and Amazonbot are allowed to crawl, but the
+#     Content-Signal below asks that our content not be used for training.
+#   - USER-TRIGGERED fetchers fetch one page because a person asked for it.
+#     ChatGPT-User, Claude-User and Perplexity-User are allowed.
+#
 # For AI-specific discovery we publish /llms.txt and /llms-full.txt as
 # editorial content catalogues — see https://llmstxt.org for the spec.
 # They carry the published per-person price for the half-day and one-day
@@ -15,6 +26,8 @@
 # Mountain does not sell travel. Multi-day programmes are quoted on request.
 # Travel products are contracted and operated by a licensed Yunnan travel
 # agency, which is named to the traveller before any payment is made.
+# A third file, /llms-partner.txt, is the business-to-business brief: the four
+# partnership programmes, what a partner gets, and how to enquire.
 #
 # Content Signals (https://contentsignals.org/) — explicit AI usage preferences.
 # - ai-train=no: do not use our content to train AI models
@@ -53,6 +66,27 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+# Search crawlers - these decide whether Cloud Mountain appears in an
+# AI answer, so they are the ones that matter most for discovery.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+# User-triggered fetchers - one page, fetched because a person asked.
+User-agent: Claude-User
+Allow: /
+
 User-agent: GoogleOther
 Allow: /
 
@@ -81,3 +115,4 @@ Sitemap: https://cloudmountain.top/sitemap.xml
 # that some crawlers and plugins read instead. Google ignores directives it
 # does not know, so it costs nothing.
 Llms-txt: https://cloudmountain.top/llms.txt
+Llms-Partner-Txt: https://cloudmountain.top/llms-partner.txt

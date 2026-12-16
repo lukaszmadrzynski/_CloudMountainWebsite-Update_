@@ -723,9 +723,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Learn More
-            altText: See the schools and education partnership programme
-            url: /partner/schools
+            label: Inquire Now
+            altText: Inquire about the schools and education partnership programme
+            url: /partner/?type=schools#partnership-form
             showIcon: false
             style: outline
             elementId: ''
@@ -755,9 +755,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Learn More
-            altText: See the corporate groups partnership programme
-            url: /partner/corporate
+            label: Inquire Now
+            altText: Inquire about the corporate groups partnership programme
+            url: /partner/?type=corporate#partnership-form
             showIcon: false
             style: outline
             elementId: ''
@@ -787,9 +787,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Learn More
-            altText: See the sustainability consulting partnership programme
-            url: /partner/consulting
+            label: Inquire Now
+            altText: Inquire about the sustainability consulting partnership programme
+            url: /partner/?type=consulting#partnership-form
             showIcon: false
             style: outline
             elementId: ''
@@ -817,7 +817,7 @@ sections:
       subtitle:
         textAlign: center
 slug: /partner/travel-agencies
-isDraft: true
+isDraft: false
 breadcrumbLabel: Travel Agency Partnership
 partnerService:
   name: Travel Agency Partnership Programme
@@ -835,19 +835,21 @@ partnerService:
   contactEmail: lukas@cloudmountain.top
 seo:
   type: Seo
-  metaTitle: Travel Agency Partnership in Yunnan
+  metaTitle: Yunnan Travel Agency Partner | Net Rates
   metaDescription: >
-    Sell Yunnan with Cloud Mountain: net partner rates on 9 half-day and
-    one-day programmes, original photography and delivery in English by our
-    own team.
+    Yunnan travel agency partner: net partner rates on 9 half-day and one-day
+    programmes, tailor-made multi-day routes, original photography, English
+    delivery.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
       property: keywords
       content: >
-        travel agency partnership China, Yunnan tours for agencies, sustainable
-        travel China partners, travel agency Yunnan, China ecotours wholesale,
-        travel agent Yunnan, commission based travel China, Yunnan DMC partner,
-        Lijiang tour operator partner, Yunnan net rates agency
+        Yunnan travel agency partner, Yunnan DMC partner, travel agency
+        partnership Yunnan, net partner rates Yunnan, tailor-made Yunnan tours,
+        Yunnan tour operator for agencies, wholesale Yunnan tours, sustainable
+        travel operator China, premium Yunnan travel, B2B travel China, Yunnan
+        DMC collaboration, Lijiang tour operator partner, Yunnan net rates
+        agency, commission based travel China
 ---

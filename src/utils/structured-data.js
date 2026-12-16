@@ -123,6 +123,61 @@ const SITE_KEYWORDS = [
     'responsible tourism Yunnan'
 ];
 
+// Business-to-business terms. A prospective partner searching for an operator
+// uses these words, not the traveller words above: "DMC partner", "net rates",
+// "tailor-made". They are kept separate from SITE_KEYWORDS so a traveller's
+// programme page does not claim to be a business-to-business page. The
+// Organization and the LocalBusiness carry both sets, because the company
+// genuinely serves both audiences.
+const B2B_KEYWORDS = [
+    'Yunnan travel agency partner', 'Yunnan DMC partner',
+    'Yunnan tour operator partner', 'Yunnan tour operator for agencies',
+    'travel agency partnership Yunnan', 'net partner rates Yunnan',
+    'wholesale Yunnan tours', 'tailor-made Yunnan tours',
+    'custom Yunnan itineraries', 'Yunnan B2B travel',
+    'sustainable travel operator Yunnan', 'premium Yunnan travel',
+    'Yunnan trade partner', 'DMC collaboration Yunnan'
+];
+
+const ALL_KEYWORDS = SITE_KEYWORDS.concat(B2B_KEYWORDS);
+
+// The four partnership programmes, as a catalogue of services.
+//
+// This is the one place on the site that says, in structured data, "these are
+// the business-to-business services we offer". It is emitted only on the
+// partnership pages, so the traveller pages do not carry a catalogue they
+// have nothing to do with.
+//
+// The three unpublished sub-pages (schools, corporate, consulting) point at
+// the hub's inquiry form with the partnership type preselected, because their
+// own pages are still drafts and their URLs do not resolve yet.
+const PARTNERSHIP_CATALOG = [
+    {
+        name: 'Travel agency partnership programme',
+        serviceType: 'B2B travel agency partnership programme in Yunnan, China',
+        description: 'Net partner rates on the published half-day and one-day programmes, quoted rates on multi-day routes, tailor-made itineraries rebuilt around the client\'s arrival city and dates, original photography, programme briefs, and delivery in English by Cloud Mountain\'s own team and local partners. The travel contract, invoice and travel insurance are issued by the licensed Yunnan travel agency that contracts with the partner.',
+        url: `${SITE_URL}/partner/travel-agencies/`
+    },
+    {
+        name: 'Schools and education partnership programme',
+        serviceType: 'B2B student nature and sustainability programme provider in Yunnan, China',
+        description: 'Curriculum-aligned student eco camps, leadership and team programmes, one-day field study days and family eco camps, mapped to IB, AP and A-Level frameworks and the UN Sustainable Development Goals.',
+        url: `${SITE_URL}/partner/?type=schools#partnership-form`
+    },
+    {
+        name: 'Corporate groups partnership programme',
+        serviceType: 'B2B team building, leadership retreat and CSR programme provider in Yunnan, China',
+        description: 'Team building days, leadership retreats, conservation and CSR days and custom multi-day expeditions, delivered in English with a written impact summary and photographs afterwards.',
+        url: `${SITE_URL}/partner/?type=corporate#partnership-form`
+    },
+    {
+        name: 'Sustainability consulting partnership programme',
+        serviceType: 'B2B destination and DMC sustainability consulting in Yunnan, China',
+        description: 'Destination and DMC sustainability audits, strategy development, Green Globe and EarthCheck certification support, and on-site training for guides, drivers and front-desk teams.',
+        url: `${SITE_URL}/partner/?type=consulting#partnership-form`
+    }
+];
+
 // Strip simple markdown wrappers from a string. Used to turn "**Price:**
 // on request" into plain text before stuffing it into schema fields.
 function stripMarkdown(s) {
@@ -161,12 +216,51 @@ function absoluteUrl(maybePath) {
     return SITE_URL + '/' + maybePath;
 }
 
+// Is this page one of the partnership pages? The hub (/partner/) and the
+// published sub-pages carry a `partnerService` block; the URL test covers a
+// partnership page that has not got one yet.
+function isPartnerPage(page) {
+    if (page?.partnerService) return true;
+    const urlPath = page?.__metadata?.urlPath || '';
+    return urlPath.startsWith('/partner');
+}
+
+// The keyword set that fits the page: the traveller terms everywhere, the
+// business-to-business terms on the partnership pages.
+function keywordsFor(page) {
+    return isPartnerPage(page) ? ALL_KEYWORDS : SITE_KEYWORDS;
+}
+
+// The OfferCatalogue node for the partnership pages. Null on every other
+// page, so the traveller pages carry no business-to-business catalogue.
+function offerCatalogNode(page) {
+    if (!isPartnerPage(page)) return null;
+    return {
+        '@type': 'OfferCatalog',
+        '@id': `${SITE_URL}/#partnership-programmes`,
+        name: 'Yunnan partnership programmes',
+        description: 'Four business-to-business partnership programmes: travel agency partnership, schools and education, corporate groups, and sustainability consulting for destinations and DMC partners.',
+        itemListElement: PARTNERSHIP_CATALOG.map(item => ({
+            '@type': 'Offer',
+            itemOffered: {
+                '@type': 'Service',
+                name: item.name,
+                serviceType: item.serviceType,
+                description: item.description,
+                url: item.url,
+                provider: { '@id': ORG_ID },
+                areaServed: { '@type': 'AdministrativeArea', name: 'Worldwide' }
+            }
+        }))
+    };
+}
+
 // ---------------------------------------------------------------------------
 // Site-wide nodes (on every page)
 // ---------------------------------------------------------------------------
 
-function organizationNode() {
-    return {
+function organizationNode(page) {
+    const node = {
         '@type': 'Organization',
         '@id': ORG_ID,
         name: SITE_NAME,
@@ -175,7 +269,7 @@ function organizationNode() {
         url: SITE_URL,
         logo: LOGO_URL,
         description: 'Cloud Mountain (丽江云山教育咨询有限公司, USCC 91530702MAD534D13B) is a content and programme-design company based in Shuhe, Lijiang, Yunnan, China. We design and deliver small-group (2-6 guests) nature and culture programmes across northwest Yunnan: itinerary design, ecology survey methodology, original photography and English-language interpretation. Cloud Mountain is not a travel agency; travel products based on our programmes are contracted and operated by a licensed Yunnan travel agency.',
-        keywords: SITE_KEYWORDS.join(', '),
+        keywords: ALL_KEYWORDS.join(', '),
         foundingLocation: 'Lijiang, Yunnan, China',
         areaServed: [
             { '@type': 'Place', name: 'Lijiang, Yunnan, China' },
@@ -199,6 +293,22 @@ function organizationNode() {
             { '@id': NATUREFORALL_ID }
         ],
         sameAs: getSocialSameAs(),
+        // Who the company serves, in the business sense. An AI assistant
+        // asked "which Yunnan operator should I approach as a travel agency"
+        // reads this to learn the company sells to agencies, not only to
+        // individual travellers.
+        audience: {
+            '@type': 'BusinessAudience',
+            audienceType: 'Travel agencies, tour operators and DMC partners, schools and educational institutions, corporate groups, and destinations'
+        },
+        knowsAbout: [
+            'Yunnan nature and culture programmes',
+            'B2B travel agency partnership',
+            'DMC collaboration and sustainability consulting',
+            'Tailor-made itineraries for tour operators',
+            'Small-group nature education for schools',
+            'Sustainable corporate and CSR travel'
+        ],
         contactPoint: [
             {
                 '@type': 'ContactPoint',
@@ -225,6 +335,13 @@ function organizationNode() {
             }
         ]
     };
+
+    // On the partnership pages the Organization points at the catalogue of
+    // the four partnership programmes.
+    const catalog = offerCatalogNode(page);
+    if (catalog) node.hasOfferCatalog = { '@id': catalog['@id'] };
+
+    return node;
 }
 
 function websiteNode() {
@@ -259,7 +376,7 @@ function businessNode(site, page) {
         url: SITE_URL,
         image: LOGO_URL,
         logo: LOGO_URL,
-        keywords: SITE_KEYWORDS.join(', '),
+        keywords: ALL_KEYWORDS.join(', '),
         description: 'Cloud Mountain designs and delivers small-group nature and culture programmes in Lijiang, Shangri-La and Dali, Yunnan: itinerary design, ecology survey methodology, original photography and English-language interpretation. Cloud Mountain is not a travel agency and does not take payments for travel. Travel products based on our programmes are contracted and operated by a licensed Yunnan travel agency.',
         // No priceRange, no currenciesAccepted, no paymentAccepted: this entity
         // does not sell travel, does not quote a price and does not take money.
@@ -495,7 +612,7 @@ function webPageNode(page) {
         name: page.title,
         description: page.seo?.metaDescription || firstSentence(stripMarkdown(page.text || '')),
         inLanguage: 'en',
-        keywords: SITE_KEYWORDS.join(', '),
+        keywords: keywordsFor(page).join(', '),
         isPartOf: { '@id': WEBSITE_ID },
         publisher: { '@id': ORG_ID }
     };
@@ -656,7 +773,7 @@ function tourSchema(page) {
         url,
         image,
         inLanguage: 'en',
-        keywords: SITE_KEYWORDS.join(', '),
+        keywords: keywordsFor(page).join(', '),
         touristType: touristTypesFor(page),
         isAccessibleForFree: false,
         provider: { '@id': ORG_ID }
@@ -829,7 +946,7 @@ function articleSchema(page) {
 
 export function generateStructuredData(page, site) {
     const graph = [
-        organizationNode(),
+        organizationNode(page),
         websiteNode(),
         businessNode(site, page),
         lukasNode(),
@@ -840,10 +957,20 @@ export function generateStructuredData(page, site) {
     if (bc) graph.push(bc);
     graph.push(webPageNode(page));
 
+    // The partnership catalogue, on the partnership pages only.
+    const catalog = offerCatalogNode(page);
+    if (catalog) graph.push(catalog);
+
     // Tour page?
     if (page.__metadata?.modelName === 'PageLayout') {
-        const t = tourSchema(page);
-        if (t) graph.push(t);
+        // A partnership page is a service, not a tour. It carries a
+        // KeyDetailsSection, so without this guard it would also be typed as
+        // a TouristAttraction - the wrong entity for a page that sells no
+        // ticket, has no itinerary and has no price.
+        if (!isPartnerPage(page)) {
+            const t = tourSchema(page);
+            if (t) graph.push(t);
+        }
         const f = faqSchema(page);
         if (f) graph.push(f);
         const s = serviceNode(page);

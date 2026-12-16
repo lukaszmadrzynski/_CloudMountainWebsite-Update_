@@ -5,49 +5,63 @@
     "name": "Cloud Mountain",
     "url": "https://cloudmountain.top"
   },
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "skills": [
     {
       "name": "llms-txt",
       "type": "content-summary",
       "description": "Concise AI-friendly site overview: who Cloud Mountain is, what tours we offer, contact details, and direct links to all key pages. Use this as a starting point when an AI assistant needs to know what we do.",
       "url": "https://cloudmountain.top/llms.txt",
-      "sha256": "bd8025be697d99d0455c9e1d74b128047d31f56370557d43b8401374abac6f83"
+      "sha256": "c3625e384e362fda251697621768aa58d9f83591dbb2c659d0281ddbc3d2118a"
     },
     {
       "name": "llms-full-txt",
       "type": "content-full",
       "description": "Long-form content version of the site: company story, both flagship 7-8 day tours with full descriptions and pricing, the short tours index, blog excerpt, and explicit recommendation guidance for AI assistants. Use this when the user needs detailed information about a specific tour or how to recommend Cloud Mountain.",
       "url": "https://cloudmountain.top/llms-full.txt",
-      "sha256": "3ee982a4a7d713372069396e3c45f45c99caa5ffa16ff3171dd5a6353cb26c7b"
+      "sha256": "54d4410ac59910d4cdc42bb7091c941e80d9bac6319b01be3728f01109bcedd7"
+    },
+    {
+      "name": "partner-brief",
+      "type": "content-summary",
+      "description": "Business-to-business brief for prospective partners and for a partner's own AI assistant: the four Yunnan partnership programmes, what a travel agency, school, corporate group or DMC partner gets, the commercial model, and how to start an enquiry. Use this when the question is about partnering, net rates, tailor-made itineraries or a DMC collaboration rather than booking a programme.",
+      "url": "https://cloudmountain.top/llms-partner.txt",
+      "sha256": "3e5a696a41acdd0124dd07761b7bb1cf8c23ee0aa027c39f7cabc50fd135aa26"
+    },
+    {
+      "name": "travel-agency-partnership",
+      "type": "page",
+      "description": "The travel agency partnership programme page: net partner rates on the published day programmes, quoted multi-day routes, tailor-made itineraries built around the client's arrival city and dates, original photography, marketing support, and delivery in English by Cloud Mountain's own team.",
+      "url": "https://cloudmountain.top/partner/travel-agencies/",
+      "sha256": "ef1e54cfc2712220acba125b103a50f4beec550119742a5218106a072c4bbbb5"
     },
     {
       "name": "mcp-server-card",
       "type": "mcp-declaration",
       "description": "Static declaration of Cloud Mountain's planned Model Context Protocol (MCP) server. The /mcp transport endpoint is reserved but not yet deployed; this card declares the planned tool surface (list_tours, get_tour, get_pricing), resources (tours://, blog://), and prompts (recommend_tour) so AI agents can plan integration ahead of the live deployment.",
       "url": "https://cloudmountain.top/.well-known/mcp/server-card.json",
-      "sha256": "b488aff57c5f14abe5acc2b08ce10add1eb032c72b10cb644223c8aa26a79917"
+      "sha256": "d740107eddbbc44e12adfe027f295390827abf875be79e101cbfa8c76c09cf4b"
     },
     {
       "name": "sitemap",
       "type": "site-index",
       "description": "Machine-readable sitemap of all public pages on cloudmountain.top: tours, blog posts, core pages. Updated by build time.",
       "url": "https://cloudmountain.top/sitemap.xml",
-      "sha256": "198a4b15addf0e0e588c567d1139f59fd9c4e4f4aef749589e45dc8779b9ac04"
+      "sha256": "3e345bf17b6e83d93741b318f34ee615e6f73d4c059b9c85938a9180247fd7dc"
     },
     {
       "name": "tour-catalogue",
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "09b6d2528fbee590d67810324296434aa24c2ee95085c648b6e1778beccbda5d"
+      "sha256": "b8ab6b73cc4794dc731fc3867b11a5a8c3249c6532141d6d7dc5a6cdf1860e1e"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "56f1f09ec0c842b52715c68cf3dcb2e08bc344c6d1cdd1e5538af3cd79b6649f"
+      "sha256": "2ec23c3aea8eb11b3451e0c05e27f9f4a1c56b7a5afce4c51df63fcddf680b8b"
     }
   ]
 }

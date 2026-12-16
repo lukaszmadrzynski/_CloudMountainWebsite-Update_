@@ -15,7 +15,7 @@
  *   - Home: 1.0, daily
  *   - Top-level pages (why-us, contact-us, partner, plan, ecotours): 0.9, weekly
  *   - Tour pages: 0.8, monthly
- *   - Partner pages: 0.7, monthly
+ *   - Partner pages: 0.8, monthly
  *   - Blog index: 0.7, weekly
  *   - Blog posts: 0.6, monthly
  *   - Everything else: 0.5, monthly
@@ -47,12 +47,12 @@ function priorityForUrl(url) {
             return { priority: 0.9, changefreq: 'weekly' };
         }
         if (top === 'blog') return { priority: 0.7, changefreq: 'weekly' };
-        if (top === 'partner') return { priority: 0.7, changefreq: 'monthly' };
+        if (top === 'partner') return { priority: 0.8, changefreq: 'monthly' };
         return { priority: 0.8, changefreq: 'monthly' };
     }
 
     if (segments[0] === 'ecotours') return { priority: 0.8, changefreq: 'monthly' };
-    if (segments[0] === 'partner') return { priority: 0.7, changefreq: 'monthly' };
+    if (segments[0] === 'partner') return { priority: 0.8, changefreq: 'monthly' };
     if (segments[0] === 'blog') return { priority: 0.6, changefreq: 'monthly' };
 
     return { priority: 0.5, changefreq: 'monthly' };

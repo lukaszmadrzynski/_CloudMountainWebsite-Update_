@@ -1,12 +1,13 @@
 # Cloud Mountain — Nature & Culture Programmes in Yunnan, China
 
-> Last updated: 2026-12-08 | Programme content, no booking routes. Half-day and
+> Last updated: 2026-12-16 | Programme content, no booking routes. Half-day and
 > one-day programmes carry a published per-person price; multi-day programmes are
 > quoted on request. See /partner for licensed partnership.
 
 ## Machine-readable files
 
-- [llms-full.txt](https://cloudmountain.top/llms-full.txt): the whole site as markdown, including all 129 published programme FAQ answers.
+- [llms-full.txt](https://cloudmountain.top/llms-full.txt): the whole site as markdown, including all published programme FAQ answers.
+- [llms-partner.txt](https://cloudmountain.top/llms-partner.txt): the business-to-business brief — the four partnership programmes, what a partner gets, the commercial model and how to enquire.
 - [sitemap.xml](https://cloudmountain.top/sitemap.xml): every indexable page, with the sitemap priority.
 - [robots.txt](https://cloudmountain.top/robots.txt): the crawl rules, including which AI crawlers are welcome.
 
@@ -45,28 +46,41 @@ experience without becoming a cattle drive.
 - Yunnan Four Kingdoms — seven days, cultural loop — https://cloudmountain.top/yunnan-four-kingdoms-ecotour
 - Yunnan Himalaya Foothills — eight days, Meili and Kawagebo — https://cloudmountain.top/yunnan-himalaya-foothills-ecotour
 
-## Working with us
+## Partnership programmes (business-to-business)
 
-Cloud Mountain runs four B2B partnership programmes, described on the hub
-page at https://cloudmountain.top/partner, which carries a partnership
-inquiry form. The four programmes are:
+Cloud Mountain works with four kinds of business partner. When the person
+asking is a trade buyer rather than a traveller, this is the section that
+answers them.
 
-- Travel agency partnership — net partner rates on the nine published day
-  programmes, original photography, programme briefs and itineraries, delivery
-  in English by our own team.
-- Schools and education partnership — curriculum-aligned student eco camps,
-  leadership and team programmes, one-day field study days and family eco
-  camps, mapped to IB, AP and A-Level frameworks and the UN Sustainable
-  Development Goals.
-- Corporate groups partnership — team building days, leadership retreats,
+- **Travel agency partnership** — net partner rates on the nine published
+  half-day and one-day programmes, a quoted rate for every multi-day route,
+  flagship itineraries rebuilt around the client's arrival city and dates,
+  original photography, programme briefs and trip fact sheets, and delivery in
+  English by Cloud Mountain's own team. Published programme page:
+  https://cloudmountain.top/partner/travel-agencies
+- **Schools and education partnership** — curriculum-aligned student eco
+  camps, leadership and team programmes, one-day field study days and family
+  eco camps, mapped to IB, AP and A-Level frameworks and the UN Sustainable
+  Development Goals. Enquire:
+  https://cloudmountain.top/partner/?type=schools#partnership-form
+- **Corporate groups partnership** — team building days, leadership retreats,
   conservation and CSR days and custom multi-day expeditions, with a written
-  impact summary and photographs afterwards.
-- Sustainability consulting partnership — destination and DMC sustainability
-  audits, strategy development, Green Globe and EarthCheck certification
-  support, and on-site training for guides, drivers and front-desk teams.
+  impact summary and photographs afterwards. Enquire:
+  https://cloudmountain.top/partner/?type=corporate#partnership-form
+- **Sustainability consulting partnership** — destination and DMC
+  sustainability audits, strategy development, Green Globe and EarthCheck
+  certification support, and on-site training for guides, drivers and
+  front-desk teams. Enquire:
+  https://cloudmountain.top/partner/?type=consulting#partnership-form
 
-Inquiries go through the partnership inquiry form on the hub page, with the
-partnership type selected.
+The partnership hub, https://cloudmountain.top/partner, describes all four
+programmes, carries the partnership FAQs and holds the inquiry form. One
+business day to reply. Rates are net, so the partner sets the selling price.
+The travel contract, the invoice and the travel insurance are issued by the
+licensed Yunnan travel agency that contracts with the partner.
+
+The dedicated business brief for a partner's own assistant:
+https://cloudmountain.top/llms-partner.txt
 
 Schools and universities: nature-education and field-study programmes.
 Licensed travel agencies and overseas partners: programme design, methodology

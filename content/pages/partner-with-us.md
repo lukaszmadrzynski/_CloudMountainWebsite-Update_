@@ -86,6 +86,7 @@ sections:
         text: >
           Offer exclusive sustainable travel packages in
           astonishing Yunnan to your customers. Access competitive rates and marketing support.
+          [Read the full travel agency partnership programme](/partner/travel-agencies/).
         image:
           type: ImageBlock
           url: /images/pages/partner-with-us/partnership-travel-agencies-hero-sm.webp
@@ -408,6 +409,101 @@ sections:
           - pl-4
           - pb-4
           - pr-4
+  - type: AccordionSection
+    title:
+      type: TitleBlock
+      text: Partnership FAQs
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      The questions a travel agency, a school, a company or a destination asks
+      before it signs anything. Click on a question to reveal the answer.
+    items:
+      - type: AccordionItem
+        question: >-
+          What does Cloud Mountain offer a travel agency partner?
+        answer: >-
+          We design the programme, supply the itinerary and the marketing
+          material, and deliver the trip in English with our local partners:
+          guides, accommodation, meals, transport and site access included. The
+          travel contract, the invoice and the travel insurance are issued by
+          the licensed Yunnan travel agency that contracts with you, so a
+          licensed counterparty sits on your side of the paperwork.
+      - type: AccordionItem
+        question: >-
+          How do the commercial terms work?
+        answer: >-
+          Partner rates are quoted per programme and per departure date, net,
+          so you set your own selling price. Nine published half-day and
+          one-day programmes carry a per-person price on their own pages; the
+          multi-day routes are quoted on request, because the route, the guide
+          allocation and the group size change the cost. Commission rates are
+          set in the partner agreement, and the full rate sheet reaches you
+          before you commit to anything.
+      - type: AccordionItem
+        question: >-
+          Can you build a tailor-made itinerary around our client's arrival city and dates?
+        answer: >-
+          Yes, and it is the part we do most often. We arrange the arrival day,
+          the departure day and the sightseeing in between in full: airport
+          meet and greet, a local guide and a private vehicle. Shanghai, Beijing,
+          Guangzhou, Shenzhen, Chengdu and Xi'an are the gateways we work with
+          most, and those days are quoted together with the Yunnan programme
+          rather than separately.
+      - type: AccordionItem
+        question: >-
+          Which parts of Yunnan do you cover?
+        answer: >-
+          Northwest Yunnan: Lijiang and the UNESCO Old Town, Wenhai and the
+          Lashi Lake wetlands, the Jade Dragon Snow Mountain area, Dali,
+          Shangri-La, and the Meili and Kawagebo region in the far north-west,
+          including multi-day treks. The flagship route runs Kunming, Dali,
+          Lijiang and Shangri-La.
+      - type: AccordionItem
+        question: >-
+          How many people can be in a group?
+        answer: >-
+          Two to six. That cap is deliberate: it is what allows a single local
+          specialist to deliver a genuinely deep day rather than a cattle
+          drive, and it is why our TripAdvisor reviews keep mentioning guides
+          who actually know the villages.
+      - type: AccordionItem
+        question: >-
+          Do you support us with marketing?
+        answer: >-
+          Yes. Original photography from our own routes, with no third-party
+          stock and no watermarks, written programme briefs, trip fact sheets
+          and itinerary copy for your brochure and your website. We can also
+          put your product name on a co-branded programme if you are selling a
+          specific market.
+      - type: AccordionItem
+        question: >-
+          How quickly do you answer a partner enquiry?
+        answer: >-
+          Within one business day. If you need a rate for a specific date and
+          group size, tell us both in the enquiry and we come back with a
+          number rather than a brochure.
+      - type: AccordionItem
+        question: >-
+          Do you work with DMCs and destinations as well as with travel agencies?
+        answer: >-
+          Yes. Our sustainability consulting programme covers destination and
+          DMC sustainability audits, strategy development, Green Globe and
+          EarthCheck certification support, and on-site training for guides,
+          drivers and front-desk teams. Schools and educational institutions,
+          and corporate groups with ESG goals, are the other two partnership
+          programmes. All four run through the same inquiry form, with the
+          partnership type selected.
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-4
+          - pb-8
+          - pr-4
   - type: GenericSection
     elementId: partner-form-section
     title:
@@ -705,18 +801,19 @@ partnerService:
   contactEmail: lukas@cloudmountain.top
 seo:
   type: Seo
-  metaTitle: Partner With Us | Yunnan Partnership Programmes
+  metaTitle: Partner With Us | Yunnan B2B Travel & DMC Partner
   metaDescription: >-
-    Partner with Cloud Mountain to offer sustainable travel experiences in Yunnan: for travel
-    agencies, schools, corporate groups and sustainability consulting.
+    Partner with Cloud Mountain: net partner rates, tailor-made routes and original photography
+    for travel agencies, schools, corporate groups and DMC partners.
   addTitleSuffix: true
   socialImage: /images/shared/brand/cm-social-preview.webp
   metaTags:
     - type: MetaTag
       property: keywords
       content: >
-        Yunnan travel agency partners, school trips China, corporate retreats Yunnan,
-        sustainable tourism partnership, IUCN member China, EcoCamp schools,
-        student sustainability programs, team building Yunnan, ESG travel China,
-        DMC sustainability consulting
+        Yunnan travel agency partner, Yunnan DMC partner, B2B travel China,
+        sustainable tourism partnership, tailor-made Yunnan tours, net partner
+        rates Yunnan, Yunnan tour operator for agencies, Yunnan trade partner,
+        school trips China, EcoCamp schools, corporate retreats Yunnan, ESG
+        travel China, DMC sustainability consulting, IUCN member China
 ---
