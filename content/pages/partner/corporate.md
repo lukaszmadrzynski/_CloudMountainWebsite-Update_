@@ -682,7 +682,7 @@ sections:
         image:
           type: ImageBlock
           url: /images/pages/partner-with-us/partnership-travel-agencies-hero-sm.webp
-          altText: A group of travellers in winter jackets standing in front of prayer flags and the snow peaks of the Tibetan plateau
+          altText: Travellers on a Yunnan programme Cloud Mountain ran for a Western travel agency, in front of prayer flags and the snow peaks of the Tibetan plateau
           styles:
             self:
               borderRadius: x-large
