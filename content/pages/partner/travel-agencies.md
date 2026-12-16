@@ -36,7 +36,7 @@ sections:
   - type: GenericSection
     title:
       type: TitleBlock
-      text: Sell Yunnan With the Team That Has Run It for 12 Years
+      text: Sell Yunnan With the Team That Runs the Programmes
       color: text-dark
       styles:
         self:
