@@ -144,12 +144,11 @@ sections:
         tagline: Seven days | Kunming, Dali, Lijiang & Shangri-La
         subtitle: Partner rate on request
         text: >
-          The classic Yunnan loop: Dali on the lake, the Lashi wetland and
-          Tiger Leaping Gorge, the Old Town and the monastery road up to
-          Shangri-La, then back to Kunming by high-speed train for the flight
-          home. Add gateway-city days in Shanghai, Beijing or Guangzhou on
-          either side, and fill the loose days with any of our half-day to
-          three-day programmes.
+          The classic Yunnan loop: Dali on Erhai, the Shibaoshan grottoes and Shaxi,
+          Lijiang Old Town, the Lashi wetland and Tiger Leaping Gorge, Songzanlin
+          monastery at Shangri-La, then the high-speed train back to Kunming for the
+          flight home. Add gateway-city days on either side, and fill the loose days
+          with any of our half-day to three-day programmes.
         image:
           type: ImageBlock
           url: /images/tours/four-kingdoms/card.webp
@@ -166,11 +165,11 @@ sections:
         tagline: Eight days | Dêqên, Meili Snow Mountain & Kawagebo
         subtitle: Partner rate on request
         text: >
-          The deep Tibetan north: the town of Dêqên under the snow peaks, the
-          pre-dawn hike for the Kawagebo sunrise and the snub-nosed monkeys on
-          the way back. The longest of the three, and the one clients remember.
-          Extend it with gateway-city days, or run the Shangri-La Monkey Trip
-          as a separate two-day block on the way back.
+          The deep Tibetan north: the Hidden Jade Dragon, the Lashi wetland and Tiger
+          Leaping Gorge, Songzanlin monastery and the Great Bend, Dêyên under the snow
+          peaks, the pre-dawn hike for the Kawagebo sunrise and the snub-nosed monkeys
+          on the way back. The longest of the three. Add gateway-city days, or run the
+          Shangri-La Monkey Trip as a two-day block on the way back.
         image:
           type: ImageBlock
           url: /images/tours/himalaya-foothills/card.webp
@@ -187,11 +186,11 @@ sections:
         tagline: Seven days | Lashi, Laojun Mountain & Baihualing
         subtitle: Coming Soon - Contact us for details
         text: >
-          Three ecosystems in one loop: the Lashi highland wetland, the
-          oak-rhododendron forest on Laojun Mountain and the sub-tropical
-          valleys of Baihualing, built around the Biet's Laughingthrush. The
-          programme brief is not published yet - ask us for it and we will send
-          the itinerary and the rates with your other quotes.
+          Three ecosystems in one loop: the Lashi highland wetland, the oak-rhododendron
+          forest on Laojun Mountain and the sub-tropical valleys of Baihualing, built
+          around the Biet's Laughingthrush. Two to four guests, with pre-tripped optics
+          included. The programme brief is not published yet - ask us for it and we will
+          send the itinerary and the rates with your other quotes.
         image:
           type: ImageBlock
           url: /images/tours/endemic-birding/card.webp
