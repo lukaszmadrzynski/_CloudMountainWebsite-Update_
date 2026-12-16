@@ -669,7 +669,7 @@ sections:
           - pl-4
           - pb-4
           - pr-4
-  - type: GenericSection
+  - type: FeaturedItemsSection
     title:
       type: TitleBlock
       text: Other Ways to Partner With Us
@@ -680,28 +680,104 @@ sections:
     subtitle: >
       The same team, a different programme.
     text: ''
+    items:
+      - type: FeaturedItem
+        title: For Travel Agencies
+        tagline: ''
+        subtitle: ''
+        text: >
+          Offer exclusive sustainable travel packages in astonishing
+          Yunnan to your customers. Access competitive rates and marketing support.
+        image:
+          type: ImageBlock
+          url: /images/pages/partner-with-us/partnership-travel-agencies-hero-sm.webp
+          altText: A group of travellers in winter jackets standing in front of prayer flags and the snow peaks of the Tibetan plateau
+          styles:
+            self:
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: Learn More
+            altText: See the travel agency partnership programme
+            url: /partner/travel-agencies
+            showIcon: false
+            style: outline
+            elementId: ''
+        colors: bg-dark-fg-light
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            flexDirection: col
+      - type: FeaturedItem
+        title: For Corporate Groups
+        tagline: ''
+        subtitle: ''
+        text: >
+          Team building and corporate retreat programs that combine authentic
+          experiences with sustainability. Perfect for companies with ESG goals.
+        image:
+          type: ImageBlock
+          url: /images/pages/partner-with-us/partnership-corporate-groups.webp
+          altText: A team working together in a flooded rice field during a community programme in Yunnan
+          styles:
+            self:
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: Learn More
+            altText: See the corporate groups partnership programme
+            url: /partner/corporate
+            showIcon: false
+            style: outline
+            elementId: ''
+        colors: bg-dark-fg-light
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            flexDirection: col
+      - type: FeaturedItem
+        title: For Sustainability Consulting
+        tagline: ''
+        subtitle: ''
+        text: >
+          Consulting services that help DMCs advance sustainable development
+          in their project sites. Leverage our IUCN credentials and expertise.
+        image:
+          type: ImageBlock
+          url: /images/pages/partner-with-us/partnership-sustainability-consulting.webp
+          altText: A facilitator working over a map with a local partner team around the table during a sustainability workshop
+          styles:
+            self:
+              borderRadius: x-large
+        actions:
+          - type: Button
+            label: Learn More
+            altText: See the sustainability consulting partnership programme
+            url: /partner/consulting
+            showIcon: false
+            style: outline
+            elementId: ''
+        colors: bg-dark-fg-light
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            flexDirection: col
     actions:
-      - type: Button
-        label: For Travel Agencies
-        altText: Partnership programme for travel agencies
-        url: /partner/travel-agencies
-        style: secondary
-        showIcon: false
-        elementId: ''
-      - type: Button
-        label: For Corporate Groups
-        altText: Team building and corporate retreats in Yunnan
-        url: /partner/corporate
-        style: secondary
-        showIcon: false
-        elementId: ''
-      - type: Button
-        label: For Sustainability Consulting
-        altText: Sustainability consulting for destinations and DMC partners
-        url: /partner/consulting
-        style: secondary
-        showIcon: false
-        elementId: ''
       - type: Button
         label: All Partnership Options
         altText: See all Cloud Mountain partnership options
@@ -709,20 +785,16 @@ sections:
         style: secondary
         showIcon: false
         elementId: ''
-    badge:
-      type: Badge
-      label: ''
-      color: text-primary
-    colors: bg-light-fg-dark
+    variant: three-col-grid
+    colors: bg-neutral-fg-dark
     styles:
       self:
-        alignItems: center
-        justifyContent: center
         padding:
           - pt-8
+          - pl-8
           - pb-12
-          - pl-4
-          - pr-4
+          - pr-8
+        justifyContent: center
       subtitle:
         textAlign: center
 slug: /partner/schools
