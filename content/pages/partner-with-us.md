@@ -249,7 +249,7 @@ sections:
           Founders with 12+ years in conservation and ecotourism — 1,000+ guests hosted — and verified sustainable practices. Our reputation speaks for itself.
         image:
           type: ImageBlock
-          url: /images/pages/partner-with-us/partner-reputation-icon-v2.png
+          url: /images/pages/partner-with-us/partner-reputation-icon.png
           altText: Trusted Reputation
           elementId: ''
           styles:
@@ -276,7 +276,7 @@ sections:
           Enter new market segments with our unique sustainable experiences. High repeat booking rates from satisfied clients await.
         image:
           type: ImageBlock
-          url: /images/pages/partner-with-us/new-growth-icon-v2.png
+          url: /images/pages/partner-with-us/new-growth-icon.png
           altText: New Growth
           elementId: ''
           styles:
@@ -303,7 +303,7 @@ sections:
           Earn ESG credentials by partnering with an IUCN #NatureForAll Member. Every booking supports local communities and conservation.
         image:
           type: ImageBlock
-          url: /images/pages/partner-with-us/partner-impact-icon-v2.png
+          url: /images/pages/partner-with-us/partner-impact-icon.png
           altText: Positive Impact
           elementId: ''
           styles:
@@ -330,7 +330,7 @@ sections:
           Access professional marketing materials, images, and co-branding opportunities to promote your sustainable offerings.
         image:
           type: ImageBlock
-          url: /images/pages/partner-with-us/marketing-support-v2.png
+          url: /images/pages/partner-with-us/marketing-support.png
           altText: Marketing Support
           elementId: ''
           styles:
@@ -357,7 +357,7 @@ sections:
           Tailored experiences designed specifically for your unique needs and goals. From itinerary planning to on-ground logistics, we handle every detail.
         image:
           type: ImageBlock
-          url: /images/pages/partner-with-us/partner-custom-icon-v2.png
+          url: /images/pages/partner-with-us/partner-custom-icon.png
           altText: Custom Made
           elementId: ''
           styles:
