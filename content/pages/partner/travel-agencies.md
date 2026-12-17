@@ -141,22 +141,18 @@ sections:
     items:
       - type: EcotourCard
         title: Yunnan Four Kingdoms
-        tagline: Seven days | Kunming, Dali, Lijiang & Shangri-La
-        subtitle: Partner rate on request
+        tagline: Seven Days | Cultural Heritage Loop
+        subtitle: Price on request
         text: >
-          The classic Yunnan loop: Dali on Erhai, the Shibaoshan grottoes and Shaxi,
-          Lijiang Old Town, the Lashi wetland and Tiger Leaping Gorge, Songzanlin
-          monastery at Shangri-La, then the high-speed train back to Kunming for the
-          flight home. Add gateway-city days on either side, and fill the loose days
-          with any of our half-day to three-day programmes.
+          Trace Yunnan's ancient Tea Horse Road through four historical kingdoms and their distinct ethnic groups. Kunming, Dali, Lijiang, and Shangri-La, four kingdoms in seven days, a classic Yunnan experience.
         image:
           type: ImageBlock
           url: /images/tours/four-kingdoms/card.webp
-          altText: Yunnan Four Kingdoms - Kunming, Dali, Lijiang and Shangri-La
+          altText: Black Dragon Pond in Lijiang with Jade Dragon Snow Mountain and the historic Moon-Arch Bridge
         actions:
           - type: Button
             label: Learn More
-            altText: View the Yunnan Four Kingdoms programme
+            altText: ''
             url: /yunnan-four-kingdoms-ecotour
             target: _blank
             style: secondary
@@ -174,22 +170,20 @@ sections:
               - mr-1
       - type: EcotourCard
         title: Yunnan Himalaya Foothills
-        tagline: Eight days | Dêqên, Meili Snow Mountain & Kawagebo
-        subtitle: Partner rate on request
+        tagline: Eight Days | Deep North Expedition
+        subtitle: Price on request
         text: >
-          The deep Tibetan north: the Hidden Jade Dragon, the Lashi wetland and Tiger
-          Leaping Gorge, Songzanlin monastery and the Great Bend, Dêyên under the snow
-          peaks, the pre-dawn hike for the Kawagebo sunrise and the snub-nosed monkeys
-          on the way back. The longest of the three. Add gateway-city days, or run the
-          Shangri-La Monkey Trip as a two-day block on the way back.
+          Climb deeper into Himalayan Plateau. Follow the source waters of mighty
+          Mekong and Yangtze rivers passing Naxi, Yi, Lisu ethnic villages and rare
+          ecosystems to the sacred Tibetan Mount Kawagebo.
         image:
           type: ImageBlock
           url: /images/tours/himalaya-foothills/card.webp
-          altText: Yunnan Himalaya Foothills - Meili Snow Mountain and Kawagebo
+          altText: Meili Snow Mountain, the snow-capped range at dawn
         actions:
           - type: Button
             label: Learn More
-            altText: View the Yunnan Himalaya Foothills programme
+            altText: ''
             url: /yunnan-himalaya-foothills-ecotour
             target: _blank
             style: secondary
@@ -207,22 +201,20 @@ sections:
               - mr-1
       - type: EcotourCard
         title: Yunnan Endemic Birding
-        tagline: Seven days | Lashi, Laojun Mountain & Baihualing
+        tagline: Seven Days | Endemic Birding
         subtitle: Coming Soon - Contact us for details
         text: >
-          Three ecosystems in one loop: the Lashi highland wetland, the oak-rhododendron
-          forest on Laojun Mountain and the sub-tropical valleys of Baihualing, built
-          around the Biet's Laughingthrush. Two to four guests, with pre-tripped optics
-          included. The programme brief is not published yet - ask us for it and we will
-          send the itinerary and the rates with your other quotes.
+          A focused birding journey through Yunnan's 3 distinct ecosystems: alpine
+          wetlands, temperate rainforests and subtropical valleys. Currently in
+          development; contact us for itinerary details and pricing.
         image:
           type: ImageBlock
           url: /images/tours/endemic-birding/card.webp
-          altText: Yunnan Endemic Birding - Lashi, Laojun Mountain and Baihualing
+          altText: Endemic Yunnan bird perched on mossy forest rock
         actions:
           - type: Button
-            label: Ask for the Brief
-            altText: Ask about the Yunnan Endemic Birding programme
+            label: Contact Us
+            altText: ''
             url: /contact-us
             target: _blank
             style: secondary
