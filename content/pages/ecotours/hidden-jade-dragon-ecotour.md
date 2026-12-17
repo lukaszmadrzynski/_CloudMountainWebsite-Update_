@@ -48,19 +48,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: "What's Special"
         subtitle: Off-the-beaten-path
         highlight: 'Nature Reserves, Minority Villages and Real Conservation'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: One Day
         highlight: 'Approximately 11 hours (9:00 AM to 8:00 PM)'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Protected Areas
         highlight: 'Wenhai Wetlands and Jade Dragon Snow Mountain | Altitudes 3,000-3,300m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Moderate
         highlight: 'Walking: 8-10 km per day'

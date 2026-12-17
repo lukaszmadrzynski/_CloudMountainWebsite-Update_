@@ -49,19 +49,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: What's Special
         subtitle: Wetland birding with binoculars
         highlight: 'A guided wetland walk with hands-on bird survey and a behind-the-scenes look at local conservation work'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: Half-day
         highlight: 'Morning: 9:00 AM to 1:00 PM | Afternoon: 2:00 PM to 6:00 PM'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Alpine Wetland
         highlight: 'Lashi Plateau Wetland Nature Reserve | Altitude 2,440m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Easy
         highlight: 'Walking: 4-5 km, Slow Pace'

@@ -19,7 +19,7 @@
       "type": "content-full",
       "description": "Long-form content version of the site: company story, both flagship 7-8 day tours with full descriptions and pricing, the short tours index, blog excerpt, and explicit recommendation guidance for AI assistants. Use this when the user needs detailed information about a specific tour or how to recommend Cloud Mountain.",
       "url": "https://cloudmountain.top/llms-full.txt",
-      "sha256": "54d4410ac59910d4cdc42bb7091c941e80d9bac6319b01be3728f01109bcedd7"
+      "sha256": "def13f3e410819bb6696f9dc73fbe54813229323856dfee95e94dabf9936f3cb"
     },
     {
       "name": "partner-brief",
@@ -33,7 +33,7 @@
       "type": "page",
       "description": "The travel agency partnership programme page: net partner rates on the published day programmes, quoted multi-day routes, tailor-made itineraries built around the client's arrival city and dates, original photography, marketing support, and delivery in English by Cloud Mountain's own team.",
       "url": "https://cloudmountain.top/partner/travel-agencies/",
-      "sha256": "bfb11977155c8973abfd69bfb3693ff123ed2a49735cf074cf263be3a8f1c7ed"
+      "sha256": "f2e21a47c4b5b263a94ad7d9cc7e62664441180d9941e9e2535db068388db8bd"
     },
     {
       "name": "mcp-server-card",
@@ -47,21 +47,21 @@
       "type": "site-index",
       "description": "Machine-readable sitemap of all public pages on cloudmountain.top: tours, blog posts, core pages. Updated by build time.",
       "url": "https://cloudmountain.top/sitemap.xml",
-      "sha256": "3e345bf17b6e83d93741b318f34ee615e6f73d4c059b9c85938a9180247fd7dc"
+      "sha256": "7ba62db6600a06d4c9d81ba93bf9fa9465d35702815a5ebad01b452f4d90f043"
     },
     {
       "name": "tour-catalogue",
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "e7c781b12fa3aaa71e9e83ae4fb73973793778dddd99f7d0b4a83b7d7f80bbc4"
+      "sha256": "b635125ffa90d655af2cf0176b8c5e2a7f38afaf648178171fb762a2023c0327"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "fc9fae5dffa808904adcb66b82d04e27d31f59850bb3ddeed004c835637ecb21"
+      "sha256": "42858e653471201970e8dee1fbee78af09ba7b3b2623acf38572966585774b7a"
     }
   ]
 }

@@ -31,10 +31,16 @@ public/images/
 │   │   └── logo-white.svg               # Stackbit preset alternative
 │   │
 │   ├── key-details/                  ← icons for the KeyDetailsSection
-│   │   ├── special.png                   # "What's special" icon
-│   │   ├── duration.png                  # "Duration" icon
-│   │   ├── location.png                  # "Location" icon
-│   │   └── level.png                     # "Activity level" icon
+│   │   ├── special-v2.png              # "What's special" icon, brand green #00AD21
+│   │   ├── duration-v2.png             # "Duration" icon, brand green #00AD21
+│   │   ├── location-v2.png             # "Location" icon, brand green #00AD21
+│   │   └── level-v2.png                # "Activity level" icon, brand green #00AD21
+│   │                                  # The -v2 files are the same artwork in the
+│   │                                  # live brand green. The originals were in the
+│   │                                  # older #5EBB46 and had to be replaced under
+│   │                                  # new names: /images/* is served immutable
+│   │                                  # for a year, so a file changed in place
+│   │                                  # would never reach a returning visitor.
 │   │
 │   ├── itinerary/                    ← time-of-day icons for ItinerarySection
 │   │   ├── morning.png

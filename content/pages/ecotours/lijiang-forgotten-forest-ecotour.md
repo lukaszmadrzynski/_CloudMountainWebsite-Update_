@@ -48,19 +48,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: "What's Special"
         subtitle: High-altitude orchids and medicinal plants
         highlight: 'Biodiversity haven & panoramic mountain views'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: Half Day
         highlight: 'Morning: 8:00 AM to 1:00 PM | Afternoon: 2:00 PM to 6:00 PM'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Elephant Hill Forest
         highlight: 'Black Dragon Pool Water Source Protected Area | Altitudes 2,400-2,700m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Moderate
         highlight: 'Walking: 5-6 km per session. Elevation gain of 350 meters.'

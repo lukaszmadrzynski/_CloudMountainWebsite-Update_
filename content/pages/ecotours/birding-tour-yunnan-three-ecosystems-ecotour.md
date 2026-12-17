@@ -45,19 +45,19 @@ sections:
       self:
         textAlign: center
   items:
-  - icon: /images/shared/key-details/special.png
+  - icon: /images/shared/key-details/special-v2.png
     title: Headline Target
     subtitle: Biet's Laughingthrush
     highlight: Critically endangered, found only in NW Yunnan, reliably seen at the Laojun Mountain birding station
-  - icon: /images/shared/key-details/duration.png
+  - icon: /images/shared/key-details/duration-v2.png
     title: Duration
     subtitle: Seven Days
     highlight: 'Day 1: 10 AM to 9:30 PM | Days 2-7: 5:30 AM to 9:00 PM'
-  - icon: /images/shared/key-details/location.png
+  - icon: /images/shared/key-details/location-v2.png
     title: Locations
     subtitle: Three Ecosystems
     highlight: Lashi Wetland (2,440m) | Laojun Mountain (2,400-3,900m) | Baihualing (1,400-2,600m)
-  - icon: /images/shared/key-details/level.png
+  - icon: /images/shared/key-details/level-v2.png
     title: Group Size
     subtitle: 2-4 Guests
     highlight: Pre-tripped Swarovski optics (8x42 binos + scope) included

@@ -50,19 +50,19 @@ sections:
       self:
         textAlign: center
   items:
-  - icon: /images/shared/key-details/special.png
+  - icon: /images/shared/key-details/special-v2.png
     title: What's Special
     subtitle: Deep Tibetan north of Yunnan
     highlight: View of Kawagebo (6,740m) - Yunnan's highest peak
-  - icon: /images/shared/key-details/duration.png
+  - icon: /images/shared/key-details/duration-v2.png
     title: Duration
     subtitle: Eight Days
     highlight: 'Day 1: 10 AM to 9 PM | Days 2-7: 8 AM to 9 PM | Day 8: 9 AM to 6 PM'
-  - icon: /images/shared/key-details/location.png
+  - icon: /images/shared/key-details/location-v2.png
     title: Locations
     subtitle: Lijiang to Dêqên Tibetan Autonomous Prefecture
     highlight: From 2,400m (Lijiang) to 4,000m (Dêqên) - gradual acclimatization
-  - icon: /images/shared/key-details/level.png
+  - icon: /images/shared/key-details/level-v2.png
     title: Activity Level
     subtitle: Moderate to Challenging
     highlight: Daily walking 5-10 km at altitudes between 2400-3600m

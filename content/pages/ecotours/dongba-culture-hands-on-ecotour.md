@@ -47,19 +47,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: What's Special
         subtitle: Hands-on Dongba Culture
         highlight: 'Create your own Dongba script, guided by Naxi heritage experts.'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: Half-day
         highlight: 'Morning: 9:00 AM to 1:00 PM | Afternoon: 2:00 PM to 6:00 PM'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Lijiang Old Town
         highlight: 'Lijiang Old Town UNESCO World Heritage Site | Altitude 2,400m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Easy
         highlight: 'Walking: 3 km, Slow Pace'

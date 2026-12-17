@@ -50,19 +50,19 @@ sections:
       self:
         textAlign: center
   items:
-  - icon: /images/shared/key-details/special.png
+  - icon: /images/shared/key-details/special-v2.png
     title: What's Special
     subtitle: The classic Yunnan loop
     highlight: Four ancient towns of distinct ethnic-minority cultures.
-  - icon: /images/shared/key-details/duration.png
+  - icon: /images/shared/key-details/duration-v2.png
     title: Duration
     subtitle: Seven Days
     highlight: 'Day 1: 7 AM to 9 PM | Days 2-6: 8 AM to 9 PM | Day 7: 9 AM to 8 PM'
-  - icon: /images/shared/key-details/location.png
+  - icon: /images/shared/key-details/location-v2.png
     title: Locations
     subtitle: Kunming - Dali - Lijiang - Shangri-La - Kunming
     highlight: From 1,900m (Kunming) to 3,300m (Shangri-La plateau) - gradual acclimatization
-  - icon: /images/shared/key-details/level.png
+  - icon: /images/shared/key-details/level-v2.png
     title: Activity Level
     subtitle: Easy to Moderate
     highlight: Daily walking 3-8 km.

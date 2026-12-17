@@ -43,19 +43,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: What's Special
         subtitle: Deep into Ancient Mountains
         highlight: 'Biodiversity and Minority Cultures Haven'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: Two Days
         highlight: 'Day 1: 9:00 AM to 8:00 PM<br/>Day 2: 9:00 AM to 8:00 PM'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Laojun Mountains
         highlight: 'Laojun Mountains UNESCO Natural Heritage Site | Altitudes 2,400-3,100m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Moderate
         highlight: 'Hiking: No more than 8-9 km per day'

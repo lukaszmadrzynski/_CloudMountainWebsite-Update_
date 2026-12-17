@@ -42,19 +42,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: What's Special
         subtitle: Paul Salopek's National Geographic trail
         highlight: Walk the same path as Paul Salopek documented for NatGeo
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: Three Days
         highlight: 'Day 1: 9:00 AM to 8:00 PM | Day 2: Full Day | Day 3: 9:00 AM to 8:00 PM'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Jade Dragon Snow Mountain & Wenhai
         highlight: 'Jade Dragon Snow Mountain Nature Reserve | Altitudes 2,400-3,250m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: High
         highlight: 'Walking: Up to 18 km per day'

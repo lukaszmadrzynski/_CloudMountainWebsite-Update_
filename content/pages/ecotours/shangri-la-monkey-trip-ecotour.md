@@ -43,19 +43,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: What's Special
         subtitle: Discover endangered primates
         highlight: 'Black Snub-nosed Monkeys and biodiversity conservation'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: Two Days
         highlight: 'Day 1: 9:00 AM to 9:00 PM<br/>Day 2: 8:00 AM to 9:00 PM'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Lijiang & Shangri-La
         highlight: 'Baima Snow Mountain Nature Reserve | Altitudes 1,800-2,800m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Moderate
         highlight: 'Hiking: No more than 8-9 km per day'

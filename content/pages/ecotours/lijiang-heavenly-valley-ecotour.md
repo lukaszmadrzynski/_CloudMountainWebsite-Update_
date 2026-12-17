@@ -44,19 +44,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: What's Special
         subtitle: Sustainability Focus
         highlight: 'Nature Conservation & Ethnic Cultures'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: One Day
         highlight: 'Approximately 11 hours (9:00 AM to 8:00 PM)'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Lashi Wetlands Nature Reserve
         highlight: 'Lashi Wetlands | Altitudes 2,400-3,250m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Mild
         highlight: 'Walking: 5-6 km per day'

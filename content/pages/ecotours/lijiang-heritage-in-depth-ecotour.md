@@ -49,19 +49,19 @@ sections:
         self:
           textAlign: center
     items:
-      - icon: /images/shared/key-details/special.png
+      - icon: /images/shared/key-details/special-v2.png
         title: What's Special
         subtitle: The whole Old Town in one day
         highlight: 'A complete day of museums, workshops, palaces, markets, traditional meals and live music — all in one guided deep-dive'
-      - icon: /images/shared/key-details/duration.png
+      - icon: /images/shared/key-details/duration-v2.png
         title: Duration
         subtitle: One Day
         highlight: 'Full Day: 9:00 AM to 9:00 PM (12 hours)'
-      - icon: /images/shared/key-details/location.png
+      - icon: /images/shared/key-details/location-v2.png
         title: Location
         subtitle: Lijiang Old Town
         highlight: 'Lijiang Old Town UNESCO World Heritage Site | Altitude 2,400m'
-      - icon: /images/shared/key-details/level.png
+      - icon: /images/shared/key-details/level-v2.png
         title: Activity Level
         subtitle: Moderate
         highlight: 'Walking: 7-8 km, Slow Pace'
