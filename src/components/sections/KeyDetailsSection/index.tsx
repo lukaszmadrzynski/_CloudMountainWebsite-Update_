@@ -84,7 +84,7 @@ export default function KeyDetailsSection(props) {
                                     <IconDisplay icon={item.icon} className={iconSizeClasses.img} />
                                 </div>
                                 {subtitleAbove && (
-                                    <p className="text-sage font-semibold text-sm text-center mt-1 mb-1">{item.subtitle}</p>
+                                    <p className="text-sage font-semibold text-base text-center mt-1 mb-1">{item.subtitle}</p>
                                 )}
                                 <h3 className="font-bold text-lg text-gray-900 mb-1 text-center">{item.title}</h3>
                                 {!subtitleAbove && (
