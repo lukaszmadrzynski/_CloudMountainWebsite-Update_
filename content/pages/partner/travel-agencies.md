@@ -215,8 +215,7 @@ sections:
           - type: Button
             label: Contact Us
             altText: ''
-            url: /contact-us
-            target: _blank
+            url: '#partner-inquiry-form'
             style: secondary
         styles:
           self:
