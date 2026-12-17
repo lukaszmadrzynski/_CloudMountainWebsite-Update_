@@ -851,6 +851,9 @@ sections:
         justifyContent: center
       subtitle:
         textAlign: center
+      grid:
+        margin:
+          top: 40
 slug: /partner/travel-agencies
 isDraft: false
 breadcrumbLabel: Travel Agency Partnership
