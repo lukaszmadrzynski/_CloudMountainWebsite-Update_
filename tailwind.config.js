@@ -30,7 +30,13 @@ module.exports = {
                 // #008f1a is 4.25:1 on white and #007a15 is 5.53:1, against
                 // 3.00:1 for the primary itself.
                 primaryHover: '#008f1a',
-                primaryHoverDeep: '#007a15'
+                primaryHoverDeep: '#007a15',
+                // The sage the partner icon bands are drawn in: #4A8857.
+                // It lives here for the same reason - the artwork carries it,
+                // and the text that has to match it lives in a component, not
+                // in style.json. It is a stronger colour than the primary on
+                // white: 4.24:1 against 3.00:1.
+                sage: '#4A8857'
             },
             fontFamily: { // <<<< MODIFIED SECTION STARTS HERE
                 serif: ['var(--font-roboto-slab)', ...defaultTheme.fontFamily.serif]

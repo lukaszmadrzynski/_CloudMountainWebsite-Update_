@@ -30,6 +30,17 @@ interface KeyDetailsSectionProps {
      *        the icon is the only visual anchor.
      */
     iconSize?: 'sm' | 'md' | 'lg';
+    /**
+     * Where the item's subtitle sits, and in what colour.
+     *
+     *   below (default) - under the title, in the brand green. The tour
+     *                     pages' "EcoTour Overview" band.
+     *   above           - directly under the icon, in the sage the icon is
+     *                     drawn in. The partnership steps, where the icon
+     *                     already carries the colour and the step number
+     *                     has to sit next to it.
+     */
+    subtitlePlacement?: 'below' | 'above';
 }
 
 // The box keeps its own size so the space the icon reserves does not
@@ -41,8 +52,9 @@ const ICON_SIZE = {
 };
 
 export default function KeyDetailsSection(props) {
-    const { elementId, colors, backgroundImage, badge, title, subtitle, items = [], styles = {}, iconSize = 'md' } = props;
+    const { elementId, colors, backgroundImage, badge, title, subtitle, items = [], styles = {}, iconSize = 'md', subtitlePlacement = 'below' } = props;
     const iconSizeClasses = ICON_SIZE[iconSize] || ICON_SIZE.md;
+    const subtitleAbove = subtitlePlacement === 'above';
 
     return (
         <Section
@@ -71,8 +83,13 @@ export default function KeyDetailsSection(props) {
                                 <div className={`${iconSizeClasses.box} flex items-center justify-center`}>
                                     <IconDisplay icon={item.icon} className={iconSizeClasses.img} />
                                 </div>
+                                {subtitleAbove && (
+                                    <p className="text-sage font-semibold text-sm text-center mt-1 mb-1">{item.subtitle}</p>
+                                )}
                                 <h3 className="font-bold text-lg text-gray-900 mb-1 text-center">{item.title}</h3>
-                                <p className="text-primary font-semibold text-sm text-center">{item.subtitle}</p>
+                                {!subtitleAbove && (
+                                    <p className="text-primary font-semibold text-sm text-center">{item.subtitle}</p>
+                                )}
                             </div>
                             {/* Body text centered */}
                             {item.highlight && (

@@ -386,6 +386,7 @@ sections:
           - pr-4
   - type: KeyDetailsSection
     iconSize: lg
+    subtitlePlacement: above
     title:
       type: TitleBlock
       text: How a Partnership Works
