@@ -5,7 +5,7 @@
     "name": "Cloud Mountain",
     "url": "https://cloudmountain.top"
   },
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "skills": [
     {
       "name": "llms-txt",
@@ -33,7 +33,7 @@
       "type": "page",
       "description": "The travel agency partnership programme page: net partner rates on the published day programmes, quoted multi-day routes, tailor-made itineraries built around the client's arrival city and dates, original photography, marketing support, and delivery in English by Cloud Mountain's own team.",
       "url": "https://cloudmountain.top/partner/travel-agencies/",
-      "sha256": "baeedbaf468b4e721b993c1942dd9379035b05e84d9ece219fe6548d69a10345"
+      "sha256": "bfb11977155c8973abfd69bfb3693ff123ed2a49735cf074cf263be3a8f1c7ed"
     },
     {
       "name": "mcp-server-card",
@@ -54,14 +54,14 @@
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "367d7de46f63e550b349e1d2ef7321d874af9fa22984d33f8ee2b0e3b20de1db"
+      "sha256": "e7c781b12fa3aaa71e9e83ae4fb73973793778dddd99f7d0b4a83b7d7f80bbc4"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "0ab75d113d8d35ec4da9e44ba309c6f9ac78303f8d5e459a8c9a26650be1c72e"
+      "sha256": "fc9fae5dffa808904adcb66b82d04e27d31f59850bb3ddeed004c835637ecb21"
     }
   ]
 }
