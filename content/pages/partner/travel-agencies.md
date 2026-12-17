@@ -399,25 +399,25 @@ sections:
     items:
       - icon: /images/shared/partnership-steps/step-1-enquiry.png
         title: Send us your enquiry
-        subtitle: Step one
+        subtitle: Step One
         highlight: >
           Tell us your market, your dates and the kind of traveller you are
           selling to. One business day, one reply.
       - icon: /images/shared/partnership-steps/step-2-brief.png
         title: Get the programme brief and rates
-        subtitle: Step two
+        subtitle: Step Two
         highlight: >
           We send the itinerary, the inclusions, the group size limit and the
           partner rate for your dates.
       - icon: /images/shared/partnership-steps/step-3-contract.png
         title: Contract with our licensed agency
-        subtitle: Step three
+        subtitle: Step Three
         highlight: >
           The licensed Yunnan agency issues the travel contract, the invoice
           and the travel insurance. We deliver the programme.
       - icon: /images/shared/partnership-steps/step-4-delivery.png
         title: We run it, you keep the client
-        subtitle: Step four
+        subtitle: Step Four
         highlight: >
           Our team delivers the programme in English with our local partners,
           and sends you a short report afterwards.
