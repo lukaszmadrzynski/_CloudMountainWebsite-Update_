@@ -1,6 +1,7 @@
 ---
 type: PageLayout
 title: Schools and Education Partnership
+pageTheme: sage
 sections:
   - type: GenericSection
     title:

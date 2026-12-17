@@ -1,6 +1,7 @@
 ---
 type: PageLayout
 title: Sustainability Consulting Partnership
+pageTheme: sage
 sections:
   - type: GenericSection
     title:

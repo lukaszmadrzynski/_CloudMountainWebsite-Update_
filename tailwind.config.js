@@ -3,6 +3,24 @@ const plugin = require('tailwindcss/plugin');
 const themeStyle = require('./content/data/style.json');
 const defaultTheme = require('tailwindcss/defaultTheme'); // <<<< ADD THIS LINE
 
+// The brand green travels as a CSS variable rather than a fixed hex, so a
+// page can override it without a component being changed: the /partner/
+// pages set the sage instead and every `bg-primary`, `text-primary`,
+// `border-primary` and `hover:bg-primary/10` on them follows.
+//
+// style.json stays the source of truth. The hex below is converted into
+// the space-separated RGB triplet a CSS variable needs, so the two
+// cannot drift apart.
+function rgbTriplet(hex) {
+    const h = String(hex).replace('#', '');
+    const full = h.length === 3 ? h.split('').map((c) => c + c).join('') : h;
+    const n = parseInt(full, 16);
+    return `${(n >> 16) & 255} ${(n >> 8) & 255} ${n & 255}`;
+}
+const PRIMARY_RGB = rgbTriplet(themeStyle.primary);
+const PRIMARY_HOVER_RGB = rgbTriplet('#008f1a');
+const PRIMARY_HOVER_DEEP_RGB = rgbTriplet('#007a15');
+
 module.exports = {
     content: ['./src/**/*.{js,ts,jsx,tsx}', './content/**/*', './.sourcebit-nextjs-cache.json'],
     safelist: [
@@ -22,15 +40,15 @@ module.exports = {
                 dark: themeStyle.dark,
                 neutral: themeStyle.neutral,
                 neutralAlt: themeStyle.neutralAlt,
-                primary: themeStyle.primary,
+                primary: 'rgb(var(--color-primary) / <alpha-value>)',
                 // Hover shades for the primary green: the same hue, darkened.
                 // They live here rather than in style.json because they are
                 // Tailwind-only states, and style.json belongs to the CMS
                 // (which rewrites it). They also lift the contrast on hover:
                 // #008f1a is 4.25:1 on white and #007a15 is 5.53:1, against
                 // 3.00:1 for the primary itself.
-                primaryHover: '#008f1a',
-                primaryHoverDeep: '#007a15',
+                primaryHover: 'rgb(var(--color-primary-hover) / <alpha-value>)',
+                primaryHoverDeep: 'rgb(var(--color-primary-hover-deep) / <alpha-value>)',
                 // The sage the partner icon bands are drawn in: #4A8857.
                 // It lives here for the same reason - the artwork carries it,
                 // and the text that has to match it lives in a component, not
@@ -70,6 +88,14 @@ module.exports = {
     plugins: [
         plugin(function ({ addBase, addComponents, theme }) {
             addBase({
+                ':root': {
+                    // The brand green, as a variable. tailwind.config.js turns
+                    // style.json's hex into the triplet; a page can override
+                    // these (the /partner/ pages set the sage).
+                    '--color-primary': PRIMARY_RGB,
+                    '--color-primary-hover': PRIMARY_HOVER_RGB,
+                    '--color-primary-hover-deep': PRIMARY_HOVER_DEEP_RGB
+                },
                 body: {
                     fontFamily: theme(`fontFamily.${themeStyle.fontBody}`)
                 },

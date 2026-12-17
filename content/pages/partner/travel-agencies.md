@@ -1,6 +1,7 @@
 ---
 type: PageLayout
 title: Travel Agency Partnership
+pageTheme: sage
 sections:
   - type: GenericSection
     title:

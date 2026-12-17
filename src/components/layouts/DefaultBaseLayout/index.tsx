@@ -39,8 +39,15 @@ export default function DefaultBaseLayout(props) {
     // with @graph containing all nodes. See src/utils/structured-data.js.
     const structuredData = generateStructuredData(page, site);
     const structuredDataJson = JSON.stringify(structuredData);
+
+    // A page can restate the theme colours by carrying a `pageTheme` in its
+    // frontmatter - 'sage' puts the /partner/ pages in the same colour the
+    // partner icon bands are drawn in, instead of the traveller site's green.
+    // The class wraps the header and the footer too, so the whole page is
+    // one colour scheme.
+    const pageTheme = page?.pageTheme;
     return (
-        <div className={classNames('sb-page', pageMeta.pageCssClasses)} {...(enableAnnotations && { 'data-sb-object-id': pageMeta.id })}>
+        <div className={classNames('sb-page', pageMeta.pageCssClasses, pageTheme ? `sb-theme-${pageTheme}` : null)} {...(enableAnnotations && { 'data-sb-object-id': pageMeta.id })}>
             <div className="sb-base sb-default-base-layout">
                 <Head>
                     <title>{title}</title>

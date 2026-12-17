@@ -1,6 +1,7 @@
 ---
 type: PageLayout
 title: Corporate Groups Partnership
+pageTheme: sage
 sections:
   - type: GenericSection
     title:

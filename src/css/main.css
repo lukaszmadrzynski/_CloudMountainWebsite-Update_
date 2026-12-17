@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Page themes.
+   The brand green travels as a CSS variable (--color-primary), so a page
+   can restate it and every primary utility on that page follows: buttons,
+   links, borders, the accent text, the form's required markers.
+
+   The /partner/ pages use the sage #4A8857 - the colour the partner icon
+   bands are already drawn in - so the business-to-business pages read as
+   their own space instead of the traveller site's bright green. It is also
+   the stronger colour on white: 4.24:1 against 3.00:1.
+
+   The two hover shades are the sage scaled the way the brand greens are
+   scaled in tailwind.config.js: #3D7047 and #325C3B. */
+.sb-theme-sage {
+    --color-primary: 74 136 87;
+    --color-primary-hover: 61 112 71;
+    --color-primary-hover-deep: 50 92 59;
+}
+
 /* Hero Section - Full Width Image */
 .hero-mobile-image-container,
 .hero-desktop-image-container {

@@ -1,6 +1,7 @@
 ---
 type: PageLayout
 title: Partner With Us
+pageTheme: sage
 sections:
   - type: PartnerWithUsHeroSection
     media:
