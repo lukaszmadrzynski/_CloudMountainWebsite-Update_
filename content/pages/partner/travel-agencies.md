@@ -160,6 +160,18 @@ sections:
             url: /yunnan-four-kingdoms-ecotour
             target: _blank
             style: secondary
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            textAlign: left
+            margin:
+              - ml-1
+              - mr-1
       - type: EcotourCard
         title: Yunnan Himalaya Foothills
         tagline: Eight days | Dêqên, Meili Snow Mountain & Kawagebo
@@ -181,6 +193,18 @@ sections:
             url: /yunnan-himalaya-foothills-ecotour
             target: _blank
             style: secondary
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            textAlign: left
+            margin:
+              - ml-1
+              - mr-1
       - type: EcotourCard
         title: Yunnan Endemic Birding
         tagline: Seven days | Lashi, Laojun Mountain & Baihualing
@@ -202,6 +226,18 @@ sections:
             url: /contact-us
             target: _blank
             style: secondary
+        styles:
+          self:
+            padding:
+              - pt-4
+              - pl-4
+              - pb-4
+              - pr-4
+            borderRadius: x-large
+            textAlign: left
+            margin:
+              - ml-1
+              - mr-1
     variant: three-col-grid
     colors: bg-neutral-fg-dark
     styles:

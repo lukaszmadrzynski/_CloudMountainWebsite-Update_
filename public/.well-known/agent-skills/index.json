@@ -33,7 +33,7 @@
       "type": "page",
       "description": "The travel agency partnership programme page: net partner rates on the published day programmes, quoted multi-day routes, tailor-made itineraries built around the client's arrival city and dates, original photography, marketing support, and delivery in English by Cloud Mountain's own team.",
       "url": "https://cloudmountain.top/partner/travel-agencies/",
-      "sha256": "f155ee6ec361a107f0a6d60e3ae0f9d55e2da398e4065443a2efe8fd7f10486f"
+      "sha256": "9a220d8bb4b765f6f764403772127ae579d1d370572b1f411e7ab4aee45c94bd"
     },
     {
       "name": "mcp-server-card",
@@ -47,21 +47,21 @@
       "type": "site-index",
       "description": "Machine-readable sitemap of all public pages on cloudmountain.top: tours, blog posts, core pages. Updated by build time.",
       "url": "https://cloudmountain.top/sitemap.xml",
-      "sha256": "7f45191931ad4882250c3cdea3f6cccf8607162209fe3149318f1d36856ad0a7"
+      "sha256": "0d7e87f5c0ff894118ce3da2ae91e9b9f1b5f3742e5e808b1110b3c7537e89d9"
     },
     {
       "name": "tour-catalogue",
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "1db1b7e5c7f9203910025d84a6980cd9776e2f322c031675d235c9447b6e37b8"
+      "sha256": "8017c1fa8405d23109ae05bc3d722dd3b7a0844d04c9c598ed7ac7451fb196e5"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "ecf3b7f87383d9c2ba624dc1dcf38d15a7cce633fa67b859be048ec529f0678b"
+      "sha256": "c1d3414d41b3f7b39efe61db7ddd4c8d128ba33839066961bd72db5334886137"
     }
   ]
 }
