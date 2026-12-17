@@ -33,7 +33,7 @@
       "type": "page",
       "description": "The travel agency partnership programme page: net partner rates on the published day programmes, quoted multi-day routes, tailor-made itineraries built around the client's arrival city and dates, original photography, marketing support, and delivery in English by Cloud Mountain's own team.",
       "url": "https://cloudmountain.top/partner/travel-agencies/",
-      "sha256": "c1d8d19b3a1d738c3b151faf87768904b9a72f51e2df73744d6fbd27b9cea934"
+      "sha256": "bab22f71959e3b39ce996a9306385025f6680669dd91417bcc14635e09d9caa4"
     },
     {
       "name": "mcp-server-card",
@@ -54,14 +54,14 @@
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "773fb77af197470db9b3f1edabe46b2fc435e9c84b84b7dba4d1dc60ac43e702"
+      "sha256": "a66cc447566201ce2016ba93f300ba7bbeb504b2c0f52e36b2c3274865e68ae8"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "114e34933931f503a7eebf3668bc4516dca7afb792cafddb54d60b769b0076e0"
+      "sha256": "ec071f43f0c35b37ca9e31ba7ff88f2c75da973e9e6df93ad68202a81c219e41"
     }
   ]
 }
