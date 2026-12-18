@@ -481,7 +481,7 @@ sections:
         question: >-
           How many people can be in a group?
         answer: >-
-          We mainly operate groups of 10 to 50 people for travel agency partners, and our TripAdvisor reviews keep mentioning the guides who actually know the villages. If your group is smaller or larger than that, contact us directly and we will discuss what is workable.
+          We mainly operate groups of 10 to 50 people for travel agency partners. If your group is smaller or larger than that, contact us directly and we will discuss what is workable.
       - type: AccordionItem
         question: >-
           Do you run trips outside Lijiang?
