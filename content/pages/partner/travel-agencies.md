@@ -133,7 +133,7 @@ sections:
           - pt-8
           - pl-3
           - pr-3
-          - pb-8
+          - pb-2
       subtitle:
         textAlign: center
   - type: DividerSection
