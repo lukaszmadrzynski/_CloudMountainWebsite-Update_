@@ -278,7 +278,7 @@ sections:
     text: |
       **Destinations.** Your clients land in a gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and all the sightseeing and logistics in-between.
 
-      **Activities.** Any of our half-day to three-day activities can be inserted into a flagship itinerary. See all programmes [here](/ecotours/ "target=_blank"). Other unpublished activities are available for our partners. Please [contact us](#partner-inquiry-form) directly to adjust your very own itinerary.
+      **Activities.** Any of our half-day to three-day activities can be inserted into a flagship itinerary. See all programmes [here](/ecotours/ "target=_blank"). Other unpublished activities are available for our partners. Please [contact us](#partner-inquiry-form) directly to learn more.
     actions: []
     sectionStyle: practical-info
     colors: bg-neutral-fg-dark
