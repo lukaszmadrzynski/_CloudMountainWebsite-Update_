@@ -86,8 +86,7 @@ sections:
         subtitle: ''
         text: >
           Offer exclusive sustainable travel packages in
-          astonishing Yunnan to your customers. Access competitive rates and marketing support.
-          [Read the full travel agency partnership programme](/partner/travel-agencies/).
+          astonishing Yunnan to your customers. Access competitive rates, marketing support and local expertise.
         image:
           type: ImageBlock
           url: /images/pages/partner-with-us/partnership-travel-agencies-hero-sm.webp
@@ -97,9 +96,9 @@ sections:
               borderRadius: x-large
         actions:
           - type: Button
-            label: Inquire Now
-            altText: 'Inquire about the travel agency partnership programme'
-            url: '/partner/?type=travel-agencies#partnership-form'
+            label: Learn More
+            altText: 'Learn more about the travel agency partnership programme'
+            url: '/partner/travel-agencies/'
             showIcon: false
             style: outline
             elementId: ''

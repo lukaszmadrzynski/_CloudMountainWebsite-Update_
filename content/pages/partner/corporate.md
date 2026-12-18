@@ -700,7 +700,7 @@ sections:
         subtitle: ''
         text: >
           Offer exclusive sustainable travel packages in astonishing
-          Yunnan to your customers. Access competitive rates and marketing support.
+          Yunnan to your customers. Access competitive rates, marketing support and local expertise.
         image:
           type: ImageBlock
           url: /images/pages/partner-with-us/partnership-travel-agencies-hero-sm.webp
