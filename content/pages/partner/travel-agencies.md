@@ -358,8 +358,74 @@ sections:
         subtitle: ''
         text: >
           Programme briefs, trip fact sheets, images and copy for your
-          brochure and your website - written for agents, not for a brochure
-          filler.
+          brochure and website - written for agents, with the conservation
+          evidence in the brief.
+    actions: []
+    variant: three-col-grid
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-8
+          - pl-8
+          - pb-8
+          - pr-8
+        justifyContent: center
+      subtitle:
+        textAlign: center
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
+  - type: FeaturedItemsSection
+    elementId: sustainability
+    title:
+      type: TitleBlock
+      text: ESG and Sustainability Benefits
+      color: text-dark
+      styles:
+        self:
+          textAlign: center
+    subtitle: >
+      A membership, an award and a conservation project in the places your
+      clients visit.
+    items:
+      - type: FeaturedItem
+        title: IUCN Credentials
+        tagline: ''
+        subtitle: ''
+        text: >
+          Cloud Mountain is an official partner of the IUCN Task Force on
+          Nature Education and a member of the global #NatureForAll
+          initiative. Our co-founder Lukasz Madrzynski is a member of the IUCN
+          Commission on Education and Communication and a 2024 IUCN-CEC Asia
+          Award winner.
+      - type: FeaturedItem
+        title: Conservation Where You Sell
+        tagline: ''
+        subtitle: ''
+        text: >
+          Our team designed and implemented UNDP-GEF conservation projects in
+          northwest Yunnan, including the Community Wetland and Forest
+          Conservation Project in Wenhai and the Community Conservation
+          Project in Lashihai - the same wetland and lake your client visits.
+          The conservation work and the tourist route are in one place.
+      - type: FeaturedItem
+        title: An Answer for Your Brochure
+        tagline: ''
+        subtitle: ''
+        text: >
+          The programme briefs we send you carry the credential and the
+          projects, so the question your client asks has a specific answer
+          instead of a slogan. If your client or your own reporting needs
+          more, ask and we will send the evidence pack.
     actions: []
     variant: three-col-grid
     colors: bg-neutral-fg-dark
@@ -495,6 +561,11 @@ sections:
           Do you support us with marketing?
         answer: >-
           Yes - original photography from our own routes, written programme briefs, trip fact sheets and itinerary copy for your brochure and website. We can also put your product name on a co-branded programme if you are selling a specific market.
+      - type: AccordionItem
+        question: >-
+          What can I tell my clients about how responsible the trip is?
+        answer: >-
+          That our co-founder Lukasz Madrzynski is a member of the IUCN Commission on Education and Communication and a 2024 IUCN-CEC Asia Award winner, that Cloud Mountain is an official partner of the IUCN Task Force on Nature Education and a member of the global #NatureForAll initiative, and that our team designed and implemented UNDP-GEF conservation projects in the wetlands and villages the programmes visit - including the Community Wetland and Forest Conservation Project in Wenhai and the Community Conservation Project in Lashihai. The programme briefs we send you carry it. If your client or your own reporting needs more, ask and we will send the evidence pack.
       - type: AccordionItem
         question: >-
           How quickly do you answer a partner enquiry?
