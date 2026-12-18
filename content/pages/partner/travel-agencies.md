@@ -106,7 +106,17 @@ sections:
       over 1,000 guests hosted. We work with agencies and operators worldwide
       who want a Yunnan programme that is genuinely different from the
       sightseeing tour their clients have already seen.
-    actions: []
+    actions:
+      - type: Button
+        label: Why Us
+        altText: Why choose Cloud Mountain
+        url: /why-us
+        target: _blank
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        elementId: ''
     media:
       type: ImageBlock
       altText: ''
@@ -126,6 +136,17 @@ sections:
           - pb-8
       subtitle:
         textAlign: center
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
   - type: FeaturedItemsSection
     elementId: flagship-programmes
     title:
@@ -778,16 +799,7 @@ sections:
             borderRadius: x-large
             flexDirection: col
             textAlign: center
-    actions:
-      - type: Button
-        label: About Us
-        altText: Meet the founders behind Cloud Mountain
-        url: /why-us/#meet-the-founders
-        showIcon: false
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        elementId: ''
+    actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
     styles:

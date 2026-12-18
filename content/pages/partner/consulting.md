@@ -105,7 +105,17 @@ sections:
       **Local and regional knowledge.** Deep working knowledge of Yunnan and of the national policy and certification frameworks your clients and your regulator sit inside.
 
       **Measurable impact.** A monitoring framework with numbers in it, not a sustainability statement with adjectives in it - so the claim holds up when someone asks.
-    actions: []
+    actions:
+      - type: Button
+        label: Why Us
+        altText: Why choose Cloud Mountain
+        url: /why-us
+        target: _blank
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        elementId: ''
     media:
       type: ImageBlock
       altText: ''
@@ -128,6 +138,17 @@ sections:
         textAlign: center
       text:
         textAlign: left
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
   - type: FeaturedItemsSection
     title:
       type: TitleBlock
@@ -558,16 +579,7 @@ sections:
             borderRadius: x-large
             flexDirection: col
             textAlign: center
-    actions:
-      - type: Button
-        label: About Us
-        altText: Meet the founders behind Cloud Mountain
-        url: /why-us/#meet-the-founders
-        showIcon: false
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        elementId: ''
+    actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
     styles:

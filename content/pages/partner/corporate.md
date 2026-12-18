@@ -103,7 +103,17 @@ sections:
       team that needs to spend real time together. Our founders have more
       than 12 years in conservation and ecotourism, and our groups are small
       enough that the conversation actually happens.
-    actions: []
+    actions:
+      - type: Button
+        label: Why Us
+        altText: Why choose Cloud Mountain
+        url: /why-us
+        target: _blank
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        elementId: ''
     media:
       type: ImageBlock
       altText: ''
@@ -123,6 +133,17 @@ sections:
           - pb-8
       subtitle:
         textAlign: center
+  - type: DividerSection
+    title: Divider
+    elementId: ''
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-4
+          - pl-4
+          - pb-4
+          - pr-4
   - type: FeaturedItemsSection
     title:
       type: TitleBlock
@@ -637,16 +658,7 @@ sections:
             borderRadius: x-large
             flexDirection: col
             textAlign: center
-    actions:
-      - type: Button
-        label: About Us
-        altText: Meet the founders behind Cloud Mountain
-        url: /why-us/#meet-the-founders
-        showIcon: false
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        elementId: ''
+    actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
     styles:

@@ -378,7 +378,17 @@ sections:
             flexDirection: col
             justifyContent: center
             textAlign: center
-    actions: []
+    actions:
+      - type: Button
+        label: Why Us
+        altText: Why choose Cloud Mountain
+        url: /why-us
+        target: _blank
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        elementId: ''
     badge:
       type: Badge
       label: Partner Benefits
@@ -710,16 +720,7 @@ sections:
             borderRadius: x-large
             flexDirection: col
             textAlign: center
-    actions:
-      - type: Button
-        label: About Us
-        altText: Meet the founders behind Cloud Mountain
-        url: /why-us/#meet-the-founders
-        showIcon: false
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        elementId: ''
+    actions: []
     variant: two-col-grid
     colors: bg-neutral-fg-dark
     styles:
