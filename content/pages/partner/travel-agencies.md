@@ -328,9 +328,9 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          Partner rates on all nine published half-day and one-day programmes,
-          and a quoted rate for every multi-day route, for the dates your
-          clients travel.
+          Set the price your client pays and keep the difference. Net rates on
+          all nine published half-day and one-day programmes, and a quote for
+          every multi-day route.
       - type: FeaturedItem
         align: center
         title: A Named Programme Contact
