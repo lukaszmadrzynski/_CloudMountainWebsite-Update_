@@ -343,14 +343,14 @@ sections:
           post-trip report.
       - type: FeaturedItem
         align: center
-        title: Original Photography
-        icon: /images/shared/partner-benefits/photography.png
+        title: Sustainability Credentials
+        icon: /images/shared/partner-benefits/sustainability-credentials.png
         tagline: ''
         subtitle: ''
         text: >
-          Our own photography, shot on our own routes, with no third-party
-          stock and no watermarks - usable in your brochure, your site and
-          your social channels.
+          Our co-founder is a 2024 IUCN-CEC Asia Award winner, and our team
+          built the UNDP-GEF projects in Wenhai and Lashihai - where your
+          clients go.
       - type: FeaturedItem
         align: center
         title: Routes Only Agencies Can Sell
@@ -378,75 +378,9 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          Programme briefs, trip fact sheets, images and copy for your
-          brochure and website - written for agents, with the conservation
-          evidence in the brief.
-    actions: []
-    variant: three-col-grid
-    colors: bg-neutral-fg-dark
-    styles:
-      self:
-        padding:
-          - pt-8
-          - pl-8
-          - pb-8
-          - pr-8
-        justifyContent: center
-      subtitle:
-        textAlign: center
-  - type: DividerSection
-    title: Divider
-    elementId: ''
-    colors: bg-neutral-fg-dark
-    styles:
-      self:
-        padding:
-          - pt-4
-          - pl-4
-          - pb-4
-          - pr-4
-  - type: FeaturedItemsSection
-    elementId: sustainability
-    title:
-      type: TitleBlock
-      text: ESG and Sustainability Benefits
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-    subtitle: >
-      A membership, an award and a conservation project in the places your
-      clients visit.
-    items:
-      - type: FeaturedItem
-        title: IUCN Credentials
-        tagline: ''
-        subtitle: ''
-        text: >
-          Cloud Mountain is an official partner of the IUCN Task Force on
-          Nature Education and a member of the global #NatureForAll
-          initiative. Our co-founder Lukasz Madrzynski is a member of the IUCN
-          Commission on Education and Communication and a 2024 IUCN-CEC Asia
-          Award winner.
-      - type: FeaturedItem
-        title: Conservation Where You Sell
-        tagline: ''
-        subtitle: ''
-        text: >
-          Our team designed and implemented UNDP-GEF conservation projects in
-          northwest Yunnan, including the Community Wetland and Forest
-          Conservation Project in Wenhai and the Community Conservation
-          Project in Lashihai - the same wetland and lake your client visits.
-          The conservation work and the tourist route are in one place.
-      - type: FeaturedItem
-        title: An Answer for Your Brochure
-        tagline: ''
-        subtitle: ''
-        text: >
-          The programme briefs we send you carry the credential and the
-          projects, so the question your client asks has a specific answer
-          instead of a slogan. If your client or your own reporting needs
-          more, ask and we will send the evidence pack.
+          Programme briefs, fact sheets, copy and our own photography for
+          your brochure and website - no stock, no watermarks, conservation
+          evidence inside.
     actions: []
     variant: three-col-grid
     colors: bg-neutral-fg-dark
