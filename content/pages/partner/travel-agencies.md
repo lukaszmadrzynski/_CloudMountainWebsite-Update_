@@ -44,8 +44,8 @@ sections:
           textAlign: center
     subtitle: >
       Net partner rates, original photography, itineraries written by the
-      people who guide them - and flagship multi-day routes rebuilt around
-      your client's arrival city and dates.
+      people who guide them - and flagship multi-day routes delivered with
+      depth.
     text: ''
     actions:
       - type: Button
@@ -98,14 +98,12 @@ sections:
         self:
           textAlign: center
     subtitle: >
-      You bring the travellers. We bring the programme - and we already know
-      the guide, the village and the best tea stop on the road.
+      You bring the travellers. We bring a unique programme.
     text: >
-      Cloud Mountain has been designing and running small-group nature and
-      culture programmes across northwest Yunnan for more than 12 years, with
-      over 1,000 guests hosted. We work with agencies and operators worldwide
-      who want a Yunnan programme that is genuinely different from the
-      sightseeing tour their clients have already seen.
+      We have been designing and running nature and culture programmes across
+      northwest Yunnan for more than 12 years. We work with agencies and
+      operators worldwide who want a Yunnan programme that is genuinely
+      different from the sightseeing tour their clients have already seen.
     actions:
       - type: Button
         label: Why Us
@@ -278,11 +276,9 @@ sections:
     subtitle: >
       A flagship route is the core. Everything else is added around it.
     text: |
-      **Destinations.** Your clients land in a gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and the sightseeing: airport meet and greet, a local guide and a private vehicle.
+      **Destinations.** Your clients land in a gateway city - Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu or Xi'an. We arrange the arrival day, the departure day and all the sightseeing and logistics in-between.
 
-      **Activities.** Any of our half-day to three-day programmes can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day. See all programmes [here](/ecotours/ "target=_blank").
-
-      **One quote.** Tell us which ones fit your dates and we price the route, the city days and the added activities together - so your client sees one figure and one contract, and you set your own selling price.
+      **Activities.** Any of our half-day to three-day activities can be inserted into a flagship itinerary. See all programmes [here](/ecotours/ "target=_blank"). Other unpublished activities are available for our partners. Please [contact us](#partner-inquiry-form) directly to adjust your very own itinerary.
     actions: []
     sectionStyle: practical-info
     colors: bg-neutral-fg-dark
@@ -328,9 +324,8 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          Set the price your client pays and keep the difference. Net rates on
-          all nine published half-day and one-day programmes, and a quote for
-          every multi-day route.
+          Competitive partner rates for all of our published ecotours and your
+          own, tailor-made, full-package programmes.
       - type: FeaturedItem
         align: center
         title: A Named Programme Contact
@@ -338,9 +333,8 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          One person who knows your file, answers in English within one
-          business day and stays with you from the first enquiry to the
-          post-trip report.
+          One person who knows your file, answers in fluent English and stays
+          with you from the first enquiry to the post-trip report.
       - type: FeaturedItem
         align: center
         title: Sustainability Credentials
@@ -348,9 +342,8 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          Our co-founder is a 2024 IUCN-CEC Asia Award winner, and our team
-          built the UNDP-GEF projects in Wenhai and Lashihai - where your
-          clients go.
+          Work with a global #NatureForAll partner and an IUCN-CEC Asia Award
+          winner to design and deliver a programme that matters.
       - type: FeaturedItem
         align: center
         title: Routes Only Agencies Can Sell
@@ -358,8 +351,8 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          The flagship route rebuilt around your client's arrival city and
-          dates - a version that is not on the public site, quoted as one
+          Flagship route rebuilt around your client's arrival city and
+          additional activities. A tailor-made programme, quoted as one
           package.
       - type: FeaturedItem
         align: center
@@ -369,8 +362,7 @@ sections:
         subtitle: ''
         text: >
           Every programme is designed by the people who run it. The itinerary
-          you sell is the itinerary we deliver, down to the meeting point and
-          the walking time.
+          you sell is the itinerary we deliver, down to the meeting point.
       - type: FeaturedItem
         align: center
         title: Marketing Support
@@ -378,9 +370,8 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          Programme briefs, fact sheets, copy and our own photography for
-          your brochure and website - no stock, no watermarks, conservation
-          evidence inside.
+          Programme briefs, fact sheets, copy and our own photography for your
+          brochure and website - no stock, no watermarks.
     actions: []
     variant: three-col-grid
     colors: bg-neutral-fg-dark
@@ -423,19 +414,19 @@ sections:
         subtitle: Step One
         highlight: >
           Tell us your market, your dates and the kind of traveller you are
-          selling to. One business day, one reply.
+          selling to. You'll get our reply within a day.
       - icon: /images/shared/partnership-steps/step-2-brief.png
         title: Get the programme brief and rates
         subtitle: Step Two
         highlight: >
-          We send the itinerary, the inclusions, the group size limit and the
-          partner rate for your dates.
+          After consultation, we send the itinerary, the inclusions, the group
+          size limit and the partner rate for your dates.
       - icon: /images/shared/partnership-steps/step-3-contract.png
         title: Contract with our licensed agency
         subtitle: Step Three
         highlight: >
-          The licensed Yunnan agency issues the travel contract, the invoice
-          and the travel insurance. We deliver the programme.
+          Our partner agency issues the travel contract, the invoice and the
+          travel insurance. We deliver the programme.
       - icon: /images/shared/partnership-steps/step-4-delivery.png
         title: We run it, you keep the client
         subtitle: Step Four
@@ -475,12 +466,12 @@ sections:
         question: >-
           What exactly does Cloud Mountain provide to my agency?
         answer: >-
-          We design the programme, supply the itinerary and the marketing material, and deliver the trip in English with our local partners - guides, accommodation, meals, transport and site access included in the programme. The travel contract, the invoice and the travel insurance are issued by the licensed Yunnan travel agency that contracts with you, so you have a licensed counterparty on your side of the paperwork.
+          We design the programme, supply the itinerary and the marketing material, and deliver the trip in English with our local partners - guides, accommodation, meals, transport and site access included in the programme. The travel contract, the invoice and the travel insurance are issued by our partnered, licensed travel agency that contracts with you.
       - type: AccordionItem
         question: >-
           How do the commercial terms work?
         answer: >-
-          Partner rates are quoted per programme and per departure date - net, so you set your own selling price. Nine published half-day and one-day programmes carry a per-person price on their own pages; the multi-day routes are quoted on request because the route, the guide allocation and the group size change the cost. Commission rates are set in the partner agreement, and we send the full rate sheet before you commit to anything.
+          Partner rates are quoted per programme and per departure date - net, so you set your own selling price. Nine published half-day and one-day programmes carry a per-person price on their own pages; the multi-day routes are quoted on request because the route, the guide allocation and the group size change the cost.
       - type: AccordionItem
         question: >-
           Can my clients book these programmes directly with you?
@@ -490,12 +481,12 @@ sections:
         question: >-
           How many people can be in a group?
         answer: >-
-          Two to six per guide, and for travel agency partners 10 to 50 travellers in one booking. Any group of 10 to 50 runs as several small groups of two to six, each with its own guide - so the day stays deep rather than becoming a cattle drive, and it is why our TripAdvisor reviews keep mentioning guides who actually know the villages. The rate is quoted for that headcount, because every extra guide changes the cost. Tell us the headcount and we will say what is workable.
+          We mainly operate groups of 10 to 50 people for travel agency partners, and our TripAdvisor reviews keep mentioning the guides who actually know the villages. If your group is smaller or larger than that, contact us directly and we will discuss what is workable.
       - type: AccordionItem
         question: >-
           Do you run programmes outside Lijiang?
         answer: >-
-          Yes. Our programmes cover Lijiang, Wenhai and the Lashi Lake wetlands, the Jade Dragon Snow Mountain area, Dali, Shangri-La and the Meili and Kawagebo region in far north-west Yunnan, including multi-day treks.
+          Yes. Currently our core programmes cover Kunming, Lijiang, Dali and Shangri-La regions in north-west Yunnan. Additionally, we provide all logistics and sightseeing activities in first-tier, gateway cities (such as Shanghai, Beijing, Guangzhou etc.).
       - type: AccordionItem
         question: >-
           Can you build the trip around the city our clients fly into?
@@ -505,7 +496,7 @@ sections:
         question: >-
           Can we add the shorter programmes to a multi-day itinerary?
         answer: >-
-          Yes. Any of the half-day, one-day, two-day and three-day programmes can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day, the Shangri-La Monkey Trip as a separate two-day block. We price the whole thing together, so your client sees one figure and one contract.
+          Yes. Any of the half-day, one-day, two-day and three-day programmes can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day, the Shangri-La Monkey Trip as a separate two-day block. We price the whole thing together.
       - type: AccordionItem
         question: >-
           What language are the programmes delivered in?
@@ -515,7 +506,7 @@ sections:
         question: >-
           Do you support us with marketing?
         answer: >-
-          Yes - original photography from our own routes, written programme briefs, trip fact sheets and itinerary copy for your brochure and website. We can also put your product name on a co-branded programme if you are selling a specific market.
+          Yes - original photography from our own routes, written programme briefs, trip fact sheets and itinerary copy for your brochure and website.
       - type: AccordionItem
         question: >-
           What can I tell my clients about how responsible the trip is?
@@ -525,7 +516,7 @@ sections:
         question: >-
           How quickly do you answer a partner enquiry?
         answer: >-
-          Within one business day. If you need a rate for a specific date and group size, tell us both in the enquiry and we will come back with a number rather than a brochure.
+          Within one business day.
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -601,9 +592,9 @@ sections:
           isRequired: true
         - type: TextareaFormControl
           name: message
-          label: Target Market, Dates and Group Size
+          label: Additional Info
           hideLabel: false
-          placeholder: 'For example: German market, 10-12 travellers, October and April departures.'
+          placeholder: 'For example: Approximate Dates, Group Size, Programme Type and Duration etc.'
           isRequired: false
       submitButton:
         type: SubmitButtonFormControl
