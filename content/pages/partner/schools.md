@@ -646,7 +646,16 @@ sections:
             borderRadius: x-large
             flexDirection: col
             textAlign: center
-    actions: []
+    actions:
+      - type: Button
+        label: About Us
+        altText: Meet the founders behind Cloud Mountain
+        url: /why-us/#meet-the-founders
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        elementId: ''
     variant: two-col-grid
     colors: bg-neutral-fg-dark
     styles:
