@@ -100,9 +100,9 @@ sections:
     subtitle: >
       You bring the travellers. We bring a unique programme.
     text: >
-      We have been designing and running nature and culture programmes across
+      We have been designing and running nature and culture journeys across
       northwest Yunnan for more than 12 years. We work with agencies and
-      operators worldwide who want a Yunnan programme that is genuinely
+      operators worldwide who want a Yunnan trip that is genuinely
       different from the sightseeing tour their clients have already seen.
     actions:
       - type: Button
@@ -325,10 +325,10 @@ sections:
         subtitle: ''
         text: >
           Competitive partner rates for all of our published ecotours and your
-          own, tailor-made, full-package programmes.
+          own, tailor-made, full-package trips.
       - type: FeaturedItem
         align: center
-        title: A Named Programme Contact
+        title: A Named Contact
         icon: /images/shared/partner-benefits/named-contact.png
         tagline: ''
         subtitle: ''
@@ -352,7 +352,7 @@ sections:
         subtitle: ''
         text: >
           Flagship route rebuilt around your client's arrival city and
-          additional activities. A tailor-made programme, quoted as one
+          additional activities. A tailor-made journey, quoted as one
           package.
       - type: FeaturedItem
         align: center
@@ -361,8 +361,8 @@ sections:
         tagline: ''
         subtitle: ''
         text: >
-          Every programme is designed by the people who run it. The itinerary
-          you sell is the itinerary we deliver, down to the meeting point.
+          Every journey is designed by the people who run it. The itinerary
+          you sell is the one we deliver, down to the meeting point.
       - type: FeaturedItem
         align: center
         title: Marketing Support
@@ -426,12 +426,12 @@ sections:
         subtitle: Step Three
         highlight: >
           Our partner agency issues the travel contract, the invoice and the
-          travel insurance. We deliver the programme.
+          travel insurance. We deliver the trip.
       - icon: /images/shared/partnership-steps/step-4-delivery.png
         title: We run it, you keep the client
         subtitle: Step Four
         highlight: >
-          Our team delivers the programme in English with our local partners,
+          Our team delivers the journey in English with our local partners,
           and sends you a short report afterwards.
     colors: bg-neutral-fg-dark
     styles:
@@ -466,17 +466,17 @@ sections:
         question: >-
           What exactly does Cloud Mountain provide to my agency?
         answer: >-
-          We design the programme, supply the itinerary and the marketing material, and deliver the trip in English with our local partners - guides, accommodation, meals, transport and site access included in the programme. The travel contract, the invoice and the travel insurance are issued by our partnered, licensed travel agency that contracts with you.
+          We design the itinerary, supply the marketing material and deliver the trip in English with our local partners - guides, accommodation, meals, transport and site access included. The travel contract, the invoice and the travel insurance are issued by our partnered, licensed travel agency that contracts with you.
       - type: AccordionItem
         question: >-
           How do the commercial terms work?
         answer: >-
-          Partner rates are quoted per programme and per departure date - net, so you set your own selling price. Nine published half-day and one-day programmes carry a per-person price on their own pages; the multi-day routes are quoted on request because the route, the guide allocation and the group size change the cost.
+          Partner rates are quoted per trip and per departure date - net, so you set your own selling price. Nine published half-day and one-day programmes carry a per-person price on their own pages; the multi-day routes are quoted on request because the route, the guide allocation and the group size change the cost.
       - type: AccordionItem
         question: >-
-          Can my clients book these programmes directly with you?
+          Can my clients book these tours directly with you?
         answer: >-
-          Yes, and they do. The programmes listed on this site are also sold direct to travellers, which is why the route we rebuild for an agency is worth having: the same flagship itinerary shaped around your client's arrival city and dates, quoted as one package. That version is not on the public site - it is a partner offer.
+          Yes, and they do. The tours listed on this site are also sold direct to travellers, which is why the route we rebuild for an agency is worth having: the same flagship itinerary shaped around your client's arrival city and dates, quoted as one package. That version is not on the public site - it is a partner offer.
       - type: AccordionItem
         question: >-
           How many people can be in a group?
@@ -484,22 +484,22 @@ sections:
           We mainly operate groups of 10 to 50 people for travel agency partners, and our TripAdvisor reviews keep mentioning the guides who actually know the villages. If your group is smaller or larger than that, contact us directly and we will discuss what is workable.
       - type: AccordionItem
         question: >-
-          Do you run programmes outside Lijiang?
+          Do you run trips outside Lijiang?
         answer: >-
-          Yes. Currently our core programmes cover Kunming, Lijiang, Dali and Shangri-La regions in north-west Yunnan. Additionally, we provide all logistics and sightseeing activities in first-tier, gateway cities (such as Shanghai, Beijing, Guangzhou etc.).
+          Yes. Currently our core journeys cover Kunming, Lijiang, Dali and Shangri-La regions in north-west Yunnan. Additionally, we provide all logistics and sightseeing activities in first-tier, gateway cities (such as Shanghai, Beijing, Guangzhou etc.).
       - type: AccordionItem
         question: >-
           Can you build the trip around the city our clients fly into?
         answer: >-
-          Yes, and it is the part we do most often. We arrange the arrival day, the departure day and the sightseeing in between in full: airport meet and greet, a local guide and a private vehicle. Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu and Xi'an are the gateways we work with most, and those days are quoted together with the Yunnan programme rather than separately.
+          Yes, and it is the part we do most often. We arrange the arrival day, the departure day and the sightseeing in between in full: airport meet and greet, a local guide and a private vehicle. Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu and Xi'an are the gateways we work with most, and those days are quoted together with the Yunnan itinerary rather than separately.
       - type: AccordionItem
         question: >-
-          Can we add the shorter programmes to a multi-day itinerary?
+          Can we add the shorter trips to a multi-day itinerary?
         answer: >-
-          Yes. Any of the half-day, one-day, two-day and three-day programmes can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day, the Shangri-La Monkey Trip as a separate two-day block. We price the whole thing together.
+          Yes. Any of the half-day, one-day, two-day and three-day trips can be inserted into a flagship itinerary - a Naxi Heritage Walk on the afternoon a group reaches Lijiang, the Hidden Jade Dragon for a full day, the Shangri-La Monkey Trip as a separate two-day block. We price the whole thing together.
       - type: AccordionItem
         question: >-
-          What language are the programmes delivered in?
+          What language are the trips delivered in?
         answer: >-
           In English, by our own team, in cooperation with our local partners. Our founders are both fluent in English and Chinese, and the guides we work with on the ground speak the local languages.
       - type: AccordionItem
@@ -511,7 +511,7 @@ sections:
         question: >-
           What can I tell my clients about how responsible the trip is?
         answer: >-
-          That our co-founder Lukasz Madrzynski is a member of the IUCN Commission on Education and Communication and a 2024 IUCN-CEC Asia Award winner, that Cloud Mountain is an official partner of the IUCN Task Force on Nature Education and a member of the global #NatureForAll initiative, and that our team designed and implemented UNDP-GEF conservation projects in the wetlands and villages the programmes visit - including the Community Wetland and Forest Conservation Project in Wenhai and the Community Conservation Project in Lashihai. The programme briefs we send you carry it. If your client or your own reporting needs more, ask and we will send the evidence pack.
+          That our co-founder Lukasz Madrzynski is a member of the IUCN Commission on Education and Communication and a 2024 IUCN-CEC Asia Award winner, that Cloud Mountain is an official partner of the IUCN Task Force on Nature Education and a member of the global #NatureForAll initiative, and that our team designed and implemented UNDP-GEF conservation projects in the wetlands and villages your clients visit - including the Community Wetland and Forest Conservation Project in Wenhai and the Community Conservation Project in Lashihai. The programme briefs we send you carry it. If your client or your own reporting needs more, ask and we will send the evidence pack.
       - type: AccordionItem
         question: >-
           How quickly do you answer a partner enquiry?
@@ -629,7 +629,7 @@ sections:
           textAlign: center
     subtitle: ''
     text: We value your privacy. Your details go only to the agency that
-      contracts with you and the local partners needed to deliver your programme.
+      contracts with you and the local partners needed to deliver your trip.
       We never sell your data.
     actions: []
     media:
