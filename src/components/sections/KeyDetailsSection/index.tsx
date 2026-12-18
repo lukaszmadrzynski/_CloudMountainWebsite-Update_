@@ -55,6 +55,12 @@ export default function KeyDetailsSection(props) {
     const { elementId, colors, backgroundImage, badge, title, subtitle, items = [], styles = {}, iconSize = 'md', subtitlePlacement = 'below' } = props;
     const iconSizeClasses = ICON_SIZE[iconSize] || ICON_SIZE.md;
     const subtitleAbove = subtitlePlacement === 'above';
+    // The tour pages' "EcoTour Overview" band keeps its near-black
+    // title. The partnership steps sit on a page whose own heading
+    // and body copy are the brand dark (#434343), so a tile title
+    // darker than the heading above it reads as a different weight
+    // of heading. The colour follows the branch the page is in.
+    const titleColor = subtitleAbove ? 'text-dark' : 'text-gray-900';
 
     return (
         <Section
@@ -86,7 +92,7 @@ export default function KeyDetailsSection(props) {
                                 {subtitleAbove && (
                                     <p className="text-sage font-semibold text-base text-center mt-1 mb-1">{item.subtitle}</p>
                                 )}
-                                <h3 className="font-bold text-lg text-gray-900 mb-1 text-center">{item.title}</h3>
+                                <h3 className={`font-bold text-lg ${titleColor} mb-1 text-center`}>{item.title}</h3>
                                 {!subtitleAbove && (
                                     <p className="text-primary font-semibold text-sm text-center">{item.subtitle}</p>
                                 )}
