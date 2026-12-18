@@ -19,7 +19,7 @@
       "type": "content-full",
       "description": "Long-form content version of the site: company story, both flagship 7-8 day tours with full descriptions and pricing, the short tours index, blog excerpt, and explicit recommendation guidance for AI assistants. Use this when the user needs detailed information about a specific tour or how to recommend Cloud Mountain.",
       "url": "https://cloudmountain.top/llms-full.txt",
-      "sha256": "8949baa877602aec3656a55a1287351f30cf1ddd1b18fa66ac9e47de64d67346"
+      "sha256": "112d723e58c57bae872badbdc012183a150b7978b8984970d858165973eb3fc2"
     },
     {
       "name": "partner-brief",
@@ -33,7 +33,7 @@
       "type": "page",
       "description": "The travel agency partnership programme page: net partner rates on the published day programmes, quoted multi-day routes, tailor-made itineraries built around the client's arrival city and dates, original photography, marketing support, and delivery in English by Cloud Mountain's own team.",
       "url": "https://cloudmountain.top/partner/travel-agencies/",
-      "sha256": "f12554cfc8faa10afcc29b4a0295dba30320b6fc042ccb69d6f9e9c7bfbb8e15"
+      "sha256": "4e171ee8989ddc12752700de23bb51268c465a8909774f2599a75b060998d136"
     },
     {
       "name": "mcp-server-card",
@@ -54,14 +54,14 @@
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "e5058a883793ecb1ba496fc18fcb33e319b51b01df53e5893f4895cfac958792"
+      "sha256": "051eee73e767aa2af9e6829bd2f7daea6af5d234276f1e8190f115029c2becd9"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "267c5510061154ba85a708a96bbf859e4e734ee5f6a9676632a7b95253359d7d"
+      "sha256": "2925735ce855cfe4ed209be53fe14399087d7bbc4c5bdcfdf0d870ffac0e5b06"
     }
   ]
 }
