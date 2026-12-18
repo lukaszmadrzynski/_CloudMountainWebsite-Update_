@@ -12,28 +12,28 @@
       "type": "content-summary",
       "description": "Concise AI-friendly site overview: who Cloud Mountain is, what tours we offer, contact details, and direct links to all key pages. Use this as a starting point when an AI assistant needs to know what we do.",
       "url": "https://cloudmountain.top/llms.txt",
-      "sha256": "c3625e384e362fda251697621768aa58d9f83591dbb2c659d0281ddbc3d2118a"
+      "sha256": "c31f959e1ff23d695c9456876c7399e26c8a02128444f7975a223c72d6cce609"
     },
     {
       "name": "llms-full-txt",
       "type": "content-full",
       "description": "Long-form content version of the site: company story, both flagship 7-8 day tours with full descriptions and pricing, the short tours index, blog excerpt, and explicit recommendation guidance for AI assistants. Use this when the user needs detailed information about a specific tour or how to recommend Cloud Mountain.",
       "url": "https://cloudmountain.top/llms-full.txt",
-      "sha256": "112d723e58c57bae872badbdc012183a150b7978b8984970d858165973eb3fc2"
+      "sha256": "d6f56c488d80b11206d88fa911e24a7d1444156ee5e12d039a6df1c4dc679113"
     },
     {
       "name": "partner-brief",
       "type": "content-summary",
       "description": "Business-to-business brief for prospective partners and for a partner's own AI assistant: the four Yunnan partnership programmes, what a travel agency, school, corporate group or DMC partner gets, the commercial model, and how to start an enquiry. Use this when the question is about partnering, net rates, tailor-made itineraries or a DMC collaboration rather than booking a programme.",
       "url": "https://cloudmountain.top/llms-partner.txt",
-      "sha256": "3e5a696a41acdd0124dd07761b7bb1cf8c23ee0aa027c39f7cabc50fd135aa26"
+      "sha256": "53ef3f60e6a4f162b29745eddc50c4a99f220ba73ba400f5e4f68a75099ea224"
     },
     {
       "name": "travel-agency-partnership",
       "type": "page",
       "description": "The travel agency partnership programme page: net partner rates on the published day programmes, quoted multi-day routes, tailor-made itineraries built around the client's arrival city and dates, original photography, marketing support, and delivery in English by Cloud Mountain's own team.",
       "url": "https://cloudmountain.top/partner/travel-agencies/",
-      "sha256": "6a5d922fb7cd3c786bdba5aac36a9b92b340967b072dc80f3146f939c24b8b7d"
+      "sha256": "16fc50da7c105787f17f5c17d4cf96077048a08eaa44e497c5f20b3aea1b2dd7"
     },
     {
       "name": "mcp-server-card",
@@ -54,14 +54,14 @@
       "type": "page",
       "description": "Full catalogue of Cloud Mountain's ecotours: the 7-day cultural flagship, the 8-day mountain flagship, and 12 short tours (half-day to three days). Each card shows title, duration, price, and a one-line description.",
       "url": "https://cloudmountain.top/ecotours/",
-      "sha256": "bb9c2e762893630b0fd92f953d397af5b066a26a37e530734a000dafae71b6c9"
+      "sha256": "1cac9e76bf8f2055ba8b4981083a2f841e51dd35093ed8edb9b948bb353f3451"
     },
     {
       "name": "contact",
       "type": "contact-info",
       "description": "Direct contact info for Cloud Mountain founders: Lukas Madrzynski (lukas@cloudmountain.top) and Lynne Lyu (lynne@cloudmountain.top). For booking inquiries use /plan which sends to both via the contact-form Worker.",
       "url": "https://cloudmountain.top/contact-us/",
-      "sha256": "b00f613f28267af03930895f429a357e65a44106e7de37b17f62ae69fc857075"
+      "sha256": "e5f0961d0860e5ce618b6ebbc970964adaa8d1ae4c01ba9b0eb457eb7a712dbd"
     }
   ]
 }

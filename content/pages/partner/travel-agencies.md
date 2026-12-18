@@ -490,7 +490,7 @@ sections:
         question: >-
           How many people can be in a group?
         answer: >-
-          Two to six. That cap is deliberate: it is what allows a single local specialist to deliver a genuinely deep day rather than a cattle drive, and it is why our TripAdvisor reviews keep mentioning guides who actually know the villages.
+          Two to six per guide, and for travel agency partners 10 to 50 travellers in one booking. Any group of 10 to 50 runs as several small groups of two to six, each with its own guide - so the day stays deep rather than becoming a cattle drive, and it is why our TripAdvisor reviews keep mentioning guides who actually know the villages. The rate is quoted for that headcount, because every extra guide changes the cost. Tell us the headcount and we will say what is workable.
       - type: AccordionItem
         question: >-
           Do you run programmes outside Lijiang?

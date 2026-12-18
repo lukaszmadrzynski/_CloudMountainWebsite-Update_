@@ -476,10 +476,12 @@ sections:
         question: >-
           How many people can be in a group?
         answer: >-
-          Two to six. That cap is deliberate: it is what allows a single local
-          specialist to deliver a genuinely deep day rather than a cattle
-          drive, and it is why our TripAdvisor reviews keep mentioning guides
-          who actually know the villages.
+          Two to six per guide. That is what allows a single local specialist to
+          deliver a genuinely deep day rather than a cattle drive, and it is why
+          our TripAdvisor reviews keep mentioning guides who actually know the
+          villages. Larger parties are not run as one crowd: for travel agency
+          partners a group of 10 to 50 travellers runs as several small groups,
+          each with its own guide.
       - type: AccordionItem
         question: >-
           Do you support us with marketing?
